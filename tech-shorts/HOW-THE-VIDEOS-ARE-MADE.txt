@@ -1,0 +1,33 @@
+HOW THE VIDEOS ARE MADE (WonderSprout Kids Long-Form Engine)
+================================================================
+
+Part A — Core Rules for Building a 7+ Min Kids Episode (eNN)
+------------------------------------------------------------
+1. Canvas & Full-Bleed Widescreen Framing:
+   - Resolution: 1920 x 1080 widescreen (16:9) @ 30 FPS, FULL BLEED edge-to-edge SVG/HTML inside <SceneShell>.
+   - SceneShell overlays readable story captions at y = 855..1035 and a chapter badge at top-left (y = 22..72). Keep ALL characters, animals, planets, and friendly HUD tags framed cleanly inside y = 80..840 (while sky/space/meadow backdrops span all 0..1080).
+   - Frame 1 (t = 0.05s) MUST show Sprouty the cute explorer mascot and the episode's hero creature/world brightly animated.
+   - Never modify existing words in src/scripts.json during the video build stage.
+
+2. Pipeline Steps for Episode eNN:
+   Step 1: Optional word check: node scripts/check-words.mjs eNN
+   Step 2: Generate warm storyteller voiceover (af_heart @ 0.96x speed) + word timings:
+           node scripts/make-voice.mjs eNN
+   Step 3: Audio mix (public/audio/eNN-mix.wav) adds broadcast warmth, sidechain-ducked cheerful adventure BGM, sparkle chimes, and playful pop SFX:
+           node scripts/make-audio.mjs eNN
+   Step 4: Create src/ep/eNN.tsx exporting default EpisodeDef + scene component:
+           - Build a rich 5-chapter storybook journey across all lines in src/scripts.json[eNN].lines (Chapter 1 Hook -> Chapter 2 Adventure -> Chapter 3 Science Secret -> Chapter 4 Interactive Explorer Quiz -> Chapter 5 Warm Takeaway & Next Episode Tease).
+           - Sync character bounce, blinking eyes, sparkles, and badges directly to `at(lineTiming, "word")`.
+           - Wrap inside <SceneShell episode={...} script={script} timing={timing} flags={flags}>.
+   Step 5: Register eNN in src/ep/index.ts, run `npx tsc --noEmit`, then `node scripts/sheet.mjs eNN 36`.
+
+Part B — Visual Style: Bright 16:9 Storybook & Educational Animation
+--------------------------------------------------------------------
+100% KID-SAFE, JOYFUL, COLORFUL! Never use dark horror palettes, gore, or boring text walls!
+- Environments (0 0 1920 1080 widescreen):
+  - Sunny meadows, prehistoric dino valleys, starry pastel galaxies, glowing coral reefs, cozy treehouse labs, snowy winter wonderlands.
+- Tactile Characters + Fast Gradients (NO <filter>/<feGaussianBlur>!):
+  - Use <linearGradient>, <radialGradient>, soft rounded shapes, expressive friendly eyes, and gentle spring/sine animations (avoid SVG <filter>/<feGaussianBlur> which slows Chromium renders).
+- Interactive Quiz & Learning Beats:
+  - During Chapter 4 quiz lines, animate glowing "1... 2... 3!" countdown stars or side-by-side comparison cards inside y = 120..820 so kids feel part of the adventure.
+- Keep captions uncluttered: SceneShell handles read-along captions at y = 855..1035 — NEVER repeat full spoken sentences on screen!

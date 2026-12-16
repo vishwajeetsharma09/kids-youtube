@@ -1,0 +1,29 @@
+# Secrets & OAuth tokens
+.env
+.env.*
+!.env.example
+data/youtube-token.json
+client_secret*.json
+*.pem
+*.key
+
+# Dependencies & project-local caches
+node_modules/
+.cache/
+
+# Generated media, renders, logs & temp files
+outputs/
+temp/
+logs/
+*.log
+tech-shorts/out/
+tech-shorts/public/
+
+# Runtime research screenshots & daily run state
+data/research-shots/
+data/runs/
+data/research-raw-*.json
+
+# OS artifacts
+.DS_Store
+Thumbs.db

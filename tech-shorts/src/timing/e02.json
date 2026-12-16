@@ -1,0 +1,8132 @@
+{
+  "episode": "e02",
+  "voice": "af_heart",
+  "sampleRate": 24000,
+  "duration": 500.61,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Imagine shrinking smaller than a snowflake and peeking inside a polar bear's secret snow cave — let's explore!",
+      "spoken": "Imagine shrinking smaller than a snowflake and peeking inside a polar bear's secret snow cave — let's explore!",
+      "s": 0,
+      "e": 7.85,
+      "words": [
+        {
+          "word": "Imagine",
+          "spoken": "Imagine",
+          "s": 0,
+          "e": 0.591
+        },
+        {
+          "word": "shrinking",
+          "spoken": "shrinking",
+          "s": 0.591,
+          "e": 1.351
+        },
+        {
+          "word": "smaller",
+          "spoken": "smaller",
+          "s": 1.351,
+          "e": 1.941
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 1.941,
+          "e": 2.279
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 2.279,
+          "e": 2.448
+        },
+        {
+          "word": "snowflake",
+          "spoken": "snowflake",
+          "s": 2.448,
+          "e": 3.208
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 3.208,
+          "e": 3.461
+        },
+        {
+          "word": "peeking",
+          "spoken": "peeking",
+          "s": 3.461,
+          "e": 4.052
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 4.052,
+          "e": 4.558
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 4.558,
+          "e": 4.727
+        },
+        {
+          "word": "polar",
+          "spoken": "polar",
+          "s": 4.727,
+          "e": 5.149
+        },
+        {
+          "word": "bear's",
+          "spoken": "bear's",
+          "s": 5.149,
+          "e": 5.571
+        },
+        {
+          "word": "secret",
+          "spoken": "secret",
+          "s": 5.571,
+          "e": 6.077
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 6.077,
+          "e": 6.415
+        },
+        {
+          "word": "cave",
+          "spoken": "cave",
+          "s": 6.415,
+          "e": 6.753
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 6.753,
+          "e": 6.922
+        },
+        {
+          "word": "let's",
+          "spoken": "let's",
+          "s": 6.922,
+          "e": 7.259
+        },
+        {
+          "word": "explore!",
+          "spoken": "explore!",
+          "s": 7.259,
+          "e": 7.85
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Hi there, little explorers, and welcome back to WonderSprout Kids, where big mysteries feel cozy and fun!",
+      "spoken": "Hi there, little explorers, and welcome back to WonderSprout Kids, where big mysteries feel cozy and fun!",
+      "s": 8.03,
+      "e": 15.255,
+      "words": [
+        {
+          "word": "Hi",
+          "spoken": "Hi",
+          "s": 8.03,
+          "e": 8.2
+        },
+        {
+          "word": "there,",
+          "spoken": "there,",
+          "s": 8.2,
+          "e": 8.625
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 8.625,
+          "e": 9.135
+        },
+        {
+          "word": "explorers,",
+          "spoken": "explorers,",
+          "s": 9.135,
+          "e": 9.9
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 9.9,
+          "e": 10.155
+        },
+        {
+          "word": "welcome",
+          "spoken": "welcome",
+          "s": 10.155,
+          "e": 10.75
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 10.75,
+          "e": 11.09
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 11.09,
+          "e": 11.26
+        },
+        {
+          "word": "WonderSprout",
+          "spoken": "WonderSprout",
+          "s": 11.26,
+          "e": 12.28
+        },
+        {
+          "word": "Kids,",
+          "spoken": "Kids,",
+          "s": 12.28,
+          "e": 12.62
+        },
+        {
+          "word": "where",
+          "spoken": "where",
+          "s": 12.62,
+          "e": 13.045
+        },
+        {
+          "word": "big",
+          "spoken": "big",
+          "s": 13.045,
+          "e": 13.3
+        },
+        {
+          "word": "mysteries",
+          "spoken": "mysteries",
+          "s": 13.3,
+          "e": 14.065
+        },
+        {
+          "word": "feel",
+          "spoken": "feel",
+          "s": 14.065,
+          "e": 14.405
+        },
+        {
+          "word": "cozy",
+          "spoken": "cozy",
+          "s": 14.405,
+          "e": 14.745
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 14.745,
+          "e": 15
+        },
+        {
+          "word": "fun!",
+          "spoken": "fun!",
+          "s": 15,
+          "e": 15.255
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "I am Sprouty, your tiny leaf-sprout friend, and today I am wearing my warmest bright red winter scarf.",
+      "spoken": "I am Sprouty, your tiny leaf-sprout friend, and today I am wearing my warmest bright red winter scarf.",
+      "s": 15.435,
+      "e": 22.685,
+      "words": [
+        {
+          "word": "I",
+          "spoken": "I",
+          "s": 15.435,
+          "e": 15.61
+        },
+        {
+          "word": "am",
+          "spoken": "am",
+          "s": 15.61,
+          "e": 15.784
+        },
+        {
+          "word": "Sprouty,",
+          "spoken": "Sprouty,",
+          "s": 15.784,
+          "e": 16.396
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 16.396,
+          "e": 16.745
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 16.745,
+          "e": 17.095
+        },
+        {
+          "word": "leaf-sprout",
+          "spoken": "leaf-sprout",
+          "s": 17.095,
+          "e": 17.968
+        },
+        {
+          "word": "friend,",
+          "spoken": "friend,",
+          "s": 17.968,
+          "e": 18.492
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 18.492,
+          "e": 18.754
+        },
+        {
+          "word": "today",
+          "spoken": "today",
+          "s": 18.754,
+          "e": 19.191
+        },
+        {
+          "word": "I",
+          "spoken": "I",
+          "s": 19.191,
+          "e": 19.366
+        },
+        {
+          "word": "am",
+          "spoken": "am",
+          "s": 19.366,
+          "e": 19.54
+        },
+        {
+          "word": "wearing",
+          "spoken": "wearing",
+          "s": 19.54,
+          "e": 20.152
+        },
+        {
+          "word": "my",
+          "spoken": "my",
+          "s": 20.152,
+          "e": 20.327
+        },
+        {
+          "word": "warmest",
+          "spoken": "warmest",
+          "s": 20.327,
+          "e": 20.938
+        },
+        {
+          "word": "bright",
+          "spoken": "bright",
+          "s": 20.938,
+          "e": 21.462
+        },
+        {
+          "word": "red",
+          "spoken": "red",
+          "s": 21.462,
+          "e": 21.724
+        },
+        {
+          "word": "winter",
+          "spoken": "winter",
+          "s": 21.724,
+          "e": 22.248
+        },
+        {
+          "word": "scarf.",
+          "spoken": "scarf.",
+          "s": 22.248,
+          "e": 22.685
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Out here in the snowy Arctic, the icy wind blows chilly, yet polar bears never seem to shiver!",
+      "spoken": "Out here in the snowy Arctic, the icy wind blows chilly, yet polar bears never seem to shiver!",
+      "s": 22.765,
+      "e": 29.465,
+      "words": [
+        {
+          "word": "Out",
+          "spoken": "Out",
+          "s": 22.765,
+          "e": 23.037
+        },
+        {
+          "word": "here",
+          "spoken": "here",
+          "s": 23.037,
+          "e": 23.399
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 23.399,
+          "e": 23.58
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 23.58,
+          "e": 23.851
+        },
+        {
+          "word": "snowy",
+          "spoken": "snowy",
+          "s": 23.851,
+          "e": 24.304
+        },
+        {
+          "word": "Arctic,",
+          "spoken": "Arctic,",
+          "s": 24.304,
+          "e": 24.847
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 24.847,
+          "e": 25.119
+        },
+        {
+          "word": "icy",
+          "spoken": "icy",
+          "s": 25.119,
+          "e": 25.391
+        },
+        {
+          "word": "wind",
+          "spoken": "wind",
+          "s": 25.391,
+          "e": 25.753
+        },
+        {
+          "word": "blows",
+          "spoken": "blows",
+          "s": 25.753,
+          "e": 26.206
+        },
+        {
+          "word": "chilly,",
+          "spoken": "chilly,",
+          "s": 26.206,
+          "e": 26.749
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 26.749,
+          "e": 27.02
+        },
+        {
+          "word": "polar",
+          "spoken": "polar",
+          "s": 27.02,
+          "e": 27.473
+        },
+        {
+          "word": "bears",
+          "spoken": "bears",
+          "s": 27.473,
+          "e": 27.926
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 27.926,
+          "e": 28.379
+        },
+        {
+          "word": "seem",
+          "spoken": "seem",
+          "s": 28.379,
+          "e": 28.741
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 28.741,
+          "e": 28.922
+        },
+        {
+          "word": "shiver!",
+          "spoken": "shiver!",
+          "s": 28.922,
+          "e": 29.465
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Stick with me, because today we will uncover three amazing winter secrets hidden right inside the snow.",
+      "spoken": "Stick with me, because today we will uncover three amazing winter secrets hidden right inside the snow.",
+      "s": 29.645,
+      "e": 36.695,
+      "words": [
+        {
+          "word": "Stick",
+          "spoken": "Stick",
+          "s": 29.645,
+          "e": 30.06
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 30.06,
+          "e": 30.391
+        },
+        {
+          "word": "me,",
+          "spoken": "me,",
+          "s": 30.391,
+          "e": 30.557
+        },
+        {
+          "word": "because",
+          "spoken": "because",
+          "s": 30.557,
+          "e": 31.138
+        },
+        {
+          "word": "today",
+          "spoken": "today",
+          "s": 31.138,
+          "e": 31.553
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 31.553,
+          "e": 31.719
+        },
+        {
+          "word": "will",
+          "spoken": "will",
+          "s": 31.719,
+          "e": 32.05
+        },
+        {
+          "word": "uncover",
+          "spoken": "uncover",
+          "s": 32.05,
+          "e": 32.631
+        },
+        {
+          "word": "three",
+          "spoken": "three",
+          "s": 32.631,
+          "e": 33.046
+        },
+        {
+          "word": "amazing",
+          "spoken": "amazing",
+          "s": 33.046,
+          "e": 33.626
+        },
+        {
+          "word": "winter",
+          "spoken": "winter",
+          "s": 33.626,
+          "e": 34.124
+        },
+        {
+          "word": "secrets",
+          "spoken": "secrets",
+          "s": 34.124,
+          "e": 34.704
+        },
+        {
+          "word": "hidden",
+          "spoken": "hidden",
+          "s": 34.704,
+          "e": 35.202
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 35.202,
+          "e": 35.617
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 35.617,
+          "e": 36.114
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 36.114,
+          "e": 36.363
+        },
+        {
+          "word": "snow.",
+          "spoken": "snow.",
+          "s": 36.363,
+          "e": 36.695
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Grab your pretend mittens, count to three with me, and let's shrink down together — one, two, three!",
+      "spoken": "Grab your pretend mittens, count to three with me, and let's shrink down together — one, two, three!",
+      "s": 36.775,
+      "e": 43.125,
+      "words": [
+        {
+          "word": "Grab",
+          "spoken": "Grab",
+          "s": 36.775,
+          "e": 37.101
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 37.101,
+          "e": 37.426
+        },
+        {
+          "word": "pretend",
+          "spoken": "pretend",
+          "s": 37.426,
+          "e": 37.996
+        },
+        {
+          "word": "mittens,",
+          "spoken": "mittens,",
+          "s": 37.996,
+          "e": 38.566
+        },
+        {
+          "word": "count",
+          "spoken": "count",
+          "s": 38.566,
+          "e": 38.973
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 38.973,
+          "e": 39.136
+        },
+        {
+          "word": "three",
+          "spoken": "three",
+          "s": 39.136,
+          "e": 39.543
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 39.543,
+          "e": 39.869
+        },
+        {
+          "word": "me,",
+          "spoken": "me,",
+          "s": 39.869,
+          "e": 40.031
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 40.031,
+          "e": 40.276
+        },
+        {
+          "word": "let's",
+          "spoken": "let's",
+          "s": 40.276,
+          "e": 40.601
+        },
+        {
+          "word": "shrink",
+          "spoken": "shrink",
+          "s": 40.601,
+          "e": 41.09
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 41.09,
+          "e": 41.415
+        },
+        {
+          "word": "together",
+          "spoken": "together",
+          "s": 41.415,
+          "e": 42.067
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 42.067,
+          "e": 42.229
+        },
+        {
+          "word": "one,",
+          "spoken": "one,",
+          "s": 42.229,
+          "e": 42.474
+        },
+        {
+          "word": "two,",
+          "spoken": "two,",
+          "s": 42.474,
+          "e": 42.718
+        },
+        {
+          "word": "three!",
+          "spoken": "three!",
+          "s": 42.718,
+          "e": 43.125
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Whoosh! Tiny sparkles swirl around us as we shrink smaller than a button and land on soft snow.",
+      "spoken": "Whoosh! Tiny sparkles swirl around us as we shrink smaller than a button and land on soft snow.",
+      "s": 43.305,
+      "e": 50.305,
+      "words": [
+        {
+          "word": "Whoosh!",
+          "spoken": "Whoosh!",
+          "s": 43.305,
+          "e": 43.85
+        },
+        {
+          "word": "Tiny",
+          "spoken": "Tiny",
+          "s": 43.85,
+          "e": 44.214
+        },
+        {
+          "word": "sparkles",
+          "spoken": "sparkles",
+          "s": 44.214,
+          "e": 44.941
+        },
+        {
+          "word": "swirl",
+          "spoken": "swirl",
+          "s": 44.941,
+          "e": 45.396
+        },
+        {
+          "word": "around",
+          "spoken": "around",
+          "s": 45.396,
+          "e": 45.941
+        },
+        {
+          "word": "us",
+          "spoken": "us",
+          "s": 45.941,
+          "e": 46.123
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 46.123,
+          "e": 46.305
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 46.305,
+          "e": 46.487
+        },
+        {
+          "word": "shrink",
+          "spoken": "shrink",
+          "s": 46.487,
+          "e": 47.032
+        },
+        {
+          "word": "smaller",
+          "spoken": "smaller",
+          "s": 47.032,
+          "e": 47.669
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 47.669,
+          "e": 48.032
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 48.032,
+          "e": 48.214
+        },
+        {
+          "word": "button",
+          "spoken": "button",
+          "s": 48.214,
+          "e": 48.76
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 48.76,
+          "e": 49.032
+        },
+        {
+          "word": "land",
+          "spoken": "land",
+          "s": 49.032,
+          "e": 49.396
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 49.396,
+          "e": 49.578
+        },
+        {
+          "word": "soft",
+          "spoken": "soft",
+          "s": 49.578,
+          "e": 49.941
+        },
+        {
+          "word": "snow.",
+          "spoken": "snow.",
+          "s": 49.941,
+          "e": 50.305
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Look up at the sky! Shimmering teal and pink ribbons of Northern Lights are dancing right above our heads.",
+      "spoken": "Look up at the sky! Shimmering teal and pink ribbons of Northern Lights are dancing right above our heads.",
+      "s": 50.385,
+      "e": 57.36,
+      "words": [
+        {
+          "word": "Look",
+          "spoken": "Look",
+          "s": 50.385,
+          "e": 50.709
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 50.709,
+          "e": 50.872
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 50.872,
+          "e": 51.034
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 51.034,
+          "e": 51.277
+        },
+        {
+          "word": "sky!",
+          "spoken": "sky!",
+          "s": 51.277,
+          "e": 51.52
+        },
+        {
+          "word": "Shimmering",
+          "spoken": "Shimmering",
+          "s": 51.52,
+          "e": 52.332
+        },
+        {
+          "word": "teal",
+          "spoken": "teal",
+          "s": 52.332,
+          "e": 52.656
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 52.656,
+          "e": 52.899
+        },
+        {
+          "word": "pink",
+          "spoken": "pink",
+          "s": 52.899,
+          "e": 53.224
+        },
+        {
+          "word": "ribbons",
+          "spoken": "ribbons",
+          "s": 53.224,
+          "e": 53.791
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 53.791,
+          "e": 53.954
+        },
+        {
+          "word": "Northern",
+          "spoken": "Northern",
+          "s": 53.954,
+          "e": 54.602
+        },
+        {
+          "word": "Lights",
+          "spoken": "Lights",
+          "s": 54.602,
+          "e": 55.089
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 55.089,
+          "e": 55.332
+        },
+        {
+          "word": "dancing",
+          "spoken": "dancing",
+          "s": 55.332,
+          "e": 55.9
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 55.9,
+          "e": 56.306
+        },
+        {
+          "word": "above",
+          "spoken": "above",
+          "s": 56.306,
+          "e": 56.711
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 56.711,
+          "e": 56.954
+        },
+        {
+          "word": "heads.",
+          "spoken": "heads.",
+          "s": 56.954,
+          "e": 57.36
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Brrr! A chilly Arctic breeze goes whoosh, dropping the air outside down to [minus forty degrees|-40°] tonight!",
+      "spoken": "Brrr! A chilly Arctic breeze goes whoosh, dropping the air outside down to minus forty degrees tonight!",
+      "s": 57.44,
+      "e": 65.39,
+      "words": [
+        {
+          "word": "Brrr!",
+          "spoken": "Brrr!",
+          "s": 57.44,
+          "e": 57.814
+        },
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 57.814,
+          "e": 58.001
+        },
+        {
+          "word": "chilly",
+          "spoken": "chilly",
+          "s": 58.001,
+          "e": 58.562
+        },
+        {
+          "word": "Arctic",
+          "spoken": "Arctic",
+          "s": 58.562,
+          "e": 59.124
+        },
+        {
+          "word": "breeze",
+          "spoken": "breeze",
+          "s": 59.124,
+          "e": 59.685
+        },
+        {
+          "word": "goes",
+          "spoken": "goes",
+          "s": 59.685,
+          "e": 60.059
+        },
+        {
+          "word": "whoosh,",
+          "spoken": "whoosh,",
+          "s": 60.059,
+          "e": 60.62
+        },
+        {
+          "word": "dropping",
+          "spoken": "dropping",
+          "s": 60.62,
+          "e": 61.368
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 61.368,
+          "e": 61.649
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 61.649,
+          "e": 61.929
+        },
+        {
+          "word": "outside",
+          "spoken": "outside",
+          "s": 61.929,
+          "e": 62.584
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 62.584,
+          "e": 62.958
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 62.958,
+          "e": 63.145
+        },
+        {
+          "word": "-40°",
+          "spoken": "minus forty degrees",
+          "s": 63.145,
+          "e": 64.735
+        },
+        {
+          "word": "tonight!",
+          "spoken": "tonight!",
+          "s": 64.735,
+          "e": 65.39
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "That is way colder than the inside of your kitchen freezer, yet look who is strolling happily nearby.",
+      "spoken": "That is way colder than the inside of your kitchen freezer, yet look who is strolling happily nearby.",
+      "s": 65.57,
+      "e": 72.27,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 65.57,
+          "e": 65.897
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 65.897,
+          "e": 66.06
+        },
+        {
+          "word": "way",
+          "spoken": "way",
+          "s": 66.06,
+          "e": 66.305
+        },
+        {
+          "word": "colder",
+          "spoken": "colder",
+          "s": 66.305,
+          "e": 66.796
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 66.796,
+          "e": 67.122
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 67.122,
+          "e": 67.368
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 67.368,
+          "e": 67.858
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 67.858,
+          "e": 68.021
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 68.021,
+          "e": 68.348
+        },
+        {
+          "word": "kitchen",
+          "spoken": "kitchen",
+          "s": 68.348,
+          "e": 68.92
+        },
+        {
+          "word": "freezer,",
+          "spoken": "freezer,",
+          "s": 68.92,
+          "e": 69.492
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 69.492,
+          "e": 69.737
+        },
+        {
+          "word": "look",
+          "spoken": "look",
+          "s": 69.737,
+          "e": 70.064
+        },
+        {
+          "word": "who",
+          "spoken": "who",
+          "s": 70.064,
+          "e": 70.309
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 70.309,
+          "e": 70.472
+        },
+        {
+          "word": "strolling",
+          "spoken": "strolling",
+          "s": 70.472,
+          "e": 71.208
+        },
+        {
+          "word": "happily",
+          "spoken": "happily",
+          "s": 71.208,
+          "e": 71.78
+        },
+        {
+          "word": "nearby.",
+          "spoken": "nearby.",
+          "s": 71.78,
+          "e": 72.27
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "It is a fluffy Mama Polar Bear, and right behind her trots her playful little cub named Pip!",
+      "spoken": "It is a fluffy Mama Polar Bear, and right behind her trots her playful little cub named Pip!",
+      "s": 72.35,
+      "e": 78.95,
+      "words": [
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 72.35,
+          "e": 72.528
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 72.528,
+          "e": 72.707
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 72.707,
+          "e": 72.885
+        },
+        {
+          "word": "fluffy",
+          "spoken": "fluffy",
+          "s": 72.885,
+          "e": 73.42
+        },
+        {
+          "word": "Mama",
+          "spoken": "Mama",
+          "s": 73.42,
+          "e": 73.777
+        },
+        {
+          "word": "Polar",
+          "spoken": "Polar",
+          "s": 73.777,
+          "e": 74.223
+        },
+        {
+          "word": "Bear,",
+          "spoken": "Bear,",
+          "s": 74.223,
+          "e": 74.58
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 74.58,
+          "e": 74.847
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 74.847,
+          "e": 75.293
+        },
+        {
+          "word": "behind",
+          "spoken": "behind",
+          "s": 75.293,
+          "e": 75.828
+        },
+        {
+          "word": "her",
+          "spoken": "her",
+          "s": 75.828,
+          "e": 76.096
+        },
+        {
+          "word": "trots",
+          "spoken": "trots",
+          "s": 76.096,
+          "e": 76.542
+        },
+        {
+          "word": "her",
+          "spoken": "her",
+          "s": 76.542,
+          "e": 76.809
+        },
+        {
+          "word": "playful",
+          "spoken": "playful",
+          "s": 76.809,
+          "e": 77.434
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 77.434,
+          "e": 77.969
+        },
+        {
+          "word": "cub",
+          "spoken": "cub",
+          "s": 77.969,
+          "e": 78.236
+        },
+        {
+          "word": "named",
+          "spoken": "named",
+          "s": 78.236,
+          "e": 78.682
+        },
+        {
+          "word": "Pip!",
+          "spoken": "Pip!",
+          "s": 78.682,
+          "e": 78.95
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Crunch, crunch, crunch! Pip's giant snowshoe paws sink gently into the sparkling powder as he chases a snowflake.",
+      "spoken": "Crunch, crunch, crunch! Pip's giant snowshoe paws sink gently into the sparkling powder as he chases a snowflake.",
+      "s": 79.13,
+      "e": 87.48,
+      "words": [
+        {
+          "word": "Crunch,",
+          "spoken": "Crunch,",
+          "s": 79.13,
+          "e": 79.675
+        },
+        {
+          "word": "crunch,",
+          "spoken": "crunch,",
+          "s": 79.675,
+          "e": 80.219
+        },
+        {
+          "word": "crunch!",
+          "spoken": "crunch!",
+          "s": 80.219,
+          "e": 80.764
+        },
+        {
+          "word": "Pip's",
+          "spoken": "Pip's",
+          "s": 80.764,
+          "e": 81.127
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 81.127,
+          "e": 81.581
+        },
+        {
+          "word": "snowshoe",
+          "spoken": "snowshoe",
+          "s": 81.581,
+          "e": 82.307
+        },
+        {
+          "word": "paws",
+          "spoken": "paws",
+          "s": 82.307,
+          "e": 82.67
+        },
+        {
+          "word": "sink",
+          "spoken": "sink",
+          "s": 82.67,
+          "e": 83.033
+        },
+        {
+          "word": "gently",
+          "spoken": "gently",
+          "s": 83.033,
+          "e": 83.577
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 83.577,
+          "e": 83.94
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 83.94,
+          "e": 84.213
+        },
+        {
+          "word": "sparkling",
+          "spoken": "sparkling",
+          "s": 84.213,
+          "e": 85.029
+        },
+        {
+          "word": "powder",
+          "spoken": "powder",
+          "s": 85.029,
+          "e": 85.574
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 85.574,
+          "e": 85.756
+        },
+        {
+          "word": "he",
+          "spoken": "he",
+          "s": 85.756,
+          "e": 85.937
+        },
+        {
+          "word": "chases",
+          "spoken": "chases",
+          "s": 85.937,
+          "e": 86.482
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 86.482,
+          "e": 86.663
+        },
+        {
+          "word": "snowflake.",
+          "spoken": "snowflake.",
+          "s": 86.663,
+          "e": 87.48
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "Wheee! Pip flops onto his round tummy and slides down a sparkly snowbank like a furry white sled!",
+      "spoken": "Wheee! Pip flops onto his round tummy and slides down a sparkly snowbank like a furry white sled!",
+      "s": 87.56,
+      "e": 94.41,
+      "words": [
+        {
+          "word": "Wheee!",
+          "spoken": "Wheee!",
+          "s": 87.56,
+          "e": 87.988
+        },
+        {
+          "word": "Pip",
+          "spoken": "Pip",
+          "s": 87.988,
+          "e": 88.245
+        },
+        {
+          "word": "flops",
+          "spoken": "flops",
+          "s": 88.245,
+          "e": 88.673
+        },
+        {
+          "word": "onto",
+          "spoken": "onto",
+          "s": 88.673,
+          "e": 89.016
+        },
+        {
+          "word": "his",
+          "spoken": "his",
+          "s": 89.016,
+          "e": 89.272
+        },
+        {
+          "word": "round",
+          "spoken": "round",
+          "s": 89.272,
+          "e": 89.701
+        },
+        {
+          "word": "tummy",
+          "spoken": "tummy",
+          "s": 89.701,
+          "e": 90.129
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 90.129,
+          "e": 90.386
+        },
+        {
+          "word": "slides",
+          "spoken": "slides",
+          "s": 90.386,
+          "e": 90.899
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 90.899,
+          "e": 91.242
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 91.242,
+          "e": 91.413
+        },
+        {
+          "word": "sparkly",
+          "spoken": "sparkly",
+          "s": 91.413,
+          "e": 92.012
+        },
+        {
+          "word": "snowbank",
+          "spoken": "snowbank",
+          "s": 92.012,
+          "e": 92.697
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 92.697,
+          "e": 93.04
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 93.04,
+          "e": 93.211
+        },
+        {
+          "word": "furry",
+          "spoken": "furry",
+          "s": 93.211,
+          "e": 93.639
+        },
+        {
+          "word": "white",
+          "spoken": "white",
+          "s": 93.639,
+          "e": 94.067
+        },
+        {
+          "word": "sled!",
+          "spoken": "sled!",
+          "s": 94.067,
+          "e": 94.41
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "Soon the sky turns deep sleepy blue, and Mama Polar Bear knows it is time to build their bed.",
+      "spoken": "Soon the sky turns deep sleepy blue, and Mama Polar Bear knows it is time to build their bed.",
+      "s": 94.59,
+      "e": 101.015,
+      "words": [
+        {
+          "word": "Soon",
+          "spoken": "Soon",
+          "s": 94.59,
+          "e": 94.942
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 94.942,
+          "e": 95.206
+        },
+        {
+          "word": "sky",
+          "spoken": "sky",
+          "s": 95.206,
+          "e": 95.47
+        },
+        {
+          "word": "turns",
+          "spoken": "turns",
+          "s": 95.47,
+          "e": 95.91
+        },
+        {
+          "word": "deep",
+          "spoken": "deep",
+          "s": 95.91,
+          "e": 96.262
+        },
+        {
+          "word": "sleepy",
+          "spoken": "sleepy",
+          "s": 96.262,
+          "e": 96.79
+        },
+        {
+          "word": "blue,",
+          "spoken": "blue,",
+          "s": 96.79,
+          "e": 97.142
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 97.142,
+          "e": 97.406
+        },
+        {
+          "word": "Mama",
+          "spoken": "Mama",
+          "s": 97.406,
+          "e": 97.758
+        },
+        {
+          "word": "Polar",
+          "spoken": "Polar",
+          "s": 97.758,
+          "e": 98.199
+        },
+        {
+          "word": "Bear",
+          "spoken": "Bear",
+          "s": 98.199,
+          "e": 98.551
+        },
+        {
+          "word": "knows",
+          "spoken": "knows",
+          "s": 98.551,
+          "e": 98.991
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 98.991,
+          "e": 99.167
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 99.167,
+          "e": 99.343
+        },
+        {
+          "word": "time",
+          "spoken": "time",
+          "s": 99.343,
+          "e": 99.695
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 99.695,
+          "e": 99.871
+        },
+        {
+          "word": "build",
+          "spoken": "build",
+          "s": 99.871,
+          "e": 100.311
+        },
+        {
+          "word": "their",
+          "spoken": "their",
+          "s": 100.311,
+          "e": 100.751
+        },
+        {
+          "word": "bed.",
+          "spoken": "bed.",
+          "s": 100.751,
+          "e": 101.015
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "She does not look for a tree or a house—instead, she walks straight up to a giant snowdrift!",
+      "spoken": "She does not look for a tree or a house—instead, she walks straight up to a giant snowdrift!",
+      "s": 101.095,
+      "e": 107.17,
+      "words": [
+        {
+          "word": "She",
+          "spoken": "She",
+          "s": 101.095,
+          "e": 101.338
+        },
+        {
+          "word": "does",
+          "spoken": "does",
+          "s": 101.338,
+          "e": 101.662
+        },
+        {
+          "word": "not",
+          "spoken": "not",
+          "s": 101.662,
+          "e": 101.905
+        },
+        {
+          "word": "look",
+          "spoken": "look",
+          "s": 101.905,
+          "e": 102.229
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 102.229,
+          "e": 102.472
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 102.472,
+          "e": 102.634
+        },
+        {
+          "word": "tree",
+          "spoken": "tree",
+          "s": 102.634,
+          "e": 102.958
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 102.958,
+          "e": 103.12
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 103.12,
+          "e": 103.282
+        },
+        {
+          "word": "house—instead,",
+          "spoken": "house—instead,",
+          "s": 103.282,
+          "e": 104.254
+        },
+        {
+          "word": "she",
+          "spoken": "she",
+          "s": 104.254,
+          "e": 104.497
+        },
+        {
+          "word": "walks",
+          "spoken": "walks",
+          "s": 104.497,
+          "e": 104.902
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 104.902,
+          "e": 105.55
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 105.55,
+          "e": 105.712
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 105.712,
+          "e": 105.874
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 105.874,
+          "e": 106.036
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 106.036,
+          "e": 106.441
+        },
+        {
+          "word": "snowdrift!",
+          "spoken": "snowdrift!",
+          "s": 106.441,
+          "e": 107.17
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "Scoop, scoop, swish! Using her strong front paws like cozy snow shovels, Mama Bear digs a secret tunnel.",
+      "spoken": "Scoop, scoop, swish! Using her strong front paws like cozy snow shovels, Mama Bear digs a secret tunnel.",
+      "s": 107.35,
+      "e": 115.225,
+      "words": [
+        {
+          "word": "Scoop,",
+          "spoken": "Scoop,",
+          "s": 107.35,
+          "e": 107.824
+        },
+        {
+          "word": "scoop,",
+          "spoken": "scoop,",
+          "s": 107.824,
+          "e": 108.299
+        },
+        {
+          "word": "swish!",
+          "spoken": "swish!",
+          "s": 108.299,
+          "e": 108.773
+        },
+        {
+          "word": "Using",
+          "spoken": "Using",
+          "s": 108.773,
+          "e": 109.248
+        },
+        {
+          "word": "her",
+          "spoken": "her",
+          "s": 109.248,
+          "e": 109.532
+        },
+        {
+          "word": "strong",
+          "spoken": "strong",
+          "s": 109.532,
+          "e": 110.102
+        },
+        {
+          "word": "front",
+          "spoken": "front",
+          "s": 110.102,
+          "e": 110.576
+        },
+        {
+          "word": "paws",
+          "spoken": "paws",
+          "s": 110.576,
+          "e": 110.955
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 110.955,
+          "e": 111.335
+        },
+        {
+          "word": "cozy",
+          "spoken": "cozy",
+          "s": 111.335,
+          "e": 111.714
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 111.714,
+          "e": 112.094
+        },
+        {
+          "word": "shovels,",
+          "spoken": "shovels,",
+          "s": 112.094,
+          "e": 112.758
+        },
+        {
+          "word": "Mama",
+          "spoken": "Mama",
+          "s": 112.758,
+          "e": 113.138
+        },
+        {
+          "word": "Bear",
+          "spoken": "Bear",
+          "s": 113.138,
+          "e": 113.517
+        },
+        {
+          "word": "digs",
+          "spoken": "digs",
+          "s": 113.517,
+          "e": 113.897
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 113.897,
+          "e": 114.086
+        },
+        {
+          "word": "secret",
+          "spoken": "secret",
+          "s": 114.086,
+          "e": 114.656
+        },
+        {
+          "word": "tunnel.",
+          "spoken": "tunnel.",
+          "s": 114.656,
+          "e": 115.225
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "We tiptoe right behind Pip and crawl inside, where the howling Arctic wind suddenly goes completely quiet.",
+      "spoken": "We tiptoe right behind Pip and crawl inside, where the howling Arctic wind suddenly goes completely quiet.",
+      "s": 115.305,
+      "e": 122.855,
+      "words": [
+        {
+          "word": "We",
+          "spoken": "We",
+          "s": 115.305,
+          "e": 115.477
+        },
+        {
+          "word": "tiptoe",
+          "spoken": "tiptoe",
+          "s": 115.477,
+          "e": 115.991
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 115.991,
+          "e": 116.42
+        },
+        {
+          "word": "behind",
+          "spoken": "behind",
+          "s": 116.42,
+          "e": 116.935
+        },
+        {
+          "word": "Pip",
+          "spoken": "Pip",
+          "s": 116.935,
+          "e": 117.192
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 117.192,
+          "e": 117.45
+        },
+        {
+          "word": "crawl",
+          "spoken": "crawl",
+          "s": 117.45,
+          "e": 117.879
+        },
+        {
+          "word": "inside,",
+          "spoken": "inside,",
+          "s": 117.879,
+          "e": 118.394
+        },
+        {
+          "word": "where",
+          "spoken": "where",
+          "s": 118.394,
+          "e": 118.823
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 118.823,
+          "e": 119.08
+        },
+        {
+          "word": "howling",
+          "spoken": "howling",
+          "s": 119.08,
+          "e": 119.681
+        },
+        {
+          "word": "Arctic",
+          "spoken": "Arctic",
+          "s": 119.681,
+          "e": 120.195
+        },
+        {
+          "word": "wind",
+          "spoken": "wind",
+          "s": 120.195,
+          "e": 120.539
+        },
+        {
+          "word": "suddenly",
+          "spoken": "suddenly",
+          "s": 120.539,
+          "e": 121.225
+        },
+        {
+          "word": "goes",
+          "spoken": "goes",
+          "s": 121.225,
+          "e": 121.568
+        },
+        {
+          "word": "completely",
+          "spoken": "completely",
+          "s": 121.568,
+          "e": 122.426
+        },
+        {
+          "word": "quiet.",
+          "spoken": "quiet.",
+          "s": 122.426,
+          "e": 122.855
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "Whoa! Look around! Mama Bear has carved a glowing, round snow cave that looks just like a cozy igloo.",
+      "spoken": "Whoa! Look around! Mama Bear has carved a glowing, round snow cave that looks just like a cozy igloo.",
+      "s": 122.935,
+      "e": 130.41,
+      "words": [
+        {
+          "word": "Whoa!",
+          "spoken": "Whoa!",
+          "s": 122.935,
+          "e": 123.304
+        },
+        {
+          "word": "Look",
+          "spoken": "Look",
+          "s": 123.304,
+          "e": 123.673
+        },
+        {
+          "word": "around!",
+          "spoken": "around!",
+          "s": 123.673,
+          "e": 124.227
+        },
+        {
+          "word": "Mama",
+          "spoken": "Mama",
+          "s": 124.227,
+          "e": 124.596
+        },
+        {
+          "word": "Bear",
+          "spoken": "Bear",
+          "s": 124.596,
+          "e": 124.965
+        },
+        {
+          "word": "has",
+          "spoken": "has",
+          "s": 124.965,
+          "e": 125.242
+        },
+        {
+          "word": "carved",
+          "spoken": "carved",
+          "s": 125.242,
+          "e": 125.796
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 125.796,
+          "e": 125.98
+        },
+        {
+          "word": "glowing,",
+          "spoken": "glowing,",
+          "s": 125.98,
+          "e": 126.626
+        },
+        {
+          "word": "round",
+          "spoken": "round",
+          "s": 126.626,
+          "e": 127.088
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 127.088,
+          "e": 127.457
+        },
+        {
+          "word": "cave",
+          "spoken": "cave",
+          "s": 127.457,
+          "e": 127.826
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 127.826,
+          "e": 128.195
+        },
+        {
+          "word": "looks",
+          "spoken": "looks",
+          "s": 128.195,
+          "e": 128.657
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 128.657,
+          "e": 129.026
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 129.026,
+          "e": 129.395
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 129.395,
+          "e": 129.579
+        },
+        {
+          "word": "cozy",
+          "spoken": "cozy",
+          "s": 129.579,
+          "e": 129.949
+        },
+        {
+          "word": "igloo.",
+          "spoken": "igloo.",
+          "s": 129.949,
+          "e": 130.41
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "She even dug a neat little shelf inside so the warmest air rises right up where they curl together.",
+      "spoken": "She even dug a neat little shelf inside so the warmest air rises right up where they curl together.",
+      "s": 130.49,
+      "e": 137.29,
+      "words": [
+        {
+          "word": "She",
+          "spoken": "She",
+          "s": 130.49,
+          "e": 130.742
+        },
+        {
+          "word": "even",
+          "spoken": "even",
+          "s": 130.742,
+          "e": 131.078
+        },
+        {
+          "word": "dug",
+          "spoken": "dug",
+          "s": 131.078,
+          "e": 131.33
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 131.33,
+          "e": 131.497
+        },
+        {
+          "word": "neat",
+          "spoken": "neat",
+          "s": 131.497,
+          "e": 131.833
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 131.833,
+          "e": 132.337
+        },
+        {
+          "word": "shelf",
+          "spoken": "shelf",
+          "s": 132.337,
+          "e": 132.757
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 132.757,
+          "e": 133.26
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 133.26,
+          "e": 133.428
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 133.428,
+          "e": 133.68
+        },
+        {
+          "word": "warmest",
+          "spoken": "warmest",
+          "s": 133.68,
+          "e": 134.268
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 134.268,
+          "e": 134.52
+        },
+        {
+          "word": "rises",
+          "spoken": "rises",
+          "s": 134.52,
+          "e": 134.939
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 134.939,
+          "e": 135.359
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 135.359,
+          "e": 135.527
+        },
+        {
+          "word": "where",
+          "spoken": "where",
+          "s": 135.527,
+          "e": 135.947
+        },
+        {
+          "word": "they",
+          "spoken": "they",
+          "s": 135.947,
+          "e": 136.283
+        },
+        {
+          "word": "curl",
+          "spoken": "curl",
+          "s": 136.283,
+          "e": 136.618
+        },
+        {
+          "word": "together.",
+          "spoken": "together.",
+          "s": 136.618,
+          "e": 137.29
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "Wait a second—how can a bedroom made of freezing snow actually keep a baby bear warm all night?",
+      "spoken": "Wait a second—how can a bedroom made of freezing snow actually keep a baby bear warm all night?",
+      "s": 137.47,
+      "e": 144.37,
+      "words": [
+        {
+          "word": "Wait",
+          "spoken": "Wait",
+          "s": 137.47,
+          "e": 137.819
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 137.819,
+          "e": 137.994
+        },
+        {
+          "word": "second—how",
+          "spoken": "second—how",
+          "s": 137.994,
+          "e": 138.78
+        },
+        {
+          "word": "can",
+          "spoken": "can",
+          "s": 138.78,
+          "e": 139.042
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 139.042,
+          "e": 139.217
+        },
+        {
+          "word": "bedroom",
+          "spoken": "bedroom",
+          "s": 139.217,
+          "e": 139.828
+        },
+        {
+          "word": "made",
+          "spoken": "made",
+          "s": 139.828,
+          "e": 140.178
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 140.178,
+          "e": 140.352
+        },
+        {
+          "word": "freezing",
+          "spoken": "freezing",
+          "s": 140.352,
+          "e": 141.051
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 141.051,
+          "e": 141.4
+        },
+        {
+          "word": "actually",
+          "spoken": "actually",
+          "s": 141.4,
+          "e": 142.099
+        },
+        {
+          "word": "keep",
+          "spoken": "keep",
+          "s": 142.099,
+          "e": 142.448
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 142.448,
+          "e": 142.623
+        },
+        {
+          "word": "baby",
+          "spoken": "baby",
+          "s": 142.623,
+          "e": 142.973
+        },
+        {
+          "word": "bear",
+          "spoken": "bear",
+          "s": 142.973,
+          "e": 143.322
+        },
+        {
+          "word": "warm",
+          "spoken": "warm",
+          "s": 143.322,
+          "e": 143.671
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 143.671,
+          "e": 143.933
+        },
+        {
+          "word": "night?",
+          "spoken": "night?",
+          "s": 143.933,
+          "e": 144.37
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "Let's pop on our magical [x-ray|X-Ray] goggles and peek closely at Pip's fluffy coat to find the first secret!",
+      "spoken": "Let's pop on our magical x-ray goggles and peek closely at Pip's fluffy coat to find the first secret!",
+      "s": 144.55,
+      "e": 151.85,
+      "words": [
+        {
+          "word": "Let's",
+          "spoken": "Let's",
+          "s": 144.55,
+          "e": 144.915
+        },
+        {
+          "word": "pop",
+          "spoken": "pop",
+          "s": 144.915,
+          "e": 145.189
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 145.189,
+          "e": 145.371
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 145.371,
+          "e": 145.645
+        },
+        {
+          "word": "magical",
+          "spoken": "magical",
+          "s": 145.645,
+          "e": 146.284
+        },
+        {
+          "word": "X-Ray",
+          "spoken": "x-ray",
+          "s": 146.284,
+          "e": 146.649
+        },
+        {
+          "word": "goggles",
+          "spoken": "goggles",
+          "s": 146.649,
+          "e": 147.288
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 147.288,
+          "e": 147.561
+        },
+        {
+          "word": "peek",
+          "spoken": "peek",
+          "s": 147.561,
+          "e": 147.926
+        },
+        {
+          "word": "closely",
+          "spoken": "closely",
+          "s": 147.926,
+          "e": 148.565
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 148.565,
+          "e": 148.748
+        },
+        {
+          "word": "Pip's",
+          "spoken": "Pip's",
+          "s": 148.748,
+          "e": 149.113
+        },
+        {
+          "word": "fluffy",
+          "spoken": "fluffy",
+          "s": 149.113,
+          "e": 149.66
+        },
+        {
+          "word": "coat",
+          "spoken": "coat",
+          "s": 149.66,
+          "e": 150.025
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 150.025,
+          "e": 150.208
+        },
+        {
+          "word": "find",
+          "spoken": "find",
+          "s": 150.208,
+          "e": 150.573
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 150.573,
+          "e": 150.846
+        },
+        {
+          "word": "first",
+          "spoken": "first",
+          "s": 150.846,
+          "e": 151.303
+        },
+        {
+          "word": "secret!",
+          "spoken": "secret!",
+          "s": 151.303,
+          "e": 151.85
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "Look closer at Pip's fur! Even though he looks snowy white, each single hair is not white at all.",
+      "spoken": "Look closer at Pip's fur! Even though he looks snowy white, each single hair is not white at all.",
+      "s": 152.03,
+      "e": 158.48,
+      "words": [
+        {
+          "word": "Look",
+          "spoken": "Look",
+          "s": 152.03,
+          "e": 152.374
+        },
+        {
+          "word": "closer",
+          "spoken": "closer",
+          "s": 152.374,
+          "e": 152.89
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 152.89,
+          "e": 153.062
+        },
+        {
+          "word": "Pip's",
+          "spoken": "Pip's",
+          "s": 153.062,
+          "e": 153.406
+        },
+        {
+          "word": "fur!",
+          "spoken": "fur!",
+          "s": 153.406,
+          "e": 153.664
+        },
+        {
+          "word": "Even",
+          "spoken": "Even",
+          "s": 153.664,
+          "e": 154.008
+        },
+        {
+          "word": "though",
+          "spoken": "though",
+          "s": 154.008,
+          "e": 154.524
+        },
+        {
+          "word": "he",
+          "spoken": "he",
+          "s": 154.524,
+          "e": 154.696
+        },
+        {
+          "word": "looks",
+          "spoken": "looks",
+          "s": 154.696,
+          "e": 155.126
+        },
+        {
+          "word": "snowy",
+          "spoken": "snowy",
+          "s": 155.126,
+          "e": 155.556
+        },
+        {
+          "word": "white,",
+          "spoken": "white,",
+          "s": 155.556,
+          "e": 155.986
+        },
+        {
+          "word": "each",
+          "spoken": "each",
+          "s": 155.986,
+          "e": 156.33
+        },
+        {
+          "word": "single",
+          "spoken": "single",
+          "s": 156.33,
+          "e": 156.846
+        },
+        {
+          "word": "hair",
+          "spoken": "hair",
+          "s": 156.846,
+          "e": 157.19
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 157.19,
+          "e": 157.362
+        },
+        {
+          "word": "not",
+          "spoken": "not",
+          "s": 157.362,
+          "e": 157.62
+        },
+        {
+          "word": "white",
+          "spoken": "white",
+          "s": 157.62,
+          "e": 158.05
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 158.05,
+          "e": 158.222
+        },
+        {
+          "word": "all.",
+          "spoken": "all.",
+          "s": 158.222,
+          "e": 158.48
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "Every polar bear hair is actually a clear, hollow tube, just like a tiny see-through drinking straw!",
+      "spoken": "Every polar bear hair is actually a clear, hollow tube, just like a tiny see-through drinking straw!",
+      "s": 158.56,
+      "e": 165.46,
+      "words": [
+        {
+          "word": "Every",
+          "spoken": "Every",
+          "s": 158.56,
+          "e": 158.981
+        },
+        {
+          "word": "polar",
+          "spoken": "polar",
+          "s": 158.981,
+          "e": 159.401
+        },
+        {
+          "word": "bear",
+          "spoken": "bear",
+          "s": 159.401,
+          "e": 159.738
+        },
+        {
+          "word": "hair",
+          "spoken": "hair",
+          "s": 159.738,
+          "e": 160.075
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 160.075,
+          "e": 160.243
+        },
+        {
+          "word": "actually",
+          "spoken": "actually",
+          "s": 160.243,
+          "e": 160.916
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 160.916,
+          "e": 161.084
+        },
+        {
+          "word": "clear,",
+          "spoken": "clear,",
+          "s": 161.084,
+          "e": 161.505
+        },
+        {
+          "word": "hollow",
+          "spoken": "hollow",
+          "s": 161.505,
+          "e": 162.01
+        },
+        {
+          "word": "tube,",
+          "spoken": "tube,",
+          "s": 162.01,
+          "e": 162.347
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 162.347,
+          "e": 162.683
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 162.683,
+          "e": 163.02
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 163.02,
+          "e": 163.188
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 163.188,
+          "e": 163.525
+        },
+        {
+          "word": "see-through",
+          "spoken": "see-through",
+          "s": 163.525,
+          "e": 164.366
+        },
+        {
+          "word": "drinking",
+          "spoken": "drinking",
+          "s": 164.366,
+          "e": 165.039
+        },
+        {
+          "word": "straw!",
+          "spoken": "straw!",
+          "s": 165.039,
+          "e": 165.46
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "When bright sunlight or moonlight hits those hollow tubes, the light bounces around like millions of tiny snow mirrors.",
+      "spoken": "When bright sunlight or moonlight hits those hollow tubes, the light bounces around like millions of tiny snow mirrors.",
+      "s": 165.64,
+      "e": 173.74,
+      "words": [
+        {
+          "word": "When",
+          "spoken": "When",
+          "s": 165.64,
+          "e": 165.967
+        },
+        {
+          "word": "bright",
+          "spoken": "bright",
+          "s": 165.967,
+          "e": 166.458
+        },
+        {
+          "word": "sunlight",
+          "spoken": "sunlight",
+          "s": 166.458,
+          "e": 167.113
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 167.113,
+          "e": 167.276
+        },
+        {
+          "word": "moonlight",
+          "spoken": "moonlight",
+          "s": 167.276,
+          "e": 168.013
+        },
+        {
+          "word": "hits",
+          "spoken": "hits",
+          "s": 168.013,
+          "e": 168.34
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 168.34,
+          "e": 168.749
+        },
+        {
+          "word": "hollow",
+          "spoken": "hollow",
+          "s": 168.749,
+          "e": 169.24
+        },
+        {
+          "word": "tubes,",
+          "spoken": "tubes,",
+          "s": 169.24,
+          "e": 169.649
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 169.649,
+          "e": 169.895
+        },
+        {
+          "word": "light",
+          "spoken": "light",
+          "s": 169.895,
+          "e": 170.304
+        },
+        {
+          "word": "bounces",
+          "spoken": "bounces",
+          "s": 170.304,
+          "e": 170.876
+        },
+        {
+          "word": "around",
+          "spoken": "around",
+          "s": 170.876,
+          "e": 171.367
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 171.367,
+          "e": 171.695
+        },
+        {
+          "word": "millions",
+          "spoken": "millions",
+          "s": 171.695,
+          "e": 172.349
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 172.349,
+          "e": 172.513
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 172.513,
+          "e": 172.84
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 172.84,
+          "e": 173.167
+        },
+        {
+          "word": "mirrors.",
+          "spoken": "mirrors.",
+          "s": 173.167,
+          "e": 173.74
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "That bouncing light tricks our eyes into seeing bright white fluff, helping polar bears blend into the snow!",
+      "spoken": "That bouncing light tricks our eyes into seeing bright white fluff, helping polar bears blend into the snow!",
+      "s": 173.82,
+      "e": 180.82,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 173.82,
+          "e": 174.135
+        },
+        {
+          "word": "bouncing",
+          "spoken": "bouncing",
+          "s": 174.135,
+          "e": 174.764
+        },
+        {
+          "word": "light",
+          "spoken": "light",
+          "s": 174.764,
+          "e": 175.157
+        },
+        {
+          "word": "tricks",
+          "spoken": "tricks",
+          "s": 175.157,
+          "e": 175.629
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 175.629,
+          "e": 175.865
+        },
+        {
+          "word": "eyes",
+          "spoken": "eyes",
+          "s": 175.865,
+          "e": 176.18
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 176.18,
+          "e": 176.494
+        },
+        {
+          "word": "seeing",
+          "spoken": "seeing",
+          "s": 176.494,
+          "e": 176.966
+        },
+        {
+          "word": "bright",
+          "spoken": "bright",
+          "s": 176.966,
+          "e": 177.438
+        },
+        {
+          "word": "white",
+          "spoken": "white",
+          "s": 177.438,
+          "e": 177.831
+        },
+        {
+          "word": "fluff,",
+          "spoken": "fluff,",
+          "s": 177.831,
+          "e": 178.224
+        },
+        {
+          "word": "helping",
+          "spoken": "helping",
+          "s": 178.224,
+          "e": 178.775
+        },
+        {
+          "word": "polar",
+          "spoken": "polar",
+          "s": 178.775,
+          "e": 179.168
+        },
+        {
+          "word": "bears",
+          "spoken": "bears",
+          "s": 179.168,
+          "e": 179.562
+        },
+        {
+          "word": "blend",
+          "spoken": "blend",
+          "s": 179.562,
+          "e": 179.955
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 179.955,
+          "e": 180.269
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 180.269,
+          "e": 180.505
+        },
+        {
+          "word": "snow!",
+          "spoken": "snow!",
+          "s": 180.505,
+          "e": 180.82
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "Even better, those hollow air-filled tubes trap warm air close to Pip's body like a puffy winter jacket.",
+      "spoken": "Even better, those hollow air-filled tubes trap warm air close to Pip's body like a puffy winter jacket.",
+      "s": 181,
+      "e": 188.275,
+      "words": [
+        {
+          "word": "Even",
+          "spoken": "Even",
+          "s": 181,
+          "e": 181.346
+        },
+        {
+          "word": "better,",
+          "spoken": "better,",
+          "s": 181.346,
+          "e": 181.866
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 181.866,
+          "e": 182.299
+        },
+        {
+          "word": "hollow",
+          "spoken": "hollow",
+          "s": 182.299,
+          "e": 182.819
+        },
+        {
+          "word": "air-filled",
+          "spoken": "air-filled",
+          "s": 182.819,
+          "e": 183.598
+        },
+        {
+          "word": "tubes",
+          "spoken": "tubes",
+          "s": 183.598,
+          "e": 184.031
+        },
+        {
+          "word": "trap",
+          "spoken": "trap",
+          "s": 184.031,
+          "e": 184.378
+        },
+        {
+          "word": "warm",
+          "spoken": "warm",
+          "s": 184.378,
+          "e": 184.724
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 184.724,
+          "e": 184.984
+        },
+        {
+          "word": "close",
+          "spoken": "close",
+          "s": 184.984,
+          "e": 185.417
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 185.417,
+          "e": 185.59
+        },
+        {
+          "word": "Pip's",
+          "spoken": "Pip's",
+          "s": 185.59,
+          "e": 185.937
+        },
+        {
+          "word": "body",
+          "spoken": "body",
+          "s": 185.937,
+          "e": 186.283
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 186.283,
+          "e": 186.629
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 186.629,
+          "e": 186.803
+        },
+        {
+          "word": "puffy",
+          "spoken": "puffy",
+          "s": 186.803,
+          "e": 187.236
+        },
+        {
+          "word": "winter",
+          "spoken": "winter",
+          "s": 187.236,
+          "e": 187.755
+        },
+        {
+          "word": "jacket.",
+          "spoken": "jacket.",
+          "s": 187.755,
+          "e": 188.275
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": "Now let's zoom past the clear fur for secret number two—get ready for a super surprising color!",
+      "spoken": "Now let's zoom past the clear fur for secret number two—get ready for a super surprising color!",
+      "s": 188.355,
+      "e": 194.955,
+      "words": [
+        {
+          "word": "Now",
+          "spoken": "Now",
+          "s": 188.355,
+          "e": 188.612
+        },
+        {
+          "word": "let's",
+          "spoken": "let's",
+          "s": 188.612,
+          "e": 188.955
+        },
+        {
+          "word": "zoom",
+          "spoken": "zoom",
+          "s": 188.955,
+          "e": 189.298
+        },
+        {
+          "word": "past",
+          "spoken": "past",
+          "s": 189.298,
+          "e": 189.641
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 189.641,
+          "e": 189.898
+        },
+        {
+          "word": "clear",
+          "spoken": "clear",
+          "s": 189.898,
+          "e": 190.326
+        },
+        {
+          "word": "fur",
+          "spoken": "fur",
+          "s": 190.326,
+          "e": 190.584
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 190.584,
+          "e": 190.841
+        },
+        {
+          "word": "secret",
+          "spoken": "secret",
+          "s": 190.841,
+          "e": 191.355
+        },
+        {
+          "word": "number",
+          "spoken": "number",
+          "s": 191.355,
+          "e": 191.869
+        },
+        {
+          "word": "two—get",
+          "spoken": "two—get",
+          "s": 191.869,
+          "e": 192.384
+        },
+        {
+          "word": "ready",
+          "spoken": "ready",
+          "s": 192.384,
+          "e": 192.812
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 192.812,
+          "e": 193.069
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 193.069,
+          "e": 193.241
+        },
+        {
+          "word": "super",
+          "spoken": "super",
+          "s": 193.241,
+          "e": 193.669
+        },
+        {
+          "word": "surprising",
+          "spoken": "surprising",
+          "s": 193.669,
+          "e": 194.526
+        },
+        {
+          "word": "color!",
+          "spoken": "color!",
+          "s": 194.526,
+          "e": 194.955
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "text": "Underneath all that fluffy fur, a polar bear's skin is actually jet-black from the tip of their nose to tail!",
+      "spoken": "Underneath all that fluffy fur, a polar bear's skin is actually jet-black from the tip of their nose to tail!",
+      "s": 195.135,
+      "e": 202.535,
+      "words": [
+        {
+          "word": "Underneath",
+          "spoken": "Underneath",
+          "s": 195.135,
+          "e": 195.986
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 195.986,
+          "e": 196.241
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 196.241,
+          "e": 196.581
+        },
+        {
+          "word": "fluffy",
+          "spoken": "fluffy",
+          "s": 196.581,
+          "e": 197.091
+        },
+        {
+          "word": "fur,",
+          "spoken": "fur,",
+          "s": 197.091,
+          "e": 197.346
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 197.346,
+          "e": 197.517
+        },
+        {
+          "word": "polar",
+          "spoken": "polar",
+          "s": 197.517,
+          "e": 197.942
+        },
+        {
+          "word": "bear's",
+          "spoken": "bear's",
+          "s": 197.942,
+          "e": 198.367
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 198.367,
+          "e": 198.707
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 198.707,
+          "e": 198.878
+        },
+        {
+          "word": "actually",
+          "spoken": "actually",
+          "s": 198.878,
+          "e": 199.558
+        },
+        {
+          "word": "jet-black",
+          "spoken": "jet-black",
+          "s": 199.558,
+          "e": 200.238
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 200.238,
+          "e": 200.579
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 200.579,
+          "e": 200.834
+        },
+        {
+          "word": "tip",
+          "spoken": "tip",
+          "s": 200.834,
+          "e": 201.089
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 201.089,
+          "e": 201.259
+        },
+        {
+          "word": "their",
+          "spoken": "their",
+          "s": 201.259,
+          "e": 201.684
+        },
+        {
+          "word": "nose",
+          "spoken": "nose",
+          "s": 201.684,
+          "e": 202.025
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 202.025,
+          "e": 202.195
+        },
+        {
+          "word": "tail!",
+          "spoken": "tail!",
+          "s": 202.195,
+          "e": 202.535
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "text": "Why black? Because dark colors soak up warm sunshine way faster than light colors do on a bright day!",
+      "spoken": "Why black? Because dark colors soak up warm sunshine way faster than light colors do on a bright day!",
+      "s": 202.715,
+      "e": 209.54,
+      "words": [
+        {
+          "word": "Why",
+          "spoken": "Why",
+          "s": 202.715,
+          "e": 202.965
+        },
+        {
+          "word": "black?",
+          "spoken": "black?",
+          "s": 202.965,
+          "e": 203.381
+        },
+        {
+          "word": "Because",
+          "spoken": "Because",
+          "s": 203.381,
+          "e": 203.963
+        },
+        {
+          "word": "dark",
+          "spoken": "dark",
+          "s": 203.963,
+          "e": 204.296
+        },
+        {
+          "word": "colors",
+          "spoken": "colors",
+          "s": 204.296,
+          "e": 204.796
+        },
+        {
+          "word": "soak",
+          "spoken": "soak",
+          "s": 204.796,
+          "e": 205.129
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 205.129,
+          "e": 205.295
+        },
+        {
+          "word": "warm",
+          "spoken": "warm",
+          "s": 205.295,
+          "e": 205.628
+        },
+        {
+          "word": "sunshine",
+          "spoken": "sunshine",
+          "s": 205.628,
+          "e": 206.294
+        },
+        {
+          "word": "way",
+          "spoken": "way",
+          "s": 206.294,
+          "e": 206.544
+        },
+        {
+          "word": "faster",
+          "spoken": "faster",
+          "s": 206.544,
+          "e": 207.043
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 207.043,
+          "e": 207.376
+        },
+        {
+          "word": "light",
+          "spoken": "light",
+          "s": 207.376,
+          "e": 207.792
+        },
+        {
+          "word": "colors",
+          "spoken": "colors",
+          "s": 207.792,
+          "e": 208.292
+        },
+        {
+          "word": "do",
+          "spoken": "do",
+          "s": 208.292,
+          "e": 208.458
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 208.458,
+          "e": 208.624
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 208.624,
+          "e": 208.791
+        },
+        {
+          "word": "bright",
+          "spoken": "bright",
+          "s": 208.791,
+          "e": 209.29
+        },
+        {
+          "word": "day!",
+          "spoken": "day!",
+          "s": 209.29,
+          "e": 209.54
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "text": "Think about wearing a dark shirt outside in the sun—it feels extra toasty, and Pip's skin does the exact same thing!",
+      "spoken": "Think about wearing a dark shirt outside in the sun—it feels extra toasty, and Pip's skin does the exact same thing!",
+      "s": 209.72,
+      "e": 217.67,
+      "words": [
+        {
+          "word": "Think",
+          "spoken": "Think",
+          "s": 209.72,
+          "e": 210.147
+        },
+        {
+          "word": "about",
+          "spoken": "about",
+          "s": 210.147,
+          "e": 210.575
+        },
+        {
+          "word": "wearing",
+          "spoken": "wearing",
+          "s": 210.575,
+          "e": 211.173
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 211.173,
+          "e": 211.344
+        },
+        {
+          "word": "dark",
+          "spoken": "dark",
+          "s": 211.344,
+          "e": 211.686
+        },
+        {
+          "word": "shirt",
+          "spoken": "shirt",
+          "s": 211.686,
+          "e": 212.114
+        },
+        {
+          "word": "outside",
+          "spoken": "outside",
+          "s": 212.114,
+          "e": 212.712
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 212.712,
+          "e": 212.883
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 212.883,
+          "e": 213.139
+        },
+        {
+          "word": "sun—it",
+          "spoken": "sun—it",
+          "s": 213.139,
+          "e": 213.567
+        },
+        {
+          "word": "feels",
+          "spoken": "feels",
+          "s": 213.567,
+          "e": 213.994
+        },
+        {
+          "word": "extra",
+          "spoken": "extra",
+          "s": 213.994,
+          "e": 214.422
+        },
+        {
+          "word": "toasty,",
+          "spoken": "toasty,",
+          "s": 214.422,
+          "e": 214.935
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 214.935,
+          "e": 215.191
+        },
+        {
+          "word": "Pip's",
+          "spoken": "Pip's",
+          "s": 215.191,
+          "e": 215.533
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 215.533,
+          "e": 215.875
+        },
+        {
+          "word": "does",
+          "spoken": "does",
+          "s": 215.875,
+          "e": 216.217
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 216.217,
+          "e": 216.473
+        },
+        {
+          "word": "exact",
+          "spoken": "exact",
+          "s": 216.473,
+          "e": 216.901
+        },
+        {
+          "word": "same",
+          "spoken": "same",
+          "s": 216.901,
+          "e": 217.243
+        },
+        {
+          "word": "thing!",
+          "spoken": "thing!",
+          "s": 217.243,
+          "e": 217.67
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "text": "And right under that jet-black skin sits secret number three: a thick, squishy blanket of fat called blubber.",
+      "spoken": "And right under that jet-black skin sits secret number three: a thick, squishy blanket of fat called blubber.",
+      "s": 217.85,
+      "e": 225.175,
+      "words": [
+        {
+          "word": "And",
+          "spoken": "And",
+          "s": 217.85,
+          "e": 218.097
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 218.097,
+          "e": 218.508
+        },
+        {
+          "word": "under",
+          "spoken": "under",
+          "s": 218.508,
+          "e": 218.92
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 218.92,
+          "e": 219.249
+        },
+        {
+          "word": "jet-black",
+          "spoken": "jet-black",
+          "s": 219.249,
+          "e": 219.908
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 219.908,
+          "e": 220.237
+        },
+        {
+          "word": "sits",
+          "spoken": "sits",
+          "s": 220.237,
+          "e": 220.566
+        },
+        {
+          "word": "secret",
+          "spoken": "secret",
+          "s": 220.566,
+          "e": 221.06
+        },
+        {
+          "word": "number",
+          "spoken": "number",
+          "s": 221.06,
+          "e": 221.554
+        },
+        {
+          "word": "three:",
+          "spoken": "three:",
+          "s": 221.554,
+          "e": 221.965
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 221.965,
+          "e": 222.13
+        },
+        {
+          "word": "thick,",
+          "spoken": "thick,",
+          "s": 222.13,
+          "e": 222.541
+        },
+        {
+          "word": "squishy",
+          "spoken": "squishy",
+          "s": 222.541,
+          "e": 223.117
+        },
+        {
+          "word": "blanket",
+          "spoken": "blanket",
+          "s": 223.117,
+          "e": 223.694
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 223.694,
+          "e": 223.858
+        },
+        {
+          "word": "fat",
+          "spoken": "fat",
+          "s": 223.858,
+          "e": 224.105
+        },
+        {
+          "word": "called",
+          "spoken": "called",
+          "s": 224.105,
+          "e": 224.599
+        },
+        {
+          "word": "blubber.",
+          "spoken": "blubber.",
+          "s": 224.599,
+          "e": 225.175
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "text": "This cozy blubber layer can be [four inches|4 Inches] thick—about as thick as a stack of fluffy breakfast pancakes!",
+      "spoken": "This cozy blubber layer can be four inches thick—about as thick as a stack of fluffy breakfast pancakes!",
+      "s": 225.255,
+      "e": 232.43,
+      "words": [
+        {
+          "word": "This",
+          "spoken": "This",
+          "s": 225.255,
+          "e": 225.589
+        },
+        {
+          "word": "cozy",
+          "spoken": "cozy",
+          "s": 225.589,
+          "e": 225.922
+        },
+        {
+          "word": "blubber",
+          "spoken": "blubber",
+          "s": 225.922,
+          "e": 226.506
+        },
+        {
+          "word": "layer",
+          "spoken": "layer",
+          "s": 226.506,
+          "e": 226.924
+        },
+        {
+          "word": "can",
+          "spoken": "can",
+          "s": 226.924,
+          "e": 227.174
+        },
+        {
+          "word": "be",
+          "spoken": "be",
+          "s": 227.174,
+          "e": 227.341
+        },
+        {
+          "word": "4 Inches",
+          "spoken": "four inches",
+          "s": 227.341,
+          "e": 228.175
+        },
+        {
+          "word": "thick—about",
+          "spoken": "thick—about",
+          "s": 228.175,
+          "e": 229.009
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 229.009,
+          "e": 229.176
+        },
+        {
+          "word": "thick",
+          "spoken": "thick",
+          "s": 229.176,
+          "e": 229.593
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 229.593,
+          "e": 229.76
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 229.76,
+          "e": 229.927
+        },
+        {
+          "word": "stack",
+          "spoken": "stack",
+          "s": 229.927,
+          "e": 230.344
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 230.344,
+          "e": 230.511
+        },
+        {
+          "word": "fluffy",
+          "spoken": "fluffy",
+          "s": 230.511,
+          "e": 231.012
+        },
+        {
+          "word": "breakfast",
+          "spoken": "breakfast",
+          "s": 231.012,
+          "e": 231.763
+        },
+        {
+          "word": "pancakes!",
+          "spoken": "pancakes!",
+          "s": 231.763,
+          "e": 232.43
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "text": "Even their big furry paws have tiny bumpy pads underneath, like built-in snow boots that keep them from slipping on ice!",
+      "spoken": "Even their big furry paws have tiny bumpy pads underneath, like built-in snow boots that keep them from slipping on ice!",
+      "s": 232.61,
+      "e": 240.56,
+      "words": [
+        {
+          "word": "Even",
+          "spoken": "Even",
+          "s": 232.61,
+          "e": 232.938
+        },
+        {
+          "word": "their",
+          "spoken": "their",
+          "s": 232.938,
+          "e": 233.348
+        },
+        {
+          "word": "big",
+          "spoken": "big",
+          "s": 233.348,
+          "e": 233.594
+        },
+        {
+          "word": "furry",
+          "spoken": "furry",
+          "s": 233.594,
+          "e": 234.003
+        },
+        {
+          "word": "paws",
+          "spoken": "paws",
+          "s": 234.003,
+          "e": 234.331
+        },
+        {
+          "word": "have",
+          "spoken": "have",
+          "s": 234.331,
+          "e": 234.659
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 234.659,
+          "e": 234.987
+        },
+        {
+          "word": "bumpy",
+          "spoken": "bumpy",
+          "s": 234.987,
+          "e": 235.397
+        },
+        {
+          "word": "pads",
+          "spoken": "pads",
+          "s": 235.397,
+          "e": 235.724
+        },
+        {
+          "word": "underneath,",
+          "spoken": "underneath,",
+          "s": 235.724,
+          "e": 236.544
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 236.544,
+          "e": 236.872
+        },
+        {
+          "word": "built-in",
+          "spoken": "built-in",
+          "s": 236.872,
+          "e": 237.446
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 237.446,
+          "e": 237.773
+        },
+        {
+          "word": "boots",
+          "spoken": "boots",
+          "s": 237.773,
+          "e": 238.183
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 238.183,
+          "e": 238.511
+        },
+        {
+          "word": "keep",
+          "spoken": "keep",
+          "s": 238.511,
+          "e": 238.839
+        },
+        {
+          "word": "them",
+          "spoken": "them",
+          "s": 238.839,
+          "e": 239.167
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 239.167,
+          "e": 239.495
+        },
+        {
+          "word": "slipping",
+          "spoken": "slipping",
+          "s": 239.495,
+          "e": 240.15
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 240.15,
+          "e": 240.314
+        },
+        {
+          "word": "ice!",
+          "spoken": "ice!",
+          "s": 240.314,
+          "e": 240.56
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "text": "Now, how does their snow cave help? Believe it or not, fluffy snow is packed with tiny trapped air pockets.",
+      "spoken": "Now, how does their snow cave help? Believe it or not, fluffy snow is packed with tiny trapped air pockets.",
+      "s": 240.74,
+      "e": 248.04,
+      "words": [
+        {
+          "word": "Now,",
+          "spoken": "Now,",
+          "s": 240.74,
+          "e": 241.001
+        },
+        {
+          "word": "how",
+          "spoken": "how",
+          "s": 241.001,
+          "e": 241.261
+        },
+        {
+          "word": "does",
+          "spoken": "does",
+          "s": 241.261,
+          "e": 241.609
+        },
+        {
+          "word": "their",
+          "spoken": "their",
+          "s": 241.609,
+          "e": 242.044
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 242.044,
+          "e": 242.391
+        },
+        {
+          "word": "cave",
+          "spoken": "cave",
+          "s": 242.391,
+          "e": 242.739
+        },
+        {
+          "word": "help?",
+          "spoken": "help?",
+          "s": 242.739,
+          "e": 243.086
+        },
+        {
+          "word": "Believe",
+          "spoken": "Believe",
+          "s": 243.086,
+          "e": 243.695
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 243.695,
+          "e": 243.869
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 243.869,
+          "e": 244.042
+        },
+        {
+          "word": "not,",
+          "spoken": "not,",
+          "s": 244.042,
+          "e": 244.303
+        },
+        {
+          "word": "fluffy",
+          "spoken": "fluffy",
+          "s": 244.303,
+          "e": 244.825
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 244.825,
+          "e": 245.172
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 245.172,
+          "e": 245.346
+        },
+        {
+          "word": "packed",
+          "spoken": "packed",
+          "s": 245.346,
+          "e": 245.867
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 245.867,
+          "e": 246.215
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 246.215,
+          "e": 246.563
+        },
+        {
+          "word": "trapped",
+          "spoken": "trapped",
+          "s": 246.563,
+          "e": 247.171
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 247.171,
+          "e": 247.432
+        },
+        {
+          "word": "pockets.",
+          "spoken": "pockets.",
+          "s": 247.432,
+          "e": 248.04
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "text": "Those air pockets act like a giant puffy quilt, keeping Mama and Pip's body heat trapped right inside the den.",
+      "spoken": "Those air pockets act like a giant puffy quilt, keeping Mama and Pip's body heat trapped right inside the den.",
+      "s": 248.12,
+      "e": 255.92,
+      "words": [
+        {
+          "word": "Those",
+          "spoken": "Those",
+          "s": 248.12,
+          "e": 248.558
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 248.558,
+          "e": 248.821
+        },
+        {
+          "word": "pockets",
+          "spoken": "pockets",
+          "s": 248.821,
+          "e": 249.435
+        },
+        {
+          "word": "act",
+          "spoken": "act",
+          "s": 249.435,
+          "e": 249.698
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 249.698,
+          "e": 250.048
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 250.048,
+          "e": 250.223
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 250.223,
+          "e": 250.662
+        },
+        {
+          "word": "puffy",
+          "spoken": "puffy",
+          "s": 250.662,
+          "e": 251.1
+        },
+        {
+          "word": "quilt,",
+          "spoken": "quilt,",
+          "s": 251.1,
+          "e": 251.538
+        },
+        {
+          "word": "keeping",
+          "spoken": "keeping",
+          "s": 251.538,
+          "e": 252.151
+        },
+        {
+          "word": "Mama",
+          "spoken": "Mama",
+          "s": 252.151,
+          "e": 252.502
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 252.502,
+          "e": 252.765
+        },
+        {
+          "word": "Pip's",
+          "spoken": "Pip's",
+          "s": 252.765,
+          "e": 253.116
+        },
+        {
+          "word": "body",
+          "spoken": "body",
+          "s": 253.116,
+          "e": 253.466
+        },
+        {
+          "word": "heat",
+          "spoken": "heat",
+          "s": 253.466,
+          "e": 253.817
+        },
+        {
+          "word": "trapped",
+          "spoken": "trapped",
+          "s": 253.817,
+          "e": 254.43
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 254.43,
+          "e": 254.868
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 254.868,
+          "e": 255.394
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 255.394,
+          "e": 255.657
+        },
+        {
+          "word": "den.",
+          "spoken": "den.",
+          "s": 255.657,
+          "e": 255.92
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "text": "Because of their warm bodies and thick snow walls, the cave can stay [forty degrees|40°] warmer than the freezing air outside!",
+      "spoken": "Because of their warm bodies and thick snow walls, the cave can stay forty degrees warmer than the freezing air outside!",
+      "s": 256,
+      "e": 263.725,
+      "words": [
+        {
+          "word": "Because",
+          "spoken": "Because",
+          "s": 256,
+          "e": 256.552
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 256.552,
+          "e": 256.709
+        },
+        {
+          "word": "their",
+          "spoken": "their",
+          "s": 256.709,
+          "e": 257.104
+        },
+        {
+          "word": "warm",
+          "spoken": "warm",
+          "s": 257.104,
+          "e": 257.419
+        },
+        {
+          "word": "bodies",
+          "spoken": "bodies",
+          "s": 257.419,
+          "e": 257.892
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 257.892,
+          "e": 258.128
+        },
+        {
+          "word": "thick",
+          "spoken": "thick",
+          "s": 258.128,
+          "e": 258.522
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 258.522,
+          "e": 258.838
+        },
+        {
+          "word": "walls,",
+          "spoken": "walls,",
+          "s": 258.838,
+          "e": 259.232
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 259.232,
+          "e": 259.468
+        },
+        {
+          "word": "cave",
+          "spoken": "cave",
+          "s": 259.468,
+          "e": 259.784
+        },
+        {
+          "word": "can",
+          "spoken": "can",
+          "s": 259.784,
+          "e": 260.02
+        },
+        {
+          "word": "stay",
+          "spoken": "stay",
+          "s": 260.02,
+          "e": 260.335
+        },
+        {
+          "word": "40°",
+          "spoken": "forty degrees",
+          "s": 260.335,
+          "e": 261.281
+        },
+        {
+          "word": "warmer",
+          "spoken": "warmer",
+          "s": 261.281,
+          "e": 261.754
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 261.754,
+          "e": 262.07
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 262.07,
+          "e": 262.306
+        },
+        {
+          "word": "freezing",
+          "spoken": "freezing",
+          "s": 262.306,
+          "e": 262.937
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 262.937,
+          "e": 263.173
+        },
+        {
+          "word": "outside!",
+          "spoken": "outside!",
+          "s": 263.173,
+          "e": 263.725
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "text": "Before drifting off to sleep, Pip drinks Mama's warm, cozy milk while Mama hums a soft, rumble-purr.",
+      "spoken": "Before drifting off to sleep, Pip drinks Mama's warm, cozy milk while Mama hums a soft, rumble-purr.",
+      "s": 263.905,
+      "e": 271.18,
+      "words": [
+        {
+          "word": "Before",
+          "spoken": "Before",
+          "s": 263.905,
+          "e": 264.458
+        },
+        {
+          "word": "drifting",
+          "spoken": "drifting",
+          "s": 264.458,
+          "e": 265.194
+        },
+        {
+          "word": "off",
+          "spoken": "off",
+          "s": 265.194,
+          "e": 265.471
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 265.471,
+          "e": 265.655
+        },
+        {
+          "word": "sleep,",
+          "spoken": "sleep,",
+          "s": 265.655,
+          "e": 266.115
+        },
+        {
+          "word": "Pip",
+          "spoken": "Pip",
+          "s": 266.115,
+          "e": 266.391
+        },
+        {
+          "word": "drinks",
+          "spoken": "drinks",
+          "s": 266.391,
+          "e": 266.944
+        },
+        {
+          "word": "Mama's",
+          "spoken": "Mama's",
+          "s": 266.944,
+          "e": 267.404
+        },
+        {
+          "word": "warm,",
+          "spoken": "warm,",
+          "s": 267.404,
+          "e": 267.773
+        },
+        {
+          "word": "cozy",
+          "spoken": "cozy",
+          "s": 267.773,
+          "e": 268.141
+        },
+        {
+          "word": "milk",
+          "spoken": "milk",
+          "s": 268.141,
+          "e": 268.509
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 268.509,
+          "e": 268.97
+        },
+        {
+          "word": "Mama",
+          "spoken": "Mama",
+          "s": 268.97,
+          "e": 269.338
+        },
+        {
+          "word": "hums",
+          "spoken": "hums",
+          "s": 269.338,
+          "e": 269.707
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 269.707,
+          "e": 269.891
+        },
+        {
+          "word": "soft,",
+          "spoken": "soft,",
+          "s": 269.891,
+          "e": 270.259
+        },
+        {
+          "word": "rumble-purr.",
+          "spoken": "rumble-purr.",
+          "s": 270.259,
+          "e": 271.18
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "text": "High above, teal and pink aurora ribbons ripple like giant silk curtains while the Arctic stars twinkle softly.",
+      "spoken": "High above, teal and pink aurora ribbons ripple like giant silk curtains while the Arctic stars twinkle softly.",
+      "s": 271.26,
+      "e": 279.135,
+      "words": [
+        {
+          "word": "High",
+          "spoken": "High",
+          "s": 271.26,
+          "e": 271.602
+        },
+        {
+          "word": "above,",
+          "spoken": "above,",
+          "s": 271.602,
+          "e": 272.03
+        },
+        {
+          "word": "teal",
+          "spoken": "teal",
+          "s": 272.03,
+          "e": 272.373
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 272.373,
+          "e": 272.63
+        },
+        {
+          "word": "pink",
+          "spoken": "pink",
+          "s": 272.63,
+          "e": 272.972
+        },
+        {
+          "word": "aurora",
+          "spoken": "aurora",
+          "s": 272.972,
+          "e": 273.486
+        },
+        {
+          "word": "ribbons",
+          "spoken": "ribbons",
+          "s": 273.486,
+          "e": 274.085
+        },
+        {
+          "word": "ripple",
+          "spoken": "ripple",
+          "s": 274.085,
+          "e": 274.598
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 274.598,
+          "e": 274.941
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 274.941,
+          "e": 275.369
+        },
+        {
+          "word": "silk",
+          "spoken": "silk",
+          "s": 275.369,
+          "e": 275.711
+        },
+        {
+          "word": "curtains",
+          "spoken": "curtains",
+          "s": 275.711,
+          "e": 276.396
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 276.396,
+          "e": 276.824
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 276.824,
+          "e": 277.081
+        },
+        {
+          "word": "Arctic",
+          "spoken": "Arctic",
+          "s": 277.081,
+          "e": 277.594
+        },
+        {
+          "word": "stars",
+          "spoken": "stars",
+          "s": 277.594,
+          "e": 278.022
+        },
+        {
+          "word": "twinkle",
+          "spoken": "twinkle",
+          "s": 278.022,
+          "e": 278.621
+        },
+        {
+          "word": "softly.",
+          "spoken": "softly.",
+          "s": 278.621,
+          "e": 279.135
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "text": "Outside, the Northern Lights sway like a quiet lullaby, tucking the whole snowy wonderland into a peaceful bed.",
+      "spoken": "Outside, the Northern Lights sway like a quiet lullaby, tucking the whole snowy wonderland into a peaceful bed.",
+      "s": 279.215,
+      "e": 286.515,
+      "words": [
+        {
+          "word": "Outside,",
+          "spoken": "Outside,",
+          "s": 279.215,
+          "e": 279.764
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 279.764,
+          "e": 280
+        },
+        {
+          "word": "Northern",
+          "spoken": "Northern",
+          "s": 280,
+          "e": 280.628
+        },
+        {
+          "word": "Lights",
+          "spoken": "Lights",
+          "s": 280.628,
+          "e": 281.099
+        },
+        {
+          "word": "sway",
+          "spoken": "sway",
+          "s": 281.099,
+          "e": 281.413
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 281.413,
+          "e": 281.727
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 281.727,
+          "e": 281.884
+        },
+        {
+          "word": "quiet",
+          "spoken": "quiet",
+          "s": 281.884,
+          "e": 282.276
+        },
+        {
+          "word": "lullaby,",
+          "spoken": "lullaby,",
+          "s": 282.276,
+          "e": 282.826
+        },
+        {
+          "word": "tucking",
+          "spoken": "tucking",
+          "s": 282.826,
+          "e": 283.375
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 283.375,
+          "e": 283.611
+        },
+        {
+          "word": "whole",
+          "spoken": "whole",
+          "s": 283.611,
+          "e": 284.003
+        },
+        {
+          "word": "snowy",
+          "spoken": "snowy",
+          "s": 284.003,
+          "e": 284.396
+        },
+        {
+          "word": "wonderland",
+          "spoken": "wonderland",
+          "s": 284.396,
+          "e": 285.181
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 285.181,
+          "e": 285.495
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 285.495,
+          "e": 285.652
+        },
+        {
+          "word": "peaceful",
+          "spoken": "peaceful",
+          "s": 285.652,
+          "e": 286.28
+        },
+        {
+          "word": "bed.",
+          "spoken": "bed.",
+          "s": 286.28,
+          "e": 286.515
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "text": "Hold on, little scientists! Before Pip closes his eyes, let's play our Arctic Mini-Quiz called Guess the Warmest Spot!",
+      "spoken": "Hold on, little scientists! Before Pip closes his eyes, let's play our Arctic Mini-Quiz called Guess the Warmest Spot!",
+      "s": 286.595,
+      "e": 294.87,
+      "words": [
+        {
+          "word": "Hold",
+          "spoken": "Hold",
+          "s": 286.595,
+          "e": 286.947
+        },
+        {
+          "word": "on,",
+          "spoken": "on,",
+          "s": 286.947,
+          "e": 287.123
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 287.123,
+          "e": 287.651
+        },
+        {
+          "word": "scientists!",
+          "spoken": "scientists!",
+          "s": 287.651,
+          "e": 288.532
+        },
+        {
+          "word": "Before",
+          "spoken": "Before",
+          "s": 288.532,
+          "e": 289.06
+        },
+        {
+          "word": "Pip",
+          "spoken": "Pip",
+          "s": 289.06,
+          "e": 289.324
+        },
+        {
+          "word": "closes",
+          "spoken": "closes",
+          "s": 289.324,
+          "e": 289.852
+        },
+        {
+          "word": "his",
+          "spoken": "his",
+          "s": 289.852,
+          "e": 290.116
+        },
+        {
+          "word": "eyes,",
+          "spoken": "eyes,",
+          "s": 290.116,
+          "e": 290.468
+        },
+        {
+          "word": "let's",
+          "spoken": "let's",
+          "s": 290.468,
+          "e": 290.821
+        },
+        {
+          "word": "play",
+          "spoken": "play",
+          "s": 290.821,
+          "e": 291.173
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 291.173,
+          "e": 291.437
+        },
+        {
+          "word": "Arctic",
+          "spoken": "Arctic",
+          "s": 291.437,
+          "e": 291.965
+        },
+        {
+          "word": "Mini-Quiz",
+          "spoken": "Mini-Quiz",
+          "s": 291.965,
+          "e": 292.669
+        },
+        {
+          "word": "called",
+          "spoken": "called",
+          "s": 292.669,
+          "e": 293.197
+        },
+        {
+          "word": "Guess",
+          "spoken": "Guess",
+          "s": 293.197,
+          "e": 293.638
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 293.638,
+          "e": 293.902
+        },
+        {
+          "word": "Warmest",
+          "spoken": "Warmest",
+          "s": 293.902,
+          "e": 294.518
+        },
+        {
+          "word": "Spot!",
+          "spoken": "Spot!",
+          "s": 294.518,
+          "e": 294.87
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "text": "Question one: What color is a polar bear's skin underneath all that fluffy fur? Is it pink, white, or jet-black?",
+      "spoken": "Question one: What color is a polar bear's skin underneath all that fluffy fur? Is it pink, white, or jet-black?",
+      "s": 295.05,
+      "e": 303.075,
+      "words": [
+        {
+          "word": "Question",
+          "spoken": "Question",
+          "s": 295.05,
+          "e": 295.788
+        },
+        {
+          "word": "one:",
+          "spoken": "one:",
+          "s": 295.788,
+          "e": 296.065
+        },
+        {
+          "word": "What",
+          "spoken": "What",
+          "s": 296.065,
+          "e": 296.434
+        },
+        {
+          "word": "color",
+          "spoken": "color",
+          "s": 296.434,
+          "e": 296.895
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 296.895,
+          "e": 297.079
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 297.079,
+          "e": 297.264
+        },
+        {
+          "word": "polar",
+          "spoken": "polar",
+          "s": 297.264,
+          "e": 297.725
+        },
+        {
+          "word": "bear's",
+          "spoken": "bear's",
+          "s": 297.725,
+          "e": 298.186
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 298.186,
+          "e": 298.555
+        },
+        {
+          "word": "underneath",
+          "spoken": "underneath",
+          "s": 298.555,
+          "e": 299.478
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 299.478,
+          "e": 299.754
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 299.754,
+          "e": 300.123
+        },
+        {
+          "word": "fluffy",
+          "spoken": "fluffy",
+          "s": 300.123,
+          "e": 300.677
+        },
+        {
+          "word": "fur?",
+          "spoken": "fur?",
+          "s": 300.677,
+          "e": 300.953
+        },
+        {
+          "word": "Is",
+          "spoken": "Is",
+          "s": 300.953,
+          "e": 301.138
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 301.138,
+          "e": 301.322
+        },
+        {
+          "word": "pink,",
+          "spoken": "pink,",
+          "s": 301.322,
+          "e": 301.691
+        },
+        {
+          "word": "white,",
+          "spoken": "white,",
+          "s": 301.691,
+          "e": 302.153
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 302.153,
+          "e": 302.337
+        },
+        {
+          "word": "jet-black?",
+          "spoken": "jet-black?",
+          "s": 302.337,
+          "e": 303.075
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "text": "Take a guess and count to three with me... one, two, three! Shout out your answer right now!",
+      "spoken": "Take a guess and count to three with me... one, two, three! Shout out your answer right now!",
+      "s": 303.255,
+      "e": 309.23,
+      "words": [
+        {
+          "word": "Take",
+          "spoken": "Take",
+          "s": 303.255,
+          "e": 303.601
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 303.601,
+          "e": 303.775
+        },
+        {
+          "word": "guess",
+          "spoken": "guess",
+          "s": 303.775,
+          "e": 304.208
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 304.208,
+          "e": 304.467
+        },
+        {
+          "word": "count",
+          "spoken": "count",
+          "s": 304.467,
+          "e": 304.9
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 304.9,
+          "e": 305.073
+        },
+        {
+          "word": "three",
+          "spoken": "three",
+          "s": 305.073,
+          "e": 305.506
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 305.506,
+          "e": 305.853
+        },
+        {
+          "word": "me...",
+          "spoken": "me...",
+          "s": 305.853,
+          "e": 306.026
+        },
+        {
+          "word": "one,",
+          "spoken": "one,",
+          "s": 306.026,
+          "e": 306.286
+        },
+        {
+          "word": "two,",
+          "spoken": "two,",
+          "s": 306.286,
+          "e": 306.546
+        },
+        {
+          "word": "three!",
+          "spoken": "three!",
+          "s": 306.546,
+          "e": 306.979
+        },
+        {
+          "word": "Shout",
+          "spoken": "Shout",
+          "s": 306.979,
+          "e": 307.412
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 307.412,
+          "e": 307.671
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 307.671,
+          "e": 308.018
+        },
+        {
+          "word": "answer",
+          "spoken": "answer",
+          "s": 308.018,
+          "e": 308.537
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 308.537,
+          "e": 308.97
+        },
+        {
+          "word": "now!",
+          "spoken": "now!",
+          "s": 308.97,
+          "e": 309.23
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "text": "Did you say jet-black? Ding, ding, ding! You got it! Black skin soaks up cozy sunshine like a warm sponge.",
+      "spoken": "Did you say jet-black? Ding, ding, ding! You got it! Black skin soaks up cozy sunshine like a warm sponge.",
+      "s": 309.41,
+      "e": 317.385,
+      "words": [
+        {
+          "word": "Did",
+          "spoken": "Did",
+          "s": 309.41,
+          "e": 309.705
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 309.705,
+          "e": 310.001
+        },
+        {
+          "word": "say",
+          "spoken": "say",
+          "s": 310.001,
+          "e": 310.296
+        },
+        {
+          "word": "jet-black?",
+          "spoken": "jet-black?",
+          "s": 310.296,
+          "e": 311.084
+        },
+        {
+          "word": "Ding,",
+          "spoken": "Ding,",
+          "s": 311.084,
+          "e": 311.478
+        },
+        {
+          "word": "ding,",
+          "spoken": "ding,",
+          "s": 311.478,
+          "e": 311.871
+        },
+        {
+          "word": "ding!",
+          "spoken": "ding!",
+          "s": 311.871,
+          "e": 312.265
+        },
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 312.265,
+          "e": 312.561
+        },
+        {
+          "word": "got",
+          "spoken": "got",
+          "s": 312.561,
+          "e": 312.856
+        },
+        {
+          "word": "it!",
+          "spoken": "it!",
+          "s": 312.856,
+          "e": 313.053
+        },
+        {
+          "word": "Black",
+          "spoken": "Black",
+          "s": 313.053,
+          "e": 313.545
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 313.545,
+          "e": 313.939
+        },
+        {
+          "word": "soaks",
+          "spoken": "soaks",
+          "s": 313.939,
+          "e": 314.431
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 314.431,
+          "e": 314.628
+        },
+        {
+          "word": "cozy",
+          "spoken": "cozy",
+          "s": 314.628,
+          "e": 315.022
+        },
+        {
+          "word": "sunshine",
+          "spoken": "sunshine",
+          "s": 315.022,
+          "e": 315.81
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 315.81,
+          "e": 316.204
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 316.204,
+          "e": 316.4
+        },
+        {
+          "word": "warm",
+          "spoken": "warm",
+          "s": 316.4,
+          "e": 316.794
+        },
+        {
+          "word": "sponge.",
+          "spoken": "sponge.",
+          "s": 316.794,
+          "e": 317.385
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "text": "Question two: Are polar bear hairs solid white strings, or are they clear, hollow tubes like tiny straws?",
+      "spoken": "Question two: Are polar bear hairs solid white strings, or are they clear, hollow tubes like tiny straws?",
+      "s": 317.465,
+      "e": 324.94,
+      "words": [
+        {
+          "word": "Question",
+          "spoken": "Question",
+          "s": 317.465,
+          "e": 318.177
+        },
+        {
+          "word": "two:",
+          "spoken": "two:",
+          "s": 318.177,
+          "e": 318.444
+        },
+        {
+          "word": "Are",
+          "spoken": "Are",
+          "s": 318.444,
+          "e": 318.711
+        },
+        {
+          "word": "polar",
+          "spoken": "polar",
+          "s": 318.711,
+          "e": 319.156
+        },
+        {
+          "word": "bear",
+          "spoken": "bear",
+          "s": 319.156,
+          "e": 319.512
+        },
+        {
+          "word": "hairs",
+          "spoken": "hairs",
+          "s": 319.512,
+          "e": 319.957
+        },
+        {
+          "word": "solid",
+          "spoken": "solid",
+          "s": 319.957,
+          "e": 320.402
+        },
+        {
+          "word": "white",
+          "spoken": "white",
+          "s": 320.402,
+          "e": 320.847
+        },
+        {
+          "word": "strings,",
+          "spoken": "strings,",
+          "s": 320.847,
+          "e": 321.469
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 321.469,
+          "e": 321.647
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 321.647,
+          "e": 321.914
+        },
+        {
+          "word": "they",
+          "spoken": "they",
+          "s": 321.914,
+          "e": 322.27
+        },
+        {
+          "word": "clear,",
+          "spoken": "clear,",
+          "s": 322.27,
+          "e": 322.715
+        },
+        {
+          "word": "hollow",
+          "spoken": "hollow",
+          "s": 322.715,
+          "e": 323.249
+        },
+        {
+          "word": "tubes",
+          "spoken": "tubes",
+          "s": 323.249,
+          "e": 323.694
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 323.694,
+          "e": 324.05
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 324.05,
+          "e": 324.406
+        },
+        {
+          "word": "straws?",
+          "spoken": "straws?",
+          "s": 324.406,
+          "e": 324.94
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "text": "Think carefully and count to three with me... one, two, three! What do you think, explorer?",
+      "spoken": "Think carefully and count to three with me... one, two, three! What do you think, explorer?",
+      "s": 325.12,
+      "e": 331.02,
+      "words": [
+        {
+          "word": "Think",
+          "spoken": "Think",
+          "s": 325.12,
+          "e": 325.554
+        },
+        {
+          "word": "carefully",
+          "spoken": "carefully",
+          "s": 325.554,
+          "e": 326.335
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 326.335,
+          "e": 326.595
+        },
+        {
+          "word": "count",
+          "spoken": "count",
+          "s": 326.595,
+          "e": 327.029
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 327.029,
+          "e": 327.202
+        },
+        {
+          "word": "three",
+          "spoken": "three",
+          "s": 327.202,
+          "e": 327.636
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 327.636,
+          "e": 327.983
+        },
+        {
+          "word": "me...",
+          "spoken": "me...",
+          "s": 327.983,
+          "e": 328.157
+        },
+        {
+          "word": "one,",
+          "spoken": "one,",
+          "s": 328.157,
+          "e": 328.417
+        },
+        {
+          "word": "two,",
+          "spoken": "two,",
+          "s": 328.417,
+          "e": 328.677
+        },
+        {
+          "word": "three!",
+          "spoken": "three!",
+          "s": 328.677,
+          "e": 329.111
+        },
+        {
+          "word": "What",
+          "spoken": "What",
+          "s": 329.111,
+          "e": 329.458
+        },
+        {
+          "word": "do",
+          "spoken": "do",
+          "s": 329.458,
+          "e": 329.632
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 329.632,
+          "e": 329.892
+        },
+        {
+          "word": "think,",
+          "spoken": "think,",
+          "s": 329.892,
+          "e": 330.326
+        },
+        {
+          "word": "explorer?",
+          "spoken": "explorer?",
+          "s": 330.326,
+          "e": 331.02
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "text": "Yes! They are clear, hollow tubes that bounce light like tiny snow mirrors—what a cool winter trick!",
+      "spoken": "Yes! They are clear, hollow tubes that bounce light like tiny snow mirrors—what a cool winter trick!",
+      "s": 331.2,
+      "e": 338.025,
+      "words": [
+        {
+          "word": "Yes!",
+          "spoken": "Yes!",
+          "s": 331.2,
+          "e": 331.453
+        },
+        {
+          "word": "They",
+          "spoken": "They",
+          "s": 331.453,
+          "e": 331.79
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 331.79,
+          "e": 332.043
+        },
+        {
+          "word": "clear,",
+          "spoken": "clear,",
+          "s": 332.043,
+          "e": 332.464
+        },
+        {
+          "word": "hollow",
+          "spoken": "hollow",
+          "s": 332.464,
+          "e": 332.969
+        },
+        {
+          "word": "tubes",
+          "spoken": "tubes",
+          "s": 332.969,
+          "e": 333.391
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 333.391,
+          "e": 333.728
+        },
+        {
+          "word": "bounce",
+          "spoken": "bounce",
+          "s": 333.728,
+          "e": 334.233
+        },
+        {
+          "word": "light",
+          "spoken": "light",
+          "s": 334.233,
+          "e": 334.655
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 334.655,
+          "e": 334.992
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 334.992,
+          "e": 335.329
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 335.329,
+          "e": 335.666
+        },
+        {
+          "word": "mirrors—what",
+          "spoken": "mirrors—what",
+          "s": 335.666,
+          "e": 336.593
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 336.593,
+          "e": 336.761
+        },
+        {
+          "word": "cool",
+          "spoken": "cool",
+          "s": 336.761,
+          "e": 337.098
+        },
+        {
+          "word": "winter",
+          "spoken": "winter",
+          "s": 337.098,
+          "e": 337.604
+        },
+        {
+          "word": "trick!",
+          "spoken": "trick!",
+          "s": 337.604,
+          "e": 338.025
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "text": "Now for the trickiest question: Where is it warmer—out in the blowing wind, or inside Mama's snow cave?",
+      "spoken": "Now for the trickiest question: Where is it warmer—out in the blowing wind, or inside Mama's snow cave?",
+      "s": 338.205,
+      "e": 345.505,
+      "words": [
+        {
+          "word": "Now",
+          "spoken": "Now",
+          "s": 338.205,
+          "e": 338.475
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 338.475,
+          "e": 338.746
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 338.746,
+          "e": 339.016
+        },
+        {
+          "word": "trickiest",
+          "spoken": "trickiest",
+          "s": 339.016,
+          "e": 339.827
+        },
+        {
+          "word": "question:",
+          "spoken": "question:",
+          "s": 339.827,
+          "e": 340.548
+        },
+        {
+          "word": "Where",
+          "spoken": "Where",
+          "s": 340.548,
+          "e": 340.999
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 340.999,
+          "e": 341.179
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 341.179,
+          "e": 341.359
+        },
+        {
+          "word": "warmer—out",
+          "spoken": "warmer—out",
+          "s": 341.359,
+          "e": 342.17
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 342.17,
+          "e": 342.351
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 342.351,
+          "e": 342.621
+        },
+        {
+          "word": "blowing",
+          "spoken": "blowing",
+          "s": 342.621,
+          "e": 343.252
+        },
+        {
+          "word": "wind,",
+          "spoken": "wind,",
+          "s": 343.252,
+          "e": 343.612
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 343.612,
+          "e": 343.793
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 343.793,
+          "e": 344.333
+        },
+        {
+          "word": "Mama's",
+          "spoken": "Mama's",
+          "s": 344.333,
+          "e": 344.784
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 344.784,
+          "e": 345.145
+        },
+        {
+          "word": "cave?",
+          "spoken": "cave?",
+          "s": 345.145,
+          "e": 345.505
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "text": "Count to three with me one more time... one, two, three! Point to your favorite cozy spot!",
+      "spoken": "Count to three with me one more time... one, two, three! Point to your favorite cozy spot!",
+      "s": 345.685,
+      "e": 351.76,
+      "words": [
+        {
+          "word": "Count",
+          "spoken": "Count",
+          "s": 345.685,
+          "e": 346.138
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 346.138,
+          "e": 346.32
+        },
+        {
+          "word": "three",
+          "spoken": "three",
+          "s": 346.32,
+          "e": 346.773
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 346.773,
+          "e": 347.136
+        },
+        {
+          "word": "me",
+          "spoken": "me",
+          "s": 347.136,
+          "e": 347.317
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 347.317,
+          "e": 347.589
+        },
+        {
+          "word": "more",
+          "spoken": "more",
+          "s": 347.589,
+          "e": 347.952
+        },
+        {
+          "word": "time...",
+          "spoken": "time...",
+          "s": 347.952,
+          "e": 348.314
+        },
+        {
+          "word": "one,",
+          "spoken": "one,",
+          "s": 348.314,
+          "e": 348.586
+        },
+        {
+          "word": "two,",
+          "spoken": "two,",
+          "s": 348.586,
+          "e": 348.859
+        },
+        {
+          "word": "three!",
+          "spoken": "three!",
+          "s": 348.859,
+          "e": 349.312
+        },
+        {
+          "word": "Point",
+          "spoken": "Point",
+          "s": 349.312,
+          "e": 349.765
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 349.765,
+          "e": 349.947
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 349.947,
+          "e": 350.309
+        },
+        {
+          "word": "favorite",
+          "spoken": "favorite",
+          "s": 350.309,
+          "e": 351.035
+        },
+        {
+          "word": "cozy",
+          "spoken": "cozy",
+          "s": 351.035,
+          "e": 351.397
+        },
+        {
+          "word": "spot!",
+          "spoken": "spot!",
+          "s": 351.397,
+          "e": 351.76
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "text": "Inside the snow cave! Because snow traps their body heat, it can feel [forty degrees|40°] warmer inside that den!",
+      "spoken": "Inside the snow cave! Because snow traps their body heat, it can feel forty degrees warmer inside that den!",
+      "s": 351.94,
+      "e": 359.515,
+      "words": [
+        {
+          "word": "Inside",
+          "spoken": "Inside",
+          "s": 351.94,
+          "e": 352.468
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 352.468,
+          "e": 352.733
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 352.733,
+          "e": 353.085
+        },
+        {
+          "word": "cave!",
+          "spoken": "cave!",
+          "s": 353.085,
+          "e": 353.437
+        },
+        {
+          "word": "Because",
+          "spoken": "Because",
+          "s": 353.437,
+          "e": 354.054
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 354.054,
+          "e": 354.406
+        },
+        {
+          "word": "traps",
+          "spoken": "traps",
+          "s": 354.406,
+          "e": 354.847
+        },
+        {
+          "word": "their",
+          "spoken": "their",
+          "s": 354.847,
+          "e": 355.287
+        },
+        {
+          "word": "body",
+          "spoken": "body",
+          "s": 355.287,
+          "e": 355.639
+        },
+        {
+          "word": "heat,",
+          "spoken": "heat,",
+          "s": 355.639,
+          "e": 355.992
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 355.992,
+          "e": 356.168
+        },
+        {
+          "word": "can",
+          "spoken": "can",
+          "s": 356.168,
+          "e": 356.432
+        },
+        {
+          "word": "feel",
+          "spoken": "feel",
+          "s": 356.432,
+          "e": 356.784
+        },
+        {
+          "word": "40°",
+          "spoken": "forty degrees",
+          "s": 356.784,
+          "e": 357.841
+        },
+        {
+          "word": "warmer",
+          "spoken": "warmer",
+          "s": 357.841,
+          "e": 358.37
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 358.37,
+          "e": 358.898
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 358.898,
+          "e": 359.251
+        },
+        {
+          "word": "den!",
+          "spoken": "den!",
+          "s": 359.251,
+          "e": 359.515
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "text": "Even cooler, Mama Bear breathes gently so a tiny air hole in the ceiling keeps fresh air flowing all night.",
+      "spoken": "Even cooler, Mama Bear breathes gently so a tiny air hole in the ceiling keeps fresh air flowing all night.",
+      "s": 359.695,
+      "e": 367.07,
+      "words": [
+        {
+          "word": "Even",
+          "spoken": "Even",
+          "s": 359.695,
+          "e": 360.034
+        },
+        {
+          "word": "cooler,",
+          "spoken": "cooler,",
+          "s": 360.034,
+          "e": 360.543
+        },
+        {
+          "word": "Mama",
+          "spoken": "Mama",
+          "s": 360.543,
+          "e": 360.882
+        },
+        {
+          "word": "Bear",
+          "spoken": "Bear",
+          "s": 360.882,
+          "e": 361.221
+        },
+        {
+          "word": "breathes",
+          "spoken": "breathes",
+          "s": 361.221,
+          "e": 361.899
+        },
+        {
+          "word": "gently",
+          "spoken": "gently",
+          "s": 361.899,
+          "e": 362.408
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 362.408,
+          "e": 362.577
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 362.577,
+          "e": 362.747
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 362.747,
+          "e": 363.086
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 363.086,
+          "e": 363.34
+        },
+        {
+          "word": "hole",
+          "spoken": "hole",
+          "s": 363.34,
+          "e": 363.679
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 363.679,
+          "e": 363.849
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 363.849,
+          "e": 364.103
+        },
+        {
+          "word": "ceiling",
+          "spoken": "ceiling",
+          "s": 364.103,
+          "e": 364.696
+        },
+        {
+          "word": "keeps",
+          "spoken": "keeps",
+          "s": 364.696,
+          "e": 365.12
+        },
+        {
+          "word": "fresh",
+          "spoken": "fresh",
+          "s": 365.12,
+          "e": 365.544
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 365.544,
+          "e": 365.798
+        },
+        {
+          "word": "flowing",
+          "spoken": "flowing",
+          "s": 365.798,
+          "e": 366.392
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 366.392,
+          "e": 366.646
+        },
+        {
+          "word": "night.",
+          "spoken": "night.",
+          "s": 366.646,
+          "e": 367.07
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "text": "That means a snow cave works like a natural winter tent, built right out of the Arctic ground!",
+      "spoken": "That means a snow cave works like a natural winter tent, built right out of the Arctic ground!",
+      "s": 367.15,
+      "e": 373.425,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 367.15,
+          "e": 367.476
+        },
+        {
+          "word": "means",
+          "spoken": "means",
+          "s": 367.476,
+          "e": 367.883
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 367.883,
+          "e": 368.046
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 368.046,
+          "e": 368.372
+        },
+        {
+          "word": "cave",
+          "spoken": "cave",
+          "s": 368.372,
+          "e": 368.698
+        },
+        {
+          "word": "works",
+          "spoken": "works",
+          "s": 368.698,
+          "e": 369.106
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 369.106,
+          "e": 369.432
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 369.432,
+          "e": 369.595
+        },
+        {
+          "word": "natural",
+          "spoken": "natural",
+          "s": 369.595,
+          "e": 370.165
+        },
+        {
+          "word": "winter",
+          "spoken": "winter",
+          "s": 370.165,
+          "e": 370.654
+        },
+        {
+          "word": "tent,",
+          "spoken": "tent,",
+          "s": 370.654,
+          "e": 370.98
+        },
+        {
+          "word": "built",
+          "spoken": "built",
+          "s": 370.98,
+          "e": 371.388
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 371.388,
+          "e": 371.795
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 371.795,
+          "e": 372.04
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 372.04,
+          "e": 372.203
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 372.203,
+          "e": 372.447
+        },
+        {
+          "word": "Arctic",
+          "spoken": "Arctic",
+          "s": 372.447,
+          "e": 372.936
+        },
+        {
+          "word": "ground!",
+          "spoken": "ground!",
+          "s": 372.936,
+          "e": 373.425
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "text": "Three out of three! Give yourself a big polar bear high-five—you are officially an Arctic Explorer!",
+      "spoken": "Three out of three! Give yourself a big polar bear high-five—you are officially an Arctic Explorer!",
+      "s": 373.605,
+      "e": 380.43,
+      "words": [
+        {
+          "word": "Three",
+          "spoken": "Three",
+          "s": 373.605,
+          "e": 374.026
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 374.026,
+          "e": 374.279
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 374.279,
+          "e": 374.448
+        },
+        {
+          "word": "three!",
+          "spoken": "three!",
+          "s": 374.448,
+          "e": 374.869
+        },
+        {
+          "word": "Give",
+          "spoken": "Give",
+          "s": 374.869,
+          "e": 375.206
+        },
+        {
+          "word": "yourself",
+          "spoken": "yourself",
+          "s": 375.206,
+          "e": 375.88
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 375.88,
+          "e": 376.049
+        },
+        {
+          "word": "big",
+          "spoken": "big",
+          "s": 376.049,
+          "e": 376.301
+        },
+        {
+          "word": "polar",
+          "spoken": "polar",
+          "s": 376.301,
+          "e": 376.723
+        },
+        {
+          "word": "bear",
+          "spoken": "bear",
+          "s": 376.723,
+          "e": 377.06
+        },
+        {
+          "word": "high-five—you",
+          "spoken": "high-five—you",
+          "s": 377.06,
+          "e": 377.986
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 377.986,
+          "e": 378.239
+        },
+        {
+          "word": "officially",
+          "spoken": "officially",
+          "s": 378.239,
+          "e": 379.082
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 379.082,
+          "e": 379.25
+        },
+        {
+          "word": "Arctic",
+          "spoken": "Arctic",
+          "s": 379.25,
+          "e": 379.756
+        },
+        {
+          "word": "Explorer!",
+          "spoken": "Explorer!",
+          "s": 379.756,
+          "e": 380.43
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "text": "Look at Pip now—he curls into a tight little snowball and tucks himself right into his fluffy fur.",
+      "spoken": "Look at Pip now—he curls into a tight little snowball and tucks himself right into his fluffy fur.",
+      "s": 380.61,
+      "e": 387.31,
+      "words": [
+        {
+          "word": "Look",
+          "spoken": "Look",
+          "s": 380.61,
+          "e": 380.945
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 380.945,
+          "e": 381.113
+        },
+        {
+          "word": "Pip",
+          "spoken": "Pip",
+          "s": 381.113,
+          "e": 381.364
+        },
+        {
+          "word": "now—he",
+          "spoken": "now—he",
+          "s": 381.364,
+          "e": 381.783
+        },
+        {
+          "word": "curls",
+          "spoken": "curls",
+          "s": 381.783,
+          "e": 382.201
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 382.201,
+          "e": 382.536
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 382.536,
+          "e": 382.704
+        },
+        {
+          "word": "tight",
+          "spoken": "tight",
+          "s": 382.704,
+          "e": 383.123
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 383.123,
+          "e": 383.625
+        },
+        {
+          "word": "snowball",
+          "spoken": "snowball",
+          "s": 383.625,
+          "e": 384.295
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 384.295,
+          "e": 384.546
+        },
+        {
+          "word": "tucks",
+          "spoken": "tucks",
+          "s": 384.546,
+          "e": 384.965
+        },
+        {
+          "word": "himself",
+          "spoken": "himself",
+          "s": 384.965,
+          "e": 385.551
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 385.551,
+          "e": 385.97
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 385.97,
+          "e": 386.305
+        },
+        {
+          "word": "his",
+          "spoken": "his",
+          "s": 386.305,
+          "e": 386.556
+        },
+        {
+          "word": "fluffy",
+          "spoken": "fluffy",
+          "s": 386.556,
+          "e": 387.059
+        },
+        {
+          "word": "fur.",
+          "spoken": "fur.",
+          "s": 387.059,
+          "e": 387.31
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "text": "Wait—why do polar bears curl up so tight when they sleep? Because curling into a ball keeps all their cozy body heat tucked inside!",
+      "spoken": "Wait—why do polar bears curl up so tight when they sleep? Because curling into a ball keeps all their cozy body heat tucked inside!",
+      "s": 387.49,
+      "e": 396.215,
+      "words": [
+        {
+          "word": "Wait—why",
+          "spoken": "Wait—why",
+          "s": 387.49,
+          "e": 388.066
+        },
+        {
+          "word": "do",
+          "spoken": "do",
+          "s": 388.066,
+          "e": 388.231
+        },
+        {
+          "word": "polar",
+          "spoken": "polar",
+          "s": 388.231,
+          "e": 388.642
+        },
+        {
+          "word": "bears",
+          "spoken": "bears",
+          "s": 388.642,
+          "e": 389.054
+        },
+        {
+          "word": "curl",
+          "spoken": "curl",
+          "s": 389.054,
+          "e": 389.383
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 389.383,
+          "e": 389.548
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 389.548,
+          "e": 389.712
+        },
+        {
+          "word": "tight",
+          "spoken": "tight",
+          "s": 389.712,
+          "e": 390.124
+        },
+        {
+          "word": "when",
+          "spoken": "when",
+          "s": 390.124,
+          "e": 390.453
+        },
+        {
+          "word": "they",
+          "spoken": "they",
+          "s": 390.453,
+          "e": 390.782
+        },
+        {
+          "word": "sleep?",
+          "spoken": "sleep?",
+          "s": 390.782,
+          "e": 391.194
+        },
+        {
+          "word": "Because",
+          "spoken": "Because",
+          "s": 391.194,
+          "e": 391.77
+        },
+        {
+          "word": "curling",
+          "spoken": "curling",
+          "s": 391.77,
+          "e": 392.346
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 392.346,
+          "e": 392.676
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 392.676,
+          "e": 392.84
+        },
+        {
+          "word": "ball",
+          "spoken": "ball",
+          "s": 392.84,
+          "e": 393.169
+        },
+        {
+          "word": "keeps",
+          "spoken": "keeps",
+          "s": 393.169,
+          "e": 393.581
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 393.581,
+          "e": 393.828
+        },
+        {
+          "word": "their",
+          "spoken": "their",
+          "s": 393.828,
+          "e": 394.24
+        },
+        {
+          "word": "cozy",
+          "spoken": "cozy",
+          "s": 394.24,
+          "e": 394.569
+        },
+        {
+          "word": "body",
+          "spoken": "body",
+          "s": 394.569,
+          "e": 394.898
+        },
+        {
+          "word": "heat",
+          "spoken": "heat",
+          "s": 394.898,
+          "e": 395.227
+        },
+        {
+          "word": "tucked",
+          "spoken": "tucked",
+          "s": 395.227,
+          "e": 395.721
+        },
+        {
+          "word": "inside!",
+          "spoken": "inside!",
+          "s": 395.721,
+          "e": 396.215
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "text": "Mama Bear wraps her big warm paws around Pip, and together they drift into the coziest winter dream.",
+      "spoken": "Mama Bear wraps her big warm paws around Pip, and together they drift into the coziest winter dream.",
+      "s": 396.395,
+      "e": 403.32,
+      "words": [
+        {
+          "word": "Mama",
+          "spoken": "Mama",
+          "s": 396.395,
+          "e": 396.737
+        },
+        {
+          "word": "Bear",
+          "spoken": "Bear",
+          "s": 396.737,
+          "e": 397.079
+        },
+        {
+          "word": "wraps",
+          "spoken": "wraps",
+          "s": 397.079,
+          "e": 397.506
+        },
+        {
+          "word": "her",
+          "spoken": "her",
+          "s": 397.506,
+          "e": 397.763
+        },
+        {
+          "word": "big",
+          "spoken": "big",
+          "s": 397.763,
+          "e": 398.019
+        },
+        {
+          "word": "warm",
+          "spoken": "warm",
+          "s": 398.019,
+          "e": 398.361
+        },
+        {
+          "word": "paws",
+          "spoken": "paws",
+          "s": 398.361,
+          "e": 398.703
+        },
+        {
+          "word": "around",
+          "spoken": "around",
+          "s": 398.703,
+          "e": 399.216
+        },
+        {
+          "word": "Pip,",
+          "spoken": "Pip,",
+          "s": 399.216,
+          "e": 399.473
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 399.473,
+          "e": 399.729
+        },
+        {
+          "word": "together",
+          "spoken": "together",
+          "s": 399.729,
+          "e": 400.413
+        },
+        {
+          "word": "they",
+          "spoken": "they",
+          "s": 400.413,
+          "e": 400.755
+        },
+        {
+          "word": "drift",
+          "spoken": "drift",
+          "s": 400.755,
+          "e": 401.183
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 401.183,
+          "e": 401.525
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 401.525,
+          "e": 401.781
+        },
+        {
+          "word": "coziest",
+          "spoken": "coziest",
+          "s": 401.781,
+          "e": 402.38
+        },
+        {
+          "word": "winter",
+          "spoken": "winter",
+          "s": 402.38,
+          "e": 402.893
+        },
+        {
+          "word": "dream.",
+          "spoken": "dream.",
+          "s": 402.893,
+          "e": 403.32
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "text": "Let's tiptoe quietly back out of the snow cave so we don't wake up our sleepy Arctic friends.",
+      "spoken": "Let's tiptoe quietly back out of the snow cave so we don't wake up our sleepy Arctic friends.",
+      "s": 403.4,
+      "e": 409.35,
+      "words": [
+        {
+          "word": "Let's",
+          "spoken": "Let's",
+          "s": 403.4,
+          "e": 403.726
+        },
+        {
+          "word": "tiptoe",
+          "spoken": "tiptoe",
+          "s": 403.726,
+          "e": 404.215
+        },
+        {
+          "word": "quietly",
+          "spoken": "quietly",
+          "s": 404.215,
+          "e": 404.786
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 404.786,
+          "e": 405.112
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 405.112,
+          "e": 405.356
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 405.356,
+          "e": 405.519
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 405.519,
+          "e": 405.764
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 405.764,
+          "e": 406.09
+        },
+        {
+          "word": "cave",
+          "spoken": "cave",
+          "s": 406.09,
+          "e": 406.416
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 406.416,
+          "e": 406.579
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 406.579,
+          "e": 406.742
+        },
+        {
+          "word": "don't",
+          "spoken": "don't",
+          "s": 406.742,
+          "e": 407.068
+        },
+        {
+          "word": "wake",
+          "spoken": "wake",
+          "s": 407.068,
+          "e": 407.394
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 407.394,
+          "e": 407.557
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 407.557,
+          "e": 407.801
+        },
+        {
+          "word": "sleepy",
+          "spoken": "sleepy",
+          "s": 407.801,
+          "e": 408.29
+        },
+        {
+          "word": "Arctic",
+          "spoken": "Arctic",
+          "s": 408.29,
+          "e": 408.779
+        },
+        {
+          "word": "friends.",
+          "spoken": "friends.",
+          "s": 408.779,
+          "e": 409.35
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "text": "Pop! With a gentle sparkle, we grow right back to our normal size under the glowing Northern Lights.",
+      "spoken": "Pop! With a gentle sparkle, we grow right back to our normal size under the glowing Northern Lights.",
+      "s": 409.43,
+      "e": 415.905,
+      "words": [
+        {
+          "word": "Pop!",
+          "spoken": "Pop!",
+          "s": 409.43,
+          "e": 409.67
+        },
+        {
+          "word": "With",
+          "spoken": "With",
+          "s": 409.67,
+          "e": 409.99
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 409.99,
+          "e": 410.149
+        },
+        {
+          "word": "gentle",
+          "spoken": "gentle",
+          "s": 410.149,
+          "e": 410.629
+        },
+        {
+          "word": "sparkle,",
+          "spoken": "sparkle,",
+          "s": 410.629,
+          "e": 411.189
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 411.189,
+          "e": 411.349
+        },
+        {
+          "word": "grow",
+          "spoken": "grow",
+          "s": 411.349,
+          "e": 411.668
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 411.668,
+          "e": 412.068
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 412.068,
+          "e": 412.388
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 412.388,
+          "e": 412.548
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 412.548,
+          "e": 412.787
+        },
+        {
+          "word": "normal",
+          "spoken": "normal",
+          "s": 412.787,
+          "e": 413.267
+        },
+        {
+          "word": "size",
+          "spoken": "size",
+          "s": 413.267,
+          "e": 413.587
+        },
+        {
+          "word": "under",
+          "spoken": "under",
+          "s": 413.587,
+          "e": 413.986
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 413.986,
+          "e": 414.226
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 414.226,
+          "e": 414.786
+        },
+        {
+          "word": "Northern",
+          "spoken": "Northern",
+          "s": 414.786,
+          "e": 415.425
+        },
+        {
+          "word": "Lights.",
+          "spoken": "Lights.",
+          "s": 415.425,
+          "e": 415.905
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "text": "Today you discovered three incredible Arctic secrets about how nature takes care of animals in freezing weather.",
+      "spoken": "Today you discovered three incredible Arctic secrets about how nature takes care of animals in freezing weather.",
+      "s": 415.985,
+      "e": 423.835,
+      "words": [
+        {
+          "word": "Today",
+          "spoken": "Today",
+          "s": 415.985,
+          "e": 416.398
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 416.398,
+          "e": 416.646
+        },
+        {
+          "word": "discovered",
+          "spoken": "discovered",
+          "s": 416.646,
+          "e": 417.472
+        },
+        {
+          "word": "three",
+          "spoken": "three",
+          "s": 417.472,
+          "e": 417.886
+        },
+        {
+          "word": "incredible",
+          "spoken": "incredible",
+          "s": 417.886,
+          "e": 418.712
+        },
+        {
+          "word": "Arctic",
+          "spoken": "Arctic",
+          "s": 418.712,
+          "e": 419.208
+        },
+        {
+          "word": "secrets",
+          "spoken": "secrets",
+          "s": 419.208,
+          "e": 419.786
+        },
+        {
+          "word": "about",
+          "spoken": "about",
+          "s": 419.786,
+          "e": 420.199
+        },
+        {
+          "word": "how",
+          "spoken": "how",
+          "s": 420.199,
+          "e": 420.447
+        },
+        {
+          "word": "nature",
+          "spoken": "nature",
+          "s": 420.447,
+          "e": 420.943
+        },
+        {
+          "word": "takes",
+          "spoken": "takes",
+          "s": 420.943,
+          "e": 421.356
+        },
+        {
+          "word": "care",
+          "spoken": "care",
+          "s": 421.356,
+          "e": 421.687
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 421.687,
+          "e": 421.852
+        },
+        {
+          "word": "animals",
+          "spoken": "animals",
+          "s": 421.852,
+          "e": 422.43
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 422.43,
+          "e": 422.596
+        },
+        {
+          "word": "freezing",
+          "spoken": "freezing",
+          "s": 422.596,
+          "e": 423.257
+        },
+        {
+          "word": "weather.",
+          "spoken": "weather.",
+          "s": 423.257,
+          "e": 423.835
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "text": "Clear hollow fur, jet-black sun-soaking skin, thick blubber, and a heat-trapping snow cave all work together as a team!",
+      "spoken": "Clear hollow fur, jet-black sun-soaking skin, thick blubber, and a heat-trapping snow cave all work together as a team!",
+      "s": 423.915,
+      "e": 432.065,
+      "words": [
+        {
+          "word": "Clear",
+          "spoken": "Clear",
+          "s": 423.915,
+          "e": 424.339
+        },
+        {
+          "word": "hollow",
+          "spoken": "hollow",
+          "s": 424.339,
+          "e": 424.849
+        },
+        {
+          "word": "fur,",
+          "spoken": "fur,",
+          "s": 424.849,
+          "e": 425.104
+        },
+        {
+          "word": "jet-black",
+          "spoken": "jet-black",
+          "s": 425.104,
+          "e": 425.783
+        },
+        {
+          "word": "sun-soaking",
+          "spoken": "sun-soaking",
+          "s": 425.783,
+          "e": 426.632
+        },
+        {
+          "word": "skin,",
+          "spoken": "skin,",
+          "s": 426.632,
+          "e": 426.971
+        },
+        {
+          "word": "thick",
+          "spoken": "thick",
+          "s": 426.971,
+          "e": 427.396
+        },
+        {
+          "word": "blubber,",
+          "spoken": "blubber,",
+          "s": 427.396,
+          "e": 427.99
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 427.99,
+          "e": 428.245
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 428.245,
+          "e": 428.414
+        },
+        {
+          "word": "heat-trapping",
+          "spoken": "heat-trapping",
+          "s": 428.414,
+          "e": 429.433
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 429.433,
+          "e": 429.773
+        },
+        {
+          "word": "cave",
+          "spoken": "cave",
+          "s": 429.773,
+          "e": 430.112
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 430.112,
+          "e": 430.367
+        },
+        {
+          "word": "work",
+          "spoken": "work",
+          "s": 430.367,
+          "e": 430.707
+        },
+        {
+          "word": "together",
+          "spoken": "together",
+          "s": 430.707,
+          "e": 431.386
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 431.386,
+          "e": 431.556
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 431.556,
+          "e": 431.725
+        },
+        {
+          "word": "team!",
+          "spoken": "team!",
+          "s": 431.725,
+          "e": 432.065
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "text": "Just like Mama Bear builds a safe, warm den for Pip, we can look out for the people we love too.",
+      "spoken": "Just like Mama Bear builds a safe, warm den for Pip, we can look out for the people we love too.",
+      "s": 432.245,
+      "e": 438.695,
+      "words": [
+        {
+          "word": "Just",
+          "spoken": "Just",
+          "s": 432.245,
+          "e": 432.594
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 432.594,
+          "e": 432.942
+        },
+        {
+          "word": "Mama",
+          "spoken": "Mama",
+          "s": 432.942,
+          "e": 433.291
+        },
+        {
+          "word": "Bear",
+          "spoken": "Bear",
+          "s": 433.291,
+          "e": 433.64
+        },
+        {
+          "word": "builds",
+          "spoken": "builds",
+          "s": 433.64,
+          "e": 434.163
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 434.163,
+          "e": 434.337
+        },
+        {
+          "word": "safe,",
+          "spoken": "safe,",
+          "s": 434.337,
+          "e": 434.686
+        },
+        {
+          "word": "warm",
+          "spoken": "warm",
+          "s": 434.686,
+          "e": 435.034
+        },
+        {
+          "word": "den",
+          "spoken": "den",
+          "s": 435.034,
+          "e": 435.296
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 435.296,
+          "e": 435.557
+        },
+        {
+          "word": "Pip,",
+          "spoken": "Pip,",
+          "s": 435.557,
+          "e": 435.819
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 435.819,
+          "e": 435.993
+        },
+        {
+          "word": "can",
+          "spoken": "can",
+          "s": 435.993,
+          "e": 436.254
+        },
+        {
+          "word": "look",
+          "spoken": "look",
+          "s": 436.254,
+          "e": 436.603
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 436.603,
+          "e": 436.865
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 436.865,
+          "e": 437.126
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 437.126,
+          "e": 437.388
+        },
+        {
+          "word": "people",
+          "spoken": "people",
+          "s": 437.388,
+          "e": 437.911
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 437.911,
+          "e": 438.085
+        },
+        {
+          "word": "love",
+          "spoken": "love",
+          "s": 438.085,
+          "e": 438.434
+        },
+        {
+          "word": "too.",
+          "spoken": "too.",
+          "s": 438.434,
+          "e": 438.695
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "text": "A kind hug, a shared blanket, or a gentle word can make someone's chilly day feel warm and bright.",
+      "spoken": "A kind hug, a shared blanket, or a gentle word can make someone's chilly day feel warm and bright.",
+      "s": 438.775,
+      "e": 445.575,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 438.775,
+          "e": 438.947
+        },
+        {
+          "word": "kind",
+          "spoken": "kind",
+          "s": 438.947,
+          "e": 439.291
+        },
+        {
+          "word": "hug,",
+          "spoken": "hug,",
+          "s": 439.291,
+          "e": 439.55
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 439.55,
+          "e": 439.722
+        },
+        {
+          "word": "shared",
+          "spoken": "shared",
+          "s": 439.722,
+          "e": 440.238
+        },
+        {
+          "word": "blanket,",
+          "spoken": "blanket,",
+          "s": 440.238,
+          "e": 440.841
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 440.841,
+          "e": 441.013
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 441.013,
+          "e": 441.185
+        },
+        {
+          "word": "gentle",
+          "spoken": "gentle",
+          "s": 441.185,
+          "e": 441.702
+        },
+        {
+          "word": "word",
+          "spoken": "word",
+          "s": 441.702,
+          "e": 442.046
+        },
+        {
+          "word": "can",
+          "spoken": "can",
+          "s": 442.046,
+          "e": 442.304
+        },
+        {
+          "word": "make",
+          "spoken": "make",
+          "s": 442.304,
+          "e": 442.648
+        },
+        {
+          "word": "someone's",
+          "spoken": "someone's",
+          "s": 442.648,
+          "e": 443.337
+        },
+        {
+          "word": "chilly",
+          "spoken": "chilly",
+          "s": 443.337,
+          "e": 443.853
+        },
+        {
+          "word": "day",
+          "spoken": "day",
+          "s": 443.853,
+          "e": 444.112
+        },
+        {
+          "word": "feel",
+          "spoken": "feel",
+          "s": 444.112,
+          "e": 444.456
+        },
+        {
+          "word": "warm",
+          "spoken": "warm",
+          "s": 444.456,
+          "e": 444.8
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 444.8,
+          "e": 445.059
+        },
+        {
+          "word": "bright.",
+          "spoken": "bright.",
+          "s": 445.059,
+          "e": 445.575
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "text": "Parents and kids, you can even build a cozy blanket fort tonight and pretend it is your own snow cave!",
+      "spoken": "Parents and kids, you can even build a cozy blanket fort tonight and pretend it is your own snow cave!",
+      "s": 445.655,
+      "e": 452.805,
+      "words": [
+        {
+          "word": "Parents",
+          "spoken": "Parents",
+          "s": 445.655,
+          "e": 446.265
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 446.265,
+          "e": 446.527
+        },
+        {
+          "word": "kids,",
+          "spoken": "kids,",
+          "s": 446.527,
+          "e": 446.876
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 446.876,
+          "e": 447.137
+        },
+        {
+          "word": "can",
+          "spoken": "can",
+          "s": 447.137,
+          "e": 447.399
+        },
+        {
+          "word": "even",
+          "spoken": "even",
+          "s": 447.399,
+          "e": 447.748
+        },
+        {
+          "word": "build",
+          "spoken": "build",
+          "s": 447.748,
+          "e": 448.184
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 448.184,
+          "e": 448.358
+        },
+        {
+          "word": "cozy",
+          "spoken": "cozy",
+          "s": 448.358,
+          "e": 448.707
+        },
+        {
+          "word": "blanket",
+          "spoken": "blanket",
+          "s": 448.707,
+          "e": 449.317
+        },
+        {
+          "word": "fort",
+          "spoken": "fort",
+          "s": 449.317,
+          "e": 449.666
+        },
+        {
+          "word": "tonight",
+          "spoken": "tonight",
+          "s": 449.666,
+          "e": 450.276
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 450.276,
+          "e": 450.538
+        },
+        {
+          "word": "pretend",
+          "spoken": "pretend",
+          "s": 450.538,
+          "e": 451.148
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 451.148,
+          "e": 451.323
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 451.323,
+          "e": 451.497
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 451.497,
+          "e": 451.846
+        },
+        {
+          "word": "own",
+          "spoken": "own",
+          "s": 451.846,
+          "e": 452.107
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 452.107,
+          "e": 452.456
+        },
+        {
+          "word": "cave!",
+          "spoken": "cave!",
+          "s": 452.456,
+          "e": 452.805
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "text": "Great exploring today, little scientist! You listened closely, guessed bravely, and solved the whole Arctic mystery with Sprouty!",
+      "spoken": "Great exploring today, little scientist! You listened closely, guessed bravely, and solved the whole Arctic mystery with Sprouty!",
+      "s": 452.985,
+      "e": 461.76,
+      "words": [
+        {
+          "word": "Great",
+          "spoken": "Great",
+          "s": 452.985,
+          "e": 453.395
+        },
+        {
+          "word": "exploring",
+          "spoken": "exploring",
+          "s": 453.395,
+          "e": 454.133
+        },
+        {
+          "word": "today,",
+          "spoken": "today,",
+          "s": 454.133,
+          "e": 454.543
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 454.543,
+          "e": 455.035
+        },
+        {
+          "word": "scientist!",
+          "spoken": "scientist!",
+          "s": 455.035,
+          "e": 455.773
+        },
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 455.773,
+          "e": 456.019
+        },
+        {
+          "word": "listened",
+          "spoken": "listened",
+          "s": 456.019,
+          "e": 456.675
+        },
+        {
+          "word": "closely,",
+          "spoken": "closely,",
+          "s": 456.675,
+          "e": 457.249
+        },
+        {
+          "word": "guessed",
+          "spoken": "guessed",
+          "s": 457.249,
+          "e": 457.824
+        },
+        {
+          "word": "bravely,",
+          "spoken": "bravely,",
+          "s": 457.824,
+          "e": 458.398
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 458.398,
+          "e": 458.644
+        },
+        {
+          "word": "solved",
+          "spoken": "solved",
+          "s": 458.644,
+          "e": 459.136
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 459.136,
+          "e": 459.382
+        },
+        {
+          "word": "whole",
+          "spoken": "whole",
+          "s": 459.382,
+          "e": 459.792
+        },
+        {
+          "word": "Arctic",
+          "spoken": "Arctic",
+          "s": 459.792,
+          "e": 460.284
+        },
+        {
+          "word": "mystery",
+          "spoken": "mystery",
+          "s": 460.284,
+          "e": 460.858
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 460.858,
+          "e": 461.186
+        },
+        {
+          "word": "Sprouty!",
+          "spoken": "Sprouty!",
+          "s": 461.186,
+          "e": 461.76
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "text": "If you had fun inside the snow cave, give a big cozy stretch and a quiet polar bear yawn!",
+      "spoken": "If you had fun inside the snow cave, give a big cozy stretch and a quiet polar bear yawn!",
+      "s": 461.94,
+      "e": 468.315,
+      "words": [
+        {
+          "word": "If",
+          "spoken": "If",
+          "s": 461.94,
+          "e": 462.12
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 462.12,
+          "e": 462.389
+        },
+        {
+          "word": "had",
+          "spoken": "had",
+          "s": 462.389,
+          "e": 462.658
+        },
+        {
+          "word": "fun",
+          "spoken": "fun",
+          "s": 462.658,
+          "e": 462.928
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 462.928,
+          "e": 463.466
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 463.466,
+          "e": 463.736
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 463.736,
+          "e": 464.095
+        },
+        {
+          "word": "cave,",
+          "spoken": "cave,",
+          "s": 464.095,
+          "e": 464.454
+        },
+        {
+          "word": "give",
+          "spoken": "give",
+          "s": 464.454,
+          "e": 464.813
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 464.813,
+          "e": 464.993
+        },
+        {
+          "word": "big",
+          "spoken": "big",
+          "s": 464.993,
+          "e": 465.262
+        },
+        {
+          "word": "cozy",
+          "spoken": "cozy",
+          "s": 465.262,
+          "e": 465.621
+        },
+        {
+          "word": "stretch",
+          "spoken": "stretch",
+          "s": 465.621,
+          "e": 466.25
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 466.25,
+          "e": 466.519
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 466.519,
+          "e": 466.699
+        },
+        {
+          "word": "quiet",
+          "spoken": "quiet",
+          "s": 466.699,
+          "e": 467.148
+        },
+        {
+          "word": "polar",
+          "spoken": "polar",
+          "s": 467.148,
+          "e": 467.597
+        },
+        {
+          "word": "bear",
+          "spoken": "bear",
+          "s": 467.597,
+          "e": 467.956
+        },
+        {
+          "word": "yawn!",
+          "spoken": "yawn!",
+          "s": 467.956,
+          "e": 468.315
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "text": "Whenever you snuggle under your own puffy blanket tonight, remember Pip snoozing peacefully inside his glowing snow den.",
+      "spoken": "Whenever you snuggle under your own puffy blanket tonight, remember Pip snoozing peacefully inside his glowing snow den.",
+      "s": 468.495,
+      "e": 476.37,
+      "words": [
+        {
+          "word": "Whenever",
+          "spoken": "Whenever",
+          "s": 468.495,
+          "e": 469.119
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 469.119,
+          "e": 469.353
+        },
+        {
+          "word": "snuggle",
+          "spoken": "snuggle",
+          "s": 469.353,
+          "e": 469.898
+        },
+        {
+          "word": "under",
+          "spoken": "under",
+          "s": 469.898,
+          "e": 470.288
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 470.288,
+          "e": 470.6
+        },
+        {
+          "word": "own",
+          "spoken": "own",
+          "s": 470.6,
+          "e": 470.834
+        },
+        {
+          "word": "puffy",
+          "spoken": "puffy",
+          "s": 470.834,
+          "e": 471.224
+        },
+        {
+          "word": "blanket",
+          "spoken": "blanket",
+          "s": 471.224,
+          "e": 471.77
+        },
+        {
+          "word": "tonight,",
+          "spoken": "tonight,",
+          "s": 471.77,
+          "e": 472.316
+        },
+        {
+          "word": "remember",
+          "spoken": "remember",
+          "s": 472.316,
+          "e": 472.939
+        },
+        {
+          "word": "Pip",
+          "spoken": "Pip",
+          "s": 472.939,
+          "e": 473.173
+        },
+        {
+          "word": "snoozing",
+          "spoken": "snoozing",
+          "s": 473.173,
+          "e": 473.797
+        },
+        {
+          "word": "peacefully",
+          "spoken": "peacefully",
+          "s": 473.797,
+          "e": 474.577
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 474.577,
+          "e": 475.045
+        },
+        {
+          "word": "his",
+          "spoken": "his",
+          "s": 475.045,
+          "e": 475.278
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 475.278,
+          "e": 475.824
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 475.824,
+          "e": 476.136
+        },
+        {
+          "word": "den.",
+          "spoken": "den.",
+          "s": 476.136,
+          "e": 476.37
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "text": "And guess what? Our winter wonderland adventures are not over yet—another tiny snow mystery is waiting for us!",
+      "spoken": "And guess what? Our winter wonderland adventures are not over yet—another tiny snow mystery is waiting for us!",
+      "s": 476.45,
+      "e": 484.35,
+      "words": [
+        {
+          "word": "And",
+          "spoken": "And",
+          "s": 476.45,
+          "e": 476.713
+        },
+        {
+          "word": "guess",
+          "spoken": "guess",
+          "s": 476.713,
+          "e": 477.152
+        },
+        {
+          "word": "what?",
+          "spoken": "what?",
+          "s": 477.152,
+          "e": 477.503
+        },
+        {
+          "word": "Our",
+          "spoken": "Our",
+          "s": 477.503,
+          "e": 477.767
+        },
+        {
+          "word": "winter",
+          "spoken": "winter",
+          "s": 477.767,
+          "e": 478.293
+        },
+        {
+          "word": "wonderland",
+          "spoken": "wonderland",
+          "s": 478.293,
+          "e": 479.171
+        },
+        {
+          "word": "adventures",
+          "spoken": "adventures",
+          "s": 479.171,
+          "e": 480.049
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 480.049,
+          "e": 480.312
+        },
+        {
+          "word": "not",
+          "spoken": "not",
+          "s": 480.312,
+          "e": 480.576
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "s": 480.576,
+          "e": 480.927
+        },
+        {
+          "word": "yet—another",
+          "spoken": "yet—another",
+          "s": 480.927,
+          "e": 481.804
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 481.804,
+          "e": 482.156
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 482.156,
+          "e": 482.507
+        },
+        {
+          "word": "mystery",
+          "spoken": "mystery",
+          "s": 482.507,
+          "e": 483.121
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 483.121,
+          "e": 483.297
+        },
+        {
+          "word": "waiting",
+          "spoken": "waiting",
+          "s": 483.297,
+          "e": 483.911
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 483.911,
+          "e": 484.174
+        },
+        {
+          "word": "us!",
+          "spoken": "us!",
+          "s": 484.174,
+          "e": 484.35
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "text": "Next up on WonderSprout Kids: How Do Snowflakes Get [six|6] Sides? Get ready to zoom inside a winter cloud!",
+      "spoken": "Next up on WonderSprout Kids: How Do Snowflakes Get six Sides? Get ready to zoom inside a winter cloud!",
+      "s": 484.53,
+      "e": 492.28,
+      "words": [
+        {
+          "word": "Next",
+          "spoken": "Next",
+          "s": 484.53,
+          "e": 484.903
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 484.903,
+          "e": 485.09
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 485.09,
+          "e": 485.277
+        },
+        {
+          "word": "WonderSprout",
+          "spoken": "WonderSprout",
+          "s": 485.277,
+          "e": 486.397
+        },
+        {
+          "word": "Kids:",
+          "spoken": "Kids:",
+          "s": 486.397,
+          "e": 486.771
+        },
+        {
+          "word": "How",
+          "spoken": "How",
+          "s": 486.771,
+          "e": 487.051
+        },
+        {
+          "word": "Do",
+          "spoken": "Do",
+          "s": 487.051,
+          "e": 487.238
+        },
+        {
+          "word": "Snowflakes",
+          "spoken": "Snowflakes",
+          "s": 487.238,
+          "e": 488.172
+        },
+        {
+          "word": "Get",
+          "spoken": "Get",
+          "s": 488.172,
+          "e": 488.452
+        },
+        {
+          "word": "6",
+          "spoken": "six",
+          "s": 488.452,
+          "e": 488.732
+        },
+        {
+          "word": "Sides?",
+          "spoken": "Sides?",
+          "s": 488.732,
+          "e": 489.199
+        },
+        {
+          "word": "Get",
+          "spoken": "Get",
+          "s": 489.199,
+          "e": 489.479
+        },
+        {
+          "word": "ready",
+          "spoken": "ready",
+          "s": 489.479,
+          "e": 489.946
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 489.946,
+          "e": 490.132
+        },
+        {
+          "word": "zoom",
+          "spoken": "zoom",
+          "s": 490.132,
+          "e": 490.506
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 490.506,
+          "e": 491.066
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 491.066,
+          "e": 491.253
+        },
+        {
+          "word": "winter",
+          "spoken": "winter",
+          "s": 491.253,
+          "e": 491.813
+        },
+        {
+          "word": "cloud!",
+          "spoken": "cloud!",
+          "s": 491.813,
+          "e": 492.28
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "text": "Stay curious, stay kind, and I will see you very soon in our next WonderSprout adventure! Bye-bye, little explorers!",
+      "spoken": "Stay curious, stay kind, and I will see you very soon in our next WonderSprout adventure! Bye-bye, little explorers!",
+      "s": 492.46,
+      "e": 500.61,
+      "words": [
+        {
+          "word": "Stay",
+          "spoken": "Stay",
+          "s": 492.46,
+          "e": 492.811
+        },
+        {
+          "word": "curious,",
+          "spoken": "curious,",
+          "s": 492.811,
+          "e": 493.424
+        },
+        {
+          "word": "stay",
+          "spoken": "stay",
+          "s": 493.424,
+          "e": 493.775
+        },
+        {
+          "word": "kind,",
+          "spoken": "kind,",
+          "s": 493.775,
+          "e": 494.125
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 494.125,
+          "e": 494.388
+        },
+        {
+          "word": "I",
+          "spoken": "I",
+          "s": 494.388,
+          "e": 494.563
+        },
+        {
+          "word": "will",
+          "spoken": "will",
+          "s": 494.563,
+          "e": 494.914
+        },
+        {
+          "word": "see",
+          "spoken": "see",
+          "s": 494.914,
+          "e": 495.177
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 495.177,
+          "e": 495.44
+        },
+        {
+          "word": "very",
+          "spoken": "very",
+          "s": 495.44,
+          "e": 495.79
+        },
+        {
+          "word": "soon",
+          "spoken": "soon",
+          "s": 495.79,
+          "e": 496.141
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 496.141,
+          "e": 496.316
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 496.316,
+          "e": 496.579
+        },
+        {
+          "word": "next",
+          "spoken": "next",
+          "s": 496.579,
+          "e": 496.929
+        },
+        {
+          "word": "WonderSprout",
+          "spoken": "WonderSprout",
+          "s": 496.929,
+          "e": 497.981
+        },
+        {
+          "word": "adventure!",
+          "spoken": "adventure!",
+          "s": 497.981,
+          "e": 498.77
+        },
+        {
+          "word": "Bye-bye,",
+          "spoken": "Bye-bye,",
+          "s": 498.77,
+          "e": 499.295
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 499.295,
+          "e": 499.821
+        },
+        {
+          "word": "explorers!",
+          "spoken": "explorers!",
+          "s": 499.821,
+          "e": 500.61
+        }
+      ]
+    }
+  ]
+}

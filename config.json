@@ -1,0 +1,165 @@
+{
+  "channel": "WonderSprout Kids",
+  "myChannel": "@SproutyKidsTV",
+  "niche": "7 to 10 minute animated kids educational adventures, dinosaur & space wonders, animal mysteries, and magical bedtime moral stories for children ages 4-10",
+  "audience": "curious kids ages 4-10 and parents watching long-form episodes together on TV, tablets, and YouTube Kids",
+  "research": {
+    "mode": "browser",
+    "_mode": "browser = Playwright Chrome extraction + Antigravity analysis (no YouTube API key needed). api = YouTube Data API (needs YT_API_KEY).",
+    "showBrowser": false,
+    "_showBrowser": "true = show Chrome window during research; false = headless Chrome",
+    "trending": true,
+    "_trending": "true = pull today's live kid-safe science, space, nature, and education topics before selecting a topic",
+    "_note": "Kids educational & animated storytelling channels to track. Discovered channels save to data/discovered-channels.json.",
+    "channels": [
+      "@SciShowKids",
+      "@PeekabooKidz",
+      "@SmileandLearnEnglish",
+      "@NatGeoKids",
+      "@CrashCourseKids",
+      "@TEDEd",
+      "@HomeschoolPop",
+      "@FreeSchool",
+      "@KidsLearningTube",
+      "@HappyLearningEnglish",
+      "@LearningJunction",
+      "@StorylineOnline",
+      "@BrightSideKids",
+      "@MysteryDoug",
+      "@Numberblocks",
+      "@Alphablocks",
+      "@SuperSimpleSongs",
+      "@CosmicKidsYoga",
+      "@NationalGeographicKids",
+      "@BrainChild"
+    ],
+    "channelsPerRun": 10,
+    "_channelsPerRun": "Rotates across all seeded + discovered kids long-form channels each run while reserving budget for trending searches.",
+    "searches": [
+      "science for kids full episode compilation",
+      "dinosaurs for kids 10 minutes educational",
+      "solar system planets for kids adventure",
+      "ocean animals for kids documentary",
+      "bedtime moral story for kids animated",
+      "how volcanoes work for kids science",
+      "human body for kids full episode",
+      "insects and bugs for kids educational"
+    ],
+    "maxDiscover": 6,
+    "maxPages": 24,
+    "lastN": 25,
+    "shortsOnly": false,
+    "minSeconds": 420,
+    "maxSeconds": 2400,
+    "outlierMultiple": 2.0
+  },
+  "script": {
+    "language": "English (warm, joyful, wonder-filled storyteller voice for kids ages 4-10 — simple vivid words, playful sounds, gentle questions, zero scary or violent content)",
+    "targetSeconds": 470,
+    "minWords": 1100,
+    "maxWords": 1450,
+    "minLines": 36,
+    "maxLines": 50,
+    "chapters": 5,
+    "maxRewrites": 2
+  },
+  "styles": [
+    {
+      "name": "storybook-day",
+      "flags": {}
+    },
+    {
+      "name": "space-wonder",
+      "flags": {
+        "neon": true
+      }
+    },
+    {
+      "name": "adventure-chapters",
+      "flags": {
+        "progress": true,
+        "chapters": true
+      }
+    }
+  ],
+  "video": {
+    "project": "./tech-shorts",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "voice": "af_heart",
+    "ttsEngine": "kokoro",
+    "language": "en",
+    "speed": 0.92,
+    "bgmVolume": 0.22,
+    "sfxVolume": 0.45,
+    "maxFixRounds": 1
+  },
+  "publish": {
+    "enabled": true,
+    "_enabled": "Global config lock for publishing. Also requires BITSLOGIC_ALLOW_PUBLISH=true in .env.",
+    "platforms": [
+      "youtube"
+    ],
+    "immediate": false,
+    "_immediate": "true = upload and publish immediately right when the pipeline finishes; false = schedule each video into the next free postTimes slot starting from notBefore.",
+    "privacyStatus": "public",
+    "_privacyStatus": "Visibility when immediate=true: 'public', 'unlisted', or 'private'.",
+    "categoryId": "27",
+    "_categoryId": "27 = Education (ideal for kids educational long-form videos).",
+    "postTime": "09:00",
+    "postTimes": [
+      "09:00",
+      "16:00"
+    ],
+    "_postTimes": "Local times kids episodes go public each day (09:00 morning / weekend cartoons + 16:00 after-school family TV).",
+    "videosPerRun": 2,
+    "_videosPerRun": "2 long-form 7+ min episodes per day -> 36 episodes from Dec 13 to Dec 31 to chase 1M views.",
+    "notBefore": "",
+    "_notBefore": "Optional earliest YYYY-MM-DD date when immediate=false. Empty = next available slot.",
+    "_postTime": "Legacy single daily time, used only when postTimes is empty.",
+    "madeForKids": true,
+    "requireApproval": false
+  },
+  "reply": {
+    "autoPost": false,
+    "_autoPost": "false = replies drafted into data/reply-drafts.json (note: YouTube auto-disables comments on Made-for-Kids videos)",
+    "guideKeyword": "WONDER",
+    "guideLink": "",
+    "voiceSample": "Warm, cheerful, parent-friendly English. Encouraging and kind. Max 2 sentences."
+  },
+  "analytics": {
+    "checkAfterDays": 3,
+    "normalOverLast": 10,
+    "hitMultiple": 3,
+    "hitMinViews": 100000,
+    "flopMultiple": 0.95,
+    "monthlyGoalViews": 1000000,
+    "goalDeadline": "2026-12-31"
+  },
+  "models": {
+    "text": "gemini-4-hydrogen-low",
+    "research": "gemini-4-hydrogen-low",
+    "hooks": "gemini-4-hydrogen-low",
+    "strategy": "gemini-4-hydrogen-medium",
+    "script": "gemini-4-hydrogen-medium",
+    "factcheck": "gemini-4-hydrogen-low",
+    "cover": "gemini-4-hydrogen-low",
+    "video": "gemini-4-hydrogen-medium",
+    "framecheck": "gemini-4-hydrogen-low",
+    "analyticsReport": "gemini-4-hydrogen-medium",
+    "effort": {
+      "text": "low",
+      "research": "low",
+      "hooks": "low",
+      "strategy": "medium",
+      "script": "medium",
+      "factcheck": "low",
+      "cover": "low",
+      "video": "medium",
+      "framecheck": "low",
+      "analyticsReport": "medium"
+    }
+  },
+  "_models": "Antigravity CLI (agy) token-saver profile: creative stages (strategy, script, analyticsReport, video) use gemini-4-hydrogen-medium, while routine stages use gemini-4-hydrogen-low."
+}

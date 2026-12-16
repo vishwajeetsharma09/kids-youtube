@@ -1,0 +1,7094 @@
+{
+  "episode": "e01",
+  "voice": "af_heart",
+  "sampleRate": 24000,
+  "duration": 453.615,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Hello, little explorers! I am Sprouty, and today we are zooming back in time to meet a giant dinosaur.",
+      "spoken": "Hello, little explorers! I am Sprouty, and today we are zooming back in time to meet a giant dinosaur.",
+      "s": 0,
+      "e": 7.35,
+      "words": [
+        {
+          "word": "Hello,",
+          "spoken": "Hello,",
+          "s": 0,
+          "e": 0.448
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 0.448,
+          "e": 0.986
+        },
+        {
+          "word": "explorers!",
+          "spoken": "explorers!",
+          "s": 0.986,
+          "e": 1.793
+        },
+        {
+          "word": "I",
+          "spoken": "I",
+          "s": 1.793,
+          "e": 1.972
+        },
+        {
+          "word": "am",
+          "spoken": "am",
+          "s": 1.972,
+          "e": 2.151
+        },
+        {
+          "word": "Sprouty,",
+          "spoken": "Sprouty,",
+          "s": 2.151,
+          "e": 2.779
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 2.779,
+          "e": 3.048
+        },
+        {
+          "word": "today",
+          "spoken": "today",
+          "s": 3.048,
+          "e": 3.496
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 3.496,
+          "e": 3.675
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 3.675,
+          "e": 3.944
+        },
+        {
+          "word": "zooming",
+          "spoken": "zooming",
+          "s": 3.944,
+          "e": 4.571
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 4.571,
+          "e": 4.93
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 4.93,
+          "e": 5.109
+        },
+        {
+          "word": "time",
+          "spoken": "time",
+          "s": 5.109,
+          "e": 5.468
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 5.468,
+          "e": 5.647
+        },
+        {
+          "word": "meet",
+          "spoken": "meet",
+          "s": 5.647,
+          "e": 6.005
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 6.005,
+          "e": 6.185
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 6.185,
+          "e": 6.633
+        },
+        {
+          "word": "dinosaur.",
+          "spoken": "dinosaur.",
+          "s": 6.633,
+          "e": 7.35
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Imagine standing next to a mighty [T Rex|T-Rex] as tall as a giraffe, with jaws big enough to chomp a car.",
+      "spoken": "Imagine standing next to a mighty T Rex as tall as a giraffe, with jaws big enough to chomp a car.",
+      "s": 7.43,
+      "e": 14.655,
+      "words": [
+        {
+          "word": "Imagine",
+          "spoken": "Imagine",
+          "s": 7.43,
+          "e": 8.07
+        },
+        {
+          "word": "standing",
+          "spoken": "standing",
+          "s": 8.07,
+          "e": 8.802
+        },
+        {
+          "word": "next",
+          "spoken": "next",
+          "s": 8.802,
+          "e": 9.168
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 9.168,
+          "e": 9.351
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 9.351,
+          "e": 9.533
+        },
+        {
+          "word": "mighty",
+          "spoken": "mighty",
+          "s": 9.533,
+          "e": 10.082
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 10.082,
+          "e": 10.448
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 10.448,
+          "e": 10.631
+        },
+        {
+          "word": "tall",
+          "spoken": "tall",
+          "s": 10.631,
+          "e": 10.997
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 10.997,
+          "e": 11.18
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 11.18,
+          "e": 11.363
+        },
+        {
+          "word": "giraffe,",
+          "spoken": "giraffe,",
+          "s": 11.363,
+          "e": 12.003
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 12.003,
+          "e": 12.369
+        },
+        {
+          "word": "jaws",
+          "spoken": "jaws",
+          "s": 12.369,
+          "e": 12.734
+        },
+        {
+          "word": "big",
+          "spoken": "big",
+          "s": 12.734,
+          "e": 13.009
+        },
+        {
+          "word": "enough",
+          "spoken": "enough",
+          "s": 13.009,
+          "e": 13.558
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 13.558,
+          "e": 13.74
+        },
+        {
+          "word": "chomp",
+          "spoken": "chomp",
+          "s": 13.74,
+          "e": 14.198
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 14.198,
+          "e": 14.381
+        },
+        {
+          "word": "car.",
+          "spoken": "car.",
+          "s": 14.381,
+          "e": 14.655
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Now look right below that giant head, and you will notice two super tiny, wiggly little arms!",
+      "spoken": "Now look right below that giant head, and you will notice two super tiny, wiggly little arms!",
+      "s": 14.735,
+      "e": 21.085,
+      "words": [
+        {
+          "word": "Now",
+          "spoken": "Now",
+          "s": 14.735,
+          "e": 14.992
+        },
+        {
+          "word": "look",
+          "spoken": "look",
+          "s": 14.992,
+          "e": 15.336
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 15.336,
+          "e": 15.765
+        },
+        {
+          "word": "below",
+          "spoken": "below",
+          "s": 15.765,
+          "e": 16.194
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 16.194,
+          "e": 16.537
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 16.537,
+          "e": 16.966
+        },
+        {
+          "word": "head,",
+          "spoken": "head,",
+          "s": 16.966,
+          "e": 17.309
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 17.309,
+          "e": 17.567
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 17.567,
+          "e": 17.824
+        },
+        {
+          "word": "will",
+          "spoken": "will",
+          "s": 17.824,
+          "e": 18.167
+        },
+        {
+          "word": "notice",
+          "spoken": "notice",
+          "s": 18.167,
+          "e": 18.682
+        },
+        {
+          "word": "two",
+          "spoken": "two",
+          "s": 18.682,
+          "e": 18.94
+        },
+        {
+          "word": "super",
+          "spoken": "super",
+          "s": 18.94,
+          "e": 19.369
+        },
+        {
+          "word": "tiny,",
+          "spoken": "tiny,",
+          "s": 19.369,
+          "e": 19.712
+        },
+        {
+          "word": "wiggly",
+          "spoken": "wiggly",
+          "s": 19.712,
+          "e": 20.227
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 20.227,
+          "e": 20.742
+        },
+        {
+          "word": "arms!",
+          "spoken": "arms!",
+          "s": 20.742,
+          "e": 21.085
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Wait a second—why would the biggest dinosaur king in the forest have arms smaller than a human's?",
+      "spoken": "Wait a second—why would the biggest dinosaur king in the forest have arms smaller than a human's?",
+      "s": 21.265,
+      "e": 27.99,
+      "words": [
+        {
+          "word": "Wait",
+          "spoken": "Wait",
+          "s": 21.265,
+          "e": 21.601
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 21.601,
+          "e": 21.769
+        },
+        {
+          "word": "second—why",
+          "spoken": "second—why",
+          "s": 21.769,
+          "e": 22.526
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 22.526,
+          "e": 22.946
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 22.946,
+          "e": 23.198
+        },
+        {
+          "word": "biggest",
+          "spoken": "biggest",
+          "s": 23.198,
+          "e": 23.787
+        },
+        {
+          "word": "dinosaur",
+          "spoken": "dinosaur",
+          "s": 23.787,
+          "e": 24.459
+        },
+        {
+          "word": "king",
+          "spoken": "king",
+          "s": 24.459,
+          "e": 24.796
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 24.796,
+          "e": 24.964
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 24.964,
+          "e": 25.216
+        },
+        {
+          "word": "forest",
+          "spoken": "forest",
+          "s": 25.216,
+          "e": 25.72
+        },
+        {
+          "word": "have",
+          "spoken": "have",
+          "s": 25.72,
+          "e": 26.057
+        },
+        {
+          "word": "arms",
+          "spoken": "arms",
+          "s": 26.057,
+          "e": 26.393
+        },
+        {
+          "word": "smaller",
+          "spoken": "smaller",
+          "s": 26.393,
+          "e": 26.981
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 26.981,
+          "e": 27.318
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 27.318,
+          "e": 27.486
+        },
+        {
+          "word": "human's?",
+          "spoken": "human's?",
+          "s": 27.486,
+          "e": 27.99
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Could it tie its shoes, wave hello, or even scratch an itchy nose with those mini arms?",
+      "spoken": "Could it tie its shoes, wave hello, or even scratch an itchy nose with those mini arms?",
+      "s": 28.17,
+      "e": 34.345,
+      "words": [
+        {
+          "word": "Could",
+          "spoken": "Could",
+          "s": 28.17,
+          "e": 28.624
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 28.624,
+          "e": 28.806
+        },
+        {
+          "word": "tie",
+          "spoken": "tie",
+          "s": 28.806,
+          "e": 29.078
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 29.078,
+          "e": 29.351
+        },
+        {
+          "word": "shoes,",
+          "spoken": "shoes,",
+          "s": 29.351,
+          "e": 29.805
+        },
+        {
+          "word": "wave",
+          "spoken": "wave",
+          "s": 29.805,
+          "e": 30.168
+        },
+        {
+          "word": "hello,",
+          "spoken": "hello,",
+          "s": 30.168,
+          "e": 30.622
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 30.622,
+          "e": 30.803
+        },
+        {
+          "word": "even",
+          "spoken": "even",
+          "s": 30.803,
+          "e": 31.167
+        },
+        {
+          "word": "scratch",
+          "spoken": "scratch",
+          "s": 31.167,
+          "e": 31.802
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 31.802,
+          "e": 31.984
+        },
+        {
+          "word": "itchy",
+          "spoken": "itchy",
+          "s": 31.984,
+          "e": 32.438
+        },
+        {
+          "word": "nose",
+          "spoken": "nose",
+          "s": 32.438,
+          "e": 32.801
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 32.801,
+          "e": 33.164
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 33.164,
+          "e": 33.619
+        },
+        {
+          "word": "mini",
+          "spoken": "mini",
+          "s": 33.619,
+          "e": 33.982
+        },
+        {
+          "word": "arms?",
+          "spoken": "arms?",
+          "s": 33.982,
+          "e": 34.345
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Hop aboard our magic time-sprout glider, because today we have five amazing dinosaur chapters to uncover!",
+      "spoken": "Hop aboard our magic time-sprout glider, because today we have five amazing dinosaur chapters to uncover!",
+      "s": 34.525,
+      "e": 42.375,
+      "words": [
+        {
+          "word": "Hop",
+          "spoken": "Hop",
+          "s": 34.525,
+          "e": 34.796
+        },
+        {
+          "word": "aboard",
+          "spoken": "aboard",
+          "s": 34.796,
+          "e": 35.337
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 35.337,
+          "e": 35.608
+        },
+        {
+          "word": "magic",
+          "spoken": "magic",
+          "s": 35.608,
+          "e": 36.059
+        },
+        {
+          "word": "time-sprout",
+          "spoken": "time-sprout",
+          "s": 36.059,
+          "e": 36.961
+        },
+        {
+          "word": "glider,",
+          "spoken": "glider,",
+          "s": 36.961,
+          "e": 37.503
+        },
+        {
+          "word": "because",
+          "spoken": "because",
+          "s": 37.503,
+          "e": 38.134
+        },
+        {
+          "word": "today",
+          "spoken": "today",
+          "s": 38.134,
+          "e": 38.585
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 38.585,
+          "e": 38.766
+        },
+        {
+          "word": "have",
+          "spoken": "have",
+          "s": 38.766,
+          "e": 39.127
+        },
+        {
+          "word": "five",
+          "spoken": "five",
+          "s": 39.127,
+          "e": 39.488
+        },
+        {
+          "word": "amazing",
+          "spoken": "amazing",
+          "s": 39.488,
+          "e": 40.119
+        },
+        {
+          "word": "dinosaur",
+          "spoken": "dinosaur",
+          "s": 40.119,
+          "e": 40.841
+        },
+        {
+          "word": "chapters",
+          "spoken": "chapters",
+          "s": 40.841,
+          "e": 41.563
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 41.563,
+          "e": 41.743
+        },
+        {
+          "word": "uncover!",
+          "spoken": "uncover!",
+          "s": 41.743,
+          "e": 42.375
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Chapter one is all about how huge [T Rex|T-Rex] really was when it stomped across ancient Earth.",
+      "spoken": "Chapter one is all about how huge T Rex really was when it stomped across ancient Earth.",
+      "s": 42.555,
+      "e": 49.03,
+      "words": [
+        {
+          "word": "Chapter",
+          "spoken": "Chapter",
+          "s": 42.555,
+          "e": 43.193
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 43.193,
+          "e": 43.467
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 43.467,
+          "e": 43.649
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 43.649,
+          "e": 43.923
+        },
+        {
+          "word": "about",
+          "spoken": "about",
+          "s": 43.923,
+          "e": 44.379
+        },
+        {
+          "word": "how",
+          "spoken": "how",
+          "s": 44.379,
+          "e": 44.653
+        },
+        {
+          "word": "huge",
+          "spoken": "huge",
+          "s": 44.653,
+          "e": 45.017
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 45.017,
+          "e": 45.382
+        },
+        {
+          "word": "really",
+          "spoken": "really",
+          "s": 45.382,
+          "e": 45.929
+        },
+        {
+          "word": "was",
+          "spoken": "was",
+          "s": 45.929,
+          "e": 46.203
+        },
+        {
+          "word": "when",
+          "spoken": "when",
+          "s": 46.203,
+          "e": 46.568
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 46.568,
+          "e": 46.75
+        },
+        {
+          "word": "stomped",
+          "spoken": "stomped",
+          "s": 46.75,
+          "e": 47.388
+        },
+        {
+          "word": "across",
+          "spoken": "across",
+          "s": 47.388,
+          "e": 47.936
+        },
+        {
+          "word": "ancient",
+          "spoken": "ancient",
+          "s": 47.936,
+          "e": 48.574
+        },
+        {
+          "word": "Earth.",
+          "spoken": "Earth.",
+          "s": 48.574,
+          "e": 49.03
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Scientists call it Tyrannosaurus rex, which means tyrant lizard king, and it lived [sixty-six million|66 Million] years ago.",
+      "spoken": "Scientists call it Tyrannosaurus rex, which means tyrant lizard king, and it lived sixty-six million years ago.",
+      "s": 49.11,
+      "e": 57.035,
+      "words": [
+        {
+          "word": "Scientists",
+          "spoken": "Scientists",
+          "s": 49.11,
+          "e": 49.981
+        },
+        {
+          "word": "call",
+          "spoken": "call",
+          "s": 49.981,
+          "e": 50.329
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 50.329,
+          "e": 50.503
+        },
+        {
+          "word": "Tyrannosaurus",
+          "spoken": "Tyrannosaurus",
+          "s": 50.503,
+          "e": 51.636
+        },
+        {
+          "word": "rex,",
+          "spoken": "rex,",
+          "s": 51.636,
+          "e": 51.897
+        },
+        {
+          "word": "which",
+          "spoken": "which",
+          "s": 51.897,
+          "e": 52.332
+        },
+        {
+          "word": "means",
+          "spoken": "means",
+          "s": 52.332,
+          "e": 52.768
+        },
+        {
+          "word": "tyrant",
+          "spoken": "tyrant",
+          "s": 52.768,
+          "e": 53.29
+        },
+        {
+          "word": "lizard",
+          "spoken": "lizard",
+          "s": 53.29,
+          "e": 53.813
+        },
+        {
+          "word": "king,",
+          "spoken": "king,",
+          "s": 53.813,
+          "e": 54.161
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 54.161,
+          "e": 54.422
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 54.422,
+          "e": 54.597
+        },
+        {
+          "word": "lived",
+          "spoken": "lived",
+          "s": 54.597,
+          "e": 55.032
+        },
+        {
+          "word": "66 Million",
+          "spoken": "sixty-six million",
+          "s": 55.032,
+          "e": 56.338
+        },
+        {
+          "word": "years",
+          "spoken": "years",
+          "s": 56.338,
+          "e": 56.774
+        },
+        {
+          "word": "ago.",
+          "spoken": "ago.",
+          "s": 56.774,
+          "e": 57.035
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Back then, Earth was warm, leafy, and packed with giant ferns, bubbling rivers, and towering redwood trees.",
+      "spoken": "Back then, Earth was warm, leafy, and packed with giant ferns, bubbling rivers, and towering redwood trees.",
+      "s": 57.115,
+      "e": 64.54,
+      "words": [
+        {
+          "word": "Back",
+          "spoken": "Back",
+          "s": 57.115,
+          "e": 57.464
+        },
+        {
+          "word": "then,",
+          "spoken": "then,",
+          "s": 57.464,
+          "e": 57.814
+        },
+        {
+          "word": "Earth",
+          "spoken": "Earth",
+          "s": 57.814,
+          "e": 58.251
+        },
+        {
+          "word": "was",
+          "spoken": "was",
+          "s": 58.251,
+          "e": 58.513
+        },
+        {
+          "word": "warm,",
+          "spoken": "warm,",
+          "s": 58.513,
+          "e": 58.862
+        },
+        {
+          "word": "leafy,",
+          "spoken": "leafy,",
+          "s": 58.862,
+          "e": 59.299
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 59.299,
+          "e": 59.561
+        },
+        {
+          "word": "packed",
+          "spoken": "packed",
+          "s": 59.561,
+          "e": 60.085
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 60.085,
+          "e": 60.434
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 60.434,
+          "e": 60.871
+        },
+        {
+          "word": "ferns,",
+          "spoken": "ferns,",
+          "s": 60.871,
+          "e": 61.308
+        },
+        {
+          "word": "bubbling",
+          "spoken": "bubbling",
+          "s": 61.308,
+          "e": 62.007
+        },
+        {
+          "word": "rivers,",
+          "spoken": "rivers,",
+          "s": 62.007,
+          "e": 62.531
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 62.531,
+          "e": 62.793
+        },
+        {
+          "word": "towering",
+          "spoken": "towering",
+          "s": 62.793,
+          "e": 63.492
+        },
+        {
+          "word": "redwood",
+          "spoken": "redwood",
+          "s": 63.492,
+          "e": 64.103
+        },
+        {
+          "word": "trees.",
+          "spoken": "trees.",
+          "s": 64.103,
+          "e": 64.54
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "From its nose all the way to the tip of its tail, a [T Rex|T-Rex] stretched [forty feet|40 Feet] long.",
+      "spoken": "From its nose all the way to the tip of its tail, a T Rex stretched forty feet long.",
+      "s": 64.62,
+      "e": 70.145,
+      "words": [
+        {
+          "word": "From",
+          "spoken": "From",
+          "s": 64.62,
+          "e": 64.96
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 64.96,
+          "e": 65.215
+        },
+        {
+          "word": "nose",
+          "spoken": "nose",
+          "s": 65.215,
+          "e": 65.555
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 65.555,
+          "e": 65.81
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 65.81,
+          "e": 66.065
+        },
+        {
+          "word": "way",
+          "spoken": "way",
+          "s": 66.065,
+          "e": 66.32
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 66.32,
+          "e": 66.49
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 66.49,
+          "e": 66.745
+        },
+        {
+          "word": "tip",
+          "spoken": "tip",
+          "s": 66.745,
+          "e": 67
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 67,
+          "e": 67.17
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 67.17,
+          "e": 67.425
+        },
+        {
+          "word": "tail,",
+          "spoken": "tail,",
+          "s": 67.425,
+          "e": 67.765
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 67.765,
+          "e": 67.935
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 67.935,
+          "e": 68.275
+        },
+        {
+          "word": "stretched",
+          "spoken": "stretched",
+          "s": 68.275,
+          "e": 69.04
+        },
+        {
+          "word": "40 Feet",
+          "spoken": "forty feet",
+          "s": 69.04,
+          "e": 69.805
+        },
+        {
+          "word": "long.",
+          "spoken": "long.",
+          "s": 69.805,
+          "e": 70.145
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "That is as long as a bright yellow school bus parked right in your neighborhood driveway!",
+      "spoken": "That is as long as a bright yellow school bus parked right in your neighborhood driveway!",
+      "s": 70.225,
+      "e": 75.85,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 70.225,
+          "e": 70.529
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 70.529,
+          "e": 70.681
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 70.681,
+          "e": 70.833
+        },
+        {
+          "word": "long",
+          "spoken": "long",
+          "s": 70.833,
+          "e": 71.137
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 71.137,
+          "e": 71.289
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 71.289,
+          "e": 71.441
+        },
+        {
+          "word": "bright",
+          "spoken": "bright",
+          "s": 71.441,
+          "e": 71.897
+        },
+        {
+          "word": "yellow",
+          "spoken": "yellow",
+          "s": 71.897,
+          "e": 72.353
+        },
+        {
+          "word": "school",
+          "spoken": "school",
+          "s": 72.353,
+          "e": 72.809
+        },
+        {
+          "word": "bus",
+          "spoken": "bus",
+          "s": 72.809,
+          "e": 73.038
+        },
+        {
+          "word": "parked",
+          "spoken": "parked",
+          "s": 73.038,
+          "e": 73.494
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 73.494,
+          "e": 73.874
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 73.874,
+          "e": 74.026
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 74.026,
+          "e": 74.33
+        },
+        {
+          "word": "neighborhood",
+          "spoken": "neighborhood",
+          "s": 74.33,
+          "e": 75.242
+        },
+        {
+          "word": "driveway!",
+          "spoken": "driveway!",
+          "s": 75.242,
+          "e": 75.85
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "And when it stepped onto the muddy trail, each footprint weighed as much as a heavy baby elephant.",
+      "spoken": "And when it stepped onto the muddy trail, each footprint weighed as much as a heavy baby elephant.",
+      "s": 76.03,
+      "e": 82.08,
+      "words": [
+        {
+          "word": "And",
+          "spoken": "And",
+          "s": 76.03,
+          "e": 76.257
+        },
+        {
+          "word": "when",
+          "spoken": "when",
+          "s": 76.257,
+          "e": 76.559
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 76.559,
+          "e": 76.711
+        },
+        {
+          "word": "stepped",
+          "spoken": "stepped",
+          "s": 76.711,
+          "e": 77.24
+        },
+        {
+          "word": "onto",
+          "spoken": "onto",
+          "s": 77.24,
+          "e": 77.543
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 77.543,
+          "e": 77.769
+        },
+        {
+          "word": "muddy",
+          "spoken": "muddy",
+          "s": 77.769,
+          "e": 78.148
+        },
+        {
+          "word": "trail,",
+          "spoken": "trail,",
+          "s": 78.148,
+          "e": 78.526
+        },
+        {
+          "word": "each",
+          "spoken": "each",
+          "s": 78.526,
+          "e": 78.828
+        },
+        {
+          "word": "footprint",
+          "spoken": "footprint",
+          "s": 78.828,
+          "e": 79.509
+        },
+        {
+          "word": "weighed",
+          "spoken": "weighed",
+          "s": 79.509,
+          "e": 80.038
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 80.038,
+          "e": 80.189
+        },
+        {
+          "word": "much",
+          "spoken": "much",
+          "s": 80.189,
+          "e": 80.492
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 80.492,
+          "e": 80.643
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 80.643,
+          "e": 80.794
+        },
+        {
+          "word": "heavy",
+          "spoken": "heavy",
+          "s": 80.794,
+          "e": 81.173
+        },
+        {
+          "word": "baby",
+          "spoken": "baby",
+          "s": 81.173,
+          "e": 81.475
+        },
+        {
+          "word": "elephant.",
+          "spoken": "elephant.",
+          "s": 81.475,
+          "e": 82.08
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "In fact, a full-grown [T Rex|T-Rex] weighed around [eight tons|8 Tons], almost as heavy as two African elephants!",
+      "spoken": "In fact, a full-grown T Rex weighed around eight tons, almost as heavy as two African elephants!",
+      "s": 82.16,
+      "e": 89.06,
+      "words": [
+        {
+          "word": "In",
+          "spoken": "In",
+          "s": 82.16,
+          "e": 82.335
+        },
+        {
+          "word": "fact,",
+          "spoken": "fact,",
+          "s": 82.335,
+          "e": 82.684
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 82.684,
+          "e": 82.859
+        },
+        {
+          "word": "full-grown",
+          "spoken": "full-grown",
+          "s": 82.859,
+          "e": 83.645
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 83.645,
+          "e": 83.994
+        },
+        {
+          "word": "weighed",
+          "spoken": "weighed",
+          "s": 83.994,
+          "e": 84.606
+        },
+        {
+          "word": "around",
+          "spoken": "around",
+          "s": 84.606,
+          "e": 85.13
+        },
+        {
+          "word": "8 Tons",
+          "spoken": "eight tons",
+          "s": 85.13,
+          "e": 85.916
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 85.916,
+          "e": 86.09
+        },
+        {
+          "word": "almost",
+          "spoken": "almost",
+          "s": 86.09,
+          "e": 86.614
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 86.614,
+          "e": 86.789
+        },
+        {
+          "word": "heavy",
+          "spoken": "heavy",
+          "s": 86.789,
+          "e": 87.226
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 87.226,
+          "e": 87.401
+        },
+        {
+          "word": "two",
+          "spoken": "two",
+          "s": 87.401,
+          "e": 87.663
+        },
+        {
+          "word": "African",
+          "spoken": "African",
+          "s": 87.663,
+          "e": 88.274
+        },
+        {
+          "word": "elephants!",
+          "spoken": "elephants!",
+          "s": 88.274,
+          "e": 89.06
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "Now take a peek inside its giant mouth, because there are [sixty|60] banana-sized teeth waiting to say hello.",
+      "spoken": "Now take a peek inside its giant mouth, because there are sixty banana-sized teeth waiting to say hello.",
+      "s": 89.24,
+      "e": 96.565,
+      "words": [
+        {
+          "word": "Now",
+          "spoken": "Now",
+          "s": 89.24,
+          "e": 89.499
+        },
+        {
+          "word": "take",
+          "spoken": "take",
+          "s": 89.499,
+          "e": 89.843
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 89.843,
+          "e": 90.016
+        },
+        {
+          "word": "peek",
+          "spoken": "peek",
+          "s": 90.016,
+          "e": 90.36
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 90.36,
+          "e": 90.877
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 90.877,
+          "e": 91.136
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 91.136,
+          "e": 91.567
+        },
+        {
+          "word": "mouth,",
+          "spoken": "mouth,",
+          "s": 91.567,
+          "e": 91.998
+        },
+        {
+          "word": "because",
+          "spoken": "because",
+          "s": 91.998,
+          "e": 92.601
+        },
+        {
+          "word": "there",
+          "spoken": "there",
+          "s": 92.601,
+          "e": 93.032
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 93.032,
+          "e": 93.29
+        },
+        {
+          "word": "60",
+          "spoken": "sixty",
+          "s": 93.29,
+          "e": 93.721
+        },
+        {
+          "word": "banana-sized",
+          "spoken": "banana-sized",
+          "s": 93.721,
+          "e": 94.669
+        },
+        {
+          "word": "teeth",
+          "spoken": "teeth",
+          "s": 94.669,
+          "e": 95.1
+        },
+        {
+          "word": "waiting",
+          "spoken": "waiting",
+          "s": 95.1,
+          "e": 95.703
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 95.703,
+          "e": 95.876
+        },
+        {
+          "word": "say",
+          "spoken": "say",
+          "s": 95.876,
+          "e": 96.134
+        },
+        {
+          "word": "hello.",
+          "spoken": "hello.",
+          "s": 96.134,
+          "e": 96.565
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "Each tooth had tiny zigzag edges like a steak knife, perfect for crunching right through tough dinosaur bones.",
+      "spoken": "Each tooth had tiny zigzag edges like a steak knife, perfect for crunching right through tough dinosaur bones.",
+      "s": 96.645,
+      "e": 104.57,
+      "words": [
+        {
+          "word": "Each",
+          "spoken": "Each",
+          "s": 96.645,
+          "e": 96.99
+        },
+        {
+          "word": "tooth",
+          "spoken": "tooth",
+          "s": 96.99,
+          "e": 97.42
+        },
+        {
+          "word": "had",
+          "spoken": "had",
+          "s": 97.42,
+          "e": 97.679
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 97.679,
+          "e": 98.023
+        },
+        {
+          "word": "zigzag",
+          "spoken": "zigzag",
+          "s": 98.023,
+          "e": 98.54
+        },
+        {
+          "word": "edges",
+          "spoken": "edges",
+          "s": 98.54,
+          "e": 98.971
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 98.971,
+          "e": 99.315
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 99.315,
+          "e": 99.488
+        },
+        {
+          "word": "steak",
+          "spoken": "steak",
+          "s": 99.488,
+          "e": 99.918
+        },
+        {
+          "word": "knife,",
+          "spoken": "knife,",
+          "s": 99.918,
+          "e": 100.349
+        },
+        {
+          "word": "perfect",
+          "spoken": "perfect",
+          "s": 100.349,
+          "e": 100.952
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 100.952,
+          "e": 101.21
+        },
+        {
+          "word": "crunching",
+          "spoken": "crunching",
+          "s": 101.21,
+          "e": 101.986
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 101.986,
+          "e": 102.416
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 102.416,
+          "e": 103.019
+        },
+        {
+          "word": "tough",
+          "spoken": "tough",
+          "s": 103.019,
+          "e": 103.45
+        },
+        {
+          "word": "dinosaur",
+          "spoken": "dinosaur",
+          "s": 103.45,
+          "e": 104.139
+        },
+        {
+          "word": "bones.",
+          "spoken": "bones.",
+          "s": 104.139,
+          "e": 104.57
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "Even more amazing, its bite was strong enough to crush a pickup truck—making it the strongest chomp on land!",
+      "spoken": "Even more amazing, its bite was strong enough to crush a pickup truck—making it the strongest chomp on land!",
+      "s": 104.65,
+      "e": 111.825,
+      "words": [
+        {
+          "word": "Even",
+          "spoken": "Even",
+          "s": 104.65,
+          "e": 104.976
+        },
+        {
+          "word": "more",
+          "spoken": "more",
+          "s": 104.976,
+          "e": 105.302
+        },
+        {
+          "word": "amazing,",
+          "spoken": "amazing,",
+          "s": 105.302,
+          "e": 105.873
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 105.873,
+          "e": 106.118
+        },
+        {
+          "word": "bite",
+          "spoken": "bite",
+          "s": 106.118,
+          "e": 106.444
+        },
+        {
+          "word": "was",
+          "spoken": "was",
+          "s": 106.444,
+          "e": 106.688
+        },
+        {
+          "word": "strong",
+          "spoken": "strong",
+          "s": 106.688,
+          "e": 107.178
+        },
+        {
+          "word": "enough",
+          "spoken": "enough",
+          "s": 107.178,
+          "e": 107.667
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 107.667,
+          "e": 107.83
+        },
+        {
+          "word": "crush",
+          "spoken": "crush",
+          "s": 107.83,
+          "e": 108.238
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 108.238,
+          "e": 108.401
+        },
+        {
+          "word": "pickup",
+          "spoken": "pickup",
+          "s": 108.401,
+          "e": 108.89
+        },
+        {
+          "word": "truck—making",
+          "spoken": "truck—making",
+          "s": 108.89,
+          "e": 109.787
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 109.787,
+          "e": 109.95
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 109.95,
+          "e": 110.194
+        },
+        {
+          "word": "strongest",
+          "spoken": "strongest",
+          "s": 110.194,
+          "e": 110.928
+        },
+        {
+          "word": "chomp",
+          "spoken": "chomp",
+          "s": 110.928,
+          "e": 111.336
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 111.336,
+          "e": 111.499
+        },
+        {
+          "word": "land!",
+          "spoken": "land!",
+          "s": 111.499,
+          "e": 111.825
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "Wait—if its head was gigantic and super heavy, how did [T Rex|T-Rex] keep from tipping face-first into the mud?",
+      "spoken": "Wait—if its head was gigantic and super heavy, how did T Rex keep from tipping face-first into the mud?",
+      "s": 112.005,
+      "e": 119.38,
+      "words": [
+        {
+          "word": "Wait—if",
+          "spoken": "Wait—if",
+          "s": 112.005,
+          "e": 112.551
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 112.551,
+          "e": 112.824
+        },
+        {
+          "word": "head",
+          "spoken": "head",
+          "s": 112.824,
+          "e": 113.189
+        },
+        {
+          "word": "was",
+          "spoken": "was",
+          "s": 113.189,
+          "e": 113.462
+        },
+        {
+          "word": "gigantic",
+          "spoken": "gigantic",
+          "s": 113.462,
+          "e": 114.19
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 114.19,
+          "e": 114.463
+        },
+        {
+          "word": "super",
+          "spoken": "super",
+          "s": 114.463,
+          "e": 114.919
+        },
+        {
+          "word": "heavy,",
+          "spoken": "heavy,",
+          "s": 114.919,
+          "e": 115.374
+        },
+        {
+          "word": "how",
+          "spoken": "how",
+          "s": 115.374,
+          "e": 115.647
+        },
+        {
+          "word": "did",
+          "spoken": "did",
+          "s": 115.647,
+          "e": 115.92
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 115.92,
+          "e": 116.284
+        },
+        {
+          "word": "keep",
+          "spoken": "keep",
+          "s": 116.284,
+          "e": 116.649
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 116.649,
+          "e": 117.013
+        },
+        {
+          "word": "tipping",
+          "spoken": "tipping",
+          "s": 117.013,
+          "e": 117.65
+        },
+        {
+          "word": "face-first",
+          "spoken": "face-first",
+          "s": 117.65,
+          "e": 118.47
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 118.47,
+          "e": 118.834
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 118.834,
+          "e": 119.107
+        },
+        {
+          "word": "mud?",
+          "spoken": "mud?",
+          "s": 119.107,
+          "e": 119.38
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "That brings us to Chapter Two, where we shrink down and inspect the secret dinosaur balance trick!",
+      "spoken": "That brings us to Chapter Two, where we shrink down and inspect the secret dinosaur balance trick!",
+      "s": 119.56,
+      "e": 125.885,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 119.56,
+          "e": 119.876
+        },
+        {
+          "word": "brings",
+          "spoken": "brings",
+          "s": 119.876,
+          "e": 120.351
+        },
+        {
+          "word": "us",
+          "spoken": "us",
+          "s": 120.351,
+          "e": 120.509
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 120.509,
+          "e": 120.667
+        },
+        {
+          "word": "Chapter",
+          "spoken": "Chapter",
+          "s": 120.667,
+          "e": 121.22
+        },
+        {
+          "word": "Two,",
+          "spoken": "Two,",
+          "s": 121.22,
+          "e": 121.457
+        },
+        {
+          "word": "where",
+          "spoken": "where",
+          "s": 121.457,
+          "e": 121.853
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 121.853,
+          "e": 122.011
+        },
+        {
+          "word": "shrink",
+          "spoken": "shrink",
+          "s": 122.011,
+          "e": 122.485
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 122.485,
+          "e": 122.802
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 122.802,
+          "e": 123.039
+        },
+        {
+          "word": "inspect",
+          "spoken": "inspect",
+          "s": 123.039,
+          "e": 123.592
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 123.592,
+          "e": 123.829
+        },
+        {
+          "word": "secret",
+          "spoken": "secret",
+          "s": 123.829,
+          "e": 124.304
+        },
+        {
+          "word": "dinosaur",
+          "spoken": "dinosaur",
+          "s": 124.304,
+          "e": 124.936
+        },
+        {
+          "word": "balance",
+          "spoken": "balance",
+          "s": 124.936,
+          "e": 125.49
+        },
+        {
+          "word": "trick!",
+          "spoken": "trick!",
+          "s": 125.49,
+          "e": 125.885
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "Look behind the [T Rex|T-Rex] and follow its thick, muscular tail stretching straight out into the air.",
+      "spoken": "Look behind the T Rex and follow its thick, muscular tail stretching straight out into the air.",
+      "s": 126.065,
+      "e": 132.44,
+      "words": [
+        {
+          "word": "Look",
+          "spoken": "Look",
+          "s": 126.065,
+          "e": 126.396
+        },
+        {
+          "word": "behind",
+          "spoken": "behind",
+          "s": 126.396,
+          "e": 126.893
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 126.893,
+          "e": 127.141
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 127.141,
+          "e": 127.472
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 127.472,
+          "e": 127.721
+        },
+        {
+          "word": "follow",
+          "spoken": "follow",
+          "s": 127.721,
+          "e": 128.218
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 128.218,
+          "e": 128.466
+        },
+        {
+          "word": "thick,",
+          "spoken": "thick,",
+          "s": 128.466,
+          "e": 128.88
+        },
+        {
+          "word": "muscular",
+          "spoken": "muscular",
+          "s": 128.88,
+          "e": 129.542
+        },
+        {
+          "word": "tail",
+          "spoken": "tail",
+          "s": 129.542,
+          "e": 129.873
+        },
+        {
+          "word": "stretching",
+          "spoken": "stretching",
+          "s": 129.873,
+          "e": 130.701
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 130.701,
+          "e": 131.364
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 131.364,
+          "e": 131.612
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 131.612,
+          "e": 131.943
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 131.943,
+          "e": 132.192
+        },
+        {
+          "word": "air.",
+          "spoken": "air.",
+          "s": 132.192,
+          "e": 132.44
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "Just like a playground seesaw, that giant tail balanced the heavy head right over its strong back legs.",
+      "spoken": "Just like a playground seesaw, that giant tail balanced the heavy head right over its strong back legs.",
+      "s": 132.52,
+      "e": 139.345,
+      "words": [
+        {
+          "word": "Just",
+          "spoken": "Just",
+          "s": 132.52,
+          "e": 132.841
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 132.841,
+          "e": 133.162
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 133.162,
+          "e": 133.323
+        },
+        {
+          "word": "playground",
+          "spoken": "playground",
+          "s": 133.323,
+          "e": 134.126
+        },
+        {
+          "word": "seesaw,",
+          "spoken": "seesaw,",
+          "s": 134.126,
+          "e": 134.608
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 134.608,
+          "e": 134.929
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 134.929,
+          "e": 135.33
+        },
+        {
+          "word": "tail",
+          "spoken": "tail",
+          "s": 135.33,
+          "e": 135.651
+        },
+        {
+          "word": "balanced",
+          "spoken": "balanced",
+          "s": 135.651,
+          "e": 136.294
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 136.294,
+          "e": 136.535
+        },
+        {
+          "word": "heavy",
+          "spoken": "heavy",
+          "s": 136.535,
+          "e": 136.936
+        },
+        {
+          "word": "head",
+          "spoken": "head",
+          "s": 136.936,
+          "e": 137.257
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 137.257,
+          "e": 137.659
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "s": 137.659,
+          "e": 137.98
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 137.98,
+          "e": 138.221
+        },
+        {
+          "word": "strong",
+          "spoken": "strong",
+          "s": 138.221,
+          "e": 138.703
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 138.703,
+          "e": 139.024
+        },
+        {
+          "word": "legs.",
+          "spoken": "legs.",
+          "s": 139.024,
+          "e": 139.345
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "Try standing on one foot and leaning forward—without sticking your other leg back, you would tip right over!",
+      "spoken": "Try standing on one foot and leaning forward—without sticking your other leg back, you would tip right over!",
+      "s": 139.425,
+      "e": 146.125,
+      "words": [
+        {
+          "word": "Try",
+          "spoken": "Try",
+          "s": 139.425,
+          "e": 139.653
+        },
+        {
+          "word": "standing",
+          "spoken": "standing",
+          "s": 139.653,
+          "e": 140.262
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 140.262,
+          "e": 140.415
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 140.415,
+          "e": 140.643
+        },
+        {
+          "word": "foot",
+          "spoken": "foot",
+          "s": 140.643,
+          "e": 140.948
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 140.948,
+          "e": 141.176
+        },
+        {
+          "word": "leaning",
+          "spoken": "leaning",
+          "s": 141.176,
+          "e": 141.709
+        },
+        {
+          "word": "forward—without",
+          "spoken": "forward—without",
+          "s": 141.709,
+          "e": 142.775
+        },
+        {
+          "word": "sticking",
+          "spoken": "sticking",
+          "s": 142.775,
+          "e": 143.384
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 143.384,
+          "e": 143.689
+        },
+        {
+          "word": "other",
+          "spoken": "other",
+          "s": 143.689,
+          "e": 144.069
+        },
+        {
+          "word": "leg",
+          "spoken": "leg",
+          "s": 144.069,
+          "e": 144.298
+        },
+        {
+          "word": "back,",
+          "spoken": "back,",
+          "s": 144.298,
+          "e": 144.602
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 144.602,
+          "e": 144.831
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 144.831,
+          "e": 145.211
+        },
+        {
+          "word": "tip",
+          "spoken": "tip",
+          "s": 145.211,
+          "e": 145.44
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 145.44,
+          "e": 145.82
+        },
+        {
+          "word": "over!",
+          "spoken": "over!",
+          "s": 145.82,
+          "e": 146.125
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "If [T Rex|T-Rex] had grown huge, heavy front arms like a bear, the front end would become way too heavy.",
+      "spoken": "If T Rex had grown huge, heavy front arms like a bear, the front end would become way too heavy.",
+      "s": 146.305,
+      "e": 153.18,
+      "words": [
+        {
+          "word": "If",
+          "spoken": "If",
+          "s": 146.305,
+          "e": 146.488
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 146.488,
+          "e": 146.855
+        },
+        {
+          "word": "had",
+          "spoken": "had",
+          "s": 146.855,
+          "e": 147.13
+        },
+        {
+          "word": "grown",
+          "spoken": "grown",
+          "s": 147.13,
+          "e": 147.588
+        },
+        {
+          "word": "huge,",
+          "spoken": "huge,",
+          "s": 147.588,
+          "e": 147.955
+        },
+        {
+          "word": "heavy",
+          "spoken": "heavy",
+          "s": 147.955,
+          "e": 148.413
+        },
+        {
+          "word": "front",
+          "spoken": "front",
+          "s": 148.413,
+          "e": 148.872
+        },
+        {
+          "word": "arms",
+          "spoken": "arms",
+          "s": 148.872,
+          "e": 149.238
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 149.238,
+          "e": 149.605
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 149.605,
+          "e": 149.788
+        },
+        {
+          "word": "bear,",
+          "spoken": "bear,",
+          "s": 149.788,
+          "e": 150.155
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 150.155,
+          "e": 150.43
+        },
+        {
+          "word": "front",
+          "spoken": "front",
+          "s": 150.43,
+          "e": 150.888
+        },
+        {
+          "word": "end",
+          "spoken": "end",
+          "s": 150.888,
+          "e": 151.163
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 151.163,
+          "e": 151.622
+        },
+        {
+          "word": "become",
+          "spoken": "become",
+          "s": 151.622,
+          "e": 152.172
+        },
+        {
+          "word": "way",
+          "spoken": "way",
+          "s": 152.172,
+          "e": 152.447
+        },
+        {
+          "word": "too",
+          "spoken": "too",
+          "s": 152.447,
+          "e": 152.722
+        },
+        {
+          "word": "heavy.",
+          "spoken": "heavy.",
+          "s": 152.722,
+          "e": 153.18
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "Every time it tried to run after dinner, poor [T Rex|T-Rex] would tumble nose-first into the ferns!",
+      "spoken": "Every time it tried to run after dinner, poor T Rex would tumble nose-first into the ferns!",
+      "s": 153.26,
+      "e": 159.41,
+      "words": [
+        {
+          "word": "Every",
+          "spoken": "Every",
+          "s": 153.26,
+          "e": 153.687
+        },
+        {
+          "word": "time",
+          "spoken": "time",
+          "s": 153.687,
+          "e": 154.029
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 154.029,
+          "e": 154.2
+        },
+        {
+          "word": "tried",
+          "spoken": "tried",
+          "s": 154.2,
+          "e": 154.627
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 154.627,
+          "e": 154.797
+        },
+        {
+          "word": "run",
+          "spoken": "run",
+          "s": 154.797,
+          "e": 155.054
+        },
+        {
+          "word": "after",
+          "spoken": "after",
+          "s": 155.054,
+          "e": 155.481
+        },
+        {
+          "word": "dinner,",
+          "spoken": "dinner,",
+          "s": 155.481,
+          "e": 155.993
+        },
+        {
+          "word": "poor",
+          "spoken": "poor",
+          "s": 155.993,
+          "e": 156.335
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 156.335,
+          "e": 156.677
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 156.677,
+          "e": 157.104
+        },
+        {
+          "word": "tumble",
+          "spoken": "tumble",
+          "s": 157.104,
+          "e": 157.616
+        },
+        {
+          "word": "nose-first",
+          "spoken": "nose-first",
+          "s": 157.616,
+          "e": 158.385
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 158.385,
+          "e": 158.727
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 158.727,
+          "e": 158.983
+        },
+        {
+          "word": "ferns!",
+          "spoken": "ferns!",
+          "s": 158.983,
+          "e": 159.41
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "So over millions of years, nature gave its giant jaws all the power while shrinking the front arms.",
+      "spoken": "So over millions of years, nature gave its giant jaws all the power while shrinking the front arms.",
+      "s": 159.59,
+      "e": 166.265,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 159.59,
+          "e": 159.757
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "s": 159.757,
+          "e": 160.091
+        },
+        {
+          "word": "millions",
+          "spoken": "millions",
+          "s": 160.091,
+          "e": 160.758
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 160.758,
+          "e": 160.925
+        },
+        {
+          "word": "years,",
+          "spoken": "years,",
+          "s": 160.925,
+          "e": 161.342
+        },
+        {
+          "word": "nature",
+          "spoken": "nature",
+          "s": 161.342,
+          "e": 161.843
+        },
+        {
+          "word": "gave",
+          "spoken": "gave",
+          "s": 161.843,
+          "e": 162.177
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 162.177,
+          "e": 162.427
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 162.427,
+          "e": 162.844
+        },
+        {
+          "word": "jaws",
+          "spoken": "jaws",
+          "s": 162.844,
+          "e": 163.178
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 163.178,
+          "e": 163.428
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 163.428,
+          "e": 163.678
+        },
+        {
+          "word": "power",
+          "spoken": "power",
+          "s": 163.678,
+          "e": 164.096
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 164.096,
+          "e": 164.513
+        },
+        {
+          "word": "shrinking",
+          "spoken": "shrinking",
+          "s": 164.513,
+          "e": 165.264
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 165.264,
+          "e": 165.514
+        },
+        {
+          "word": "front",
+          "spoken": "front",
+          "s": 165.514,
+          "e": 165.931
+        },
+        {
+          "word": "arms.",
+          "spoken": "arms.",
+          "s": 165.931,
+          "e": 166.265
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "Those little arms only grew about [three feet|3 Feet] long—roughly the size of a grown-up human's arm.",
+      "spoken": "Those little arms only grew about three feet long—roughly the size of a grown-up human's arm.",
+      "s": 166.345,
+      "e": 173.22,
+      "words": [
+        {
+          "word": "Those",
+          "spoken": "Those",
+          "s": 166.345,
+          "e": 166.803
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 166.803,
+          "e": 167.353
+        },
+        {
+          "word": "arms",
+          "spoken": "arms",
+          "s": 167.353,
+          "e": 167.72
+        },
+        {
+          "word": "only",
+          "spoken": "only",
+          "s": 167.72,
+          "e": 168.087
+        },
+        {
+          "word": "grew",
+          "spoken": "grew",
+          "s": 168.087,
+          "e": 168.453
+        },
+        {
+          "word": "about",
+          "spoken": "about",
+          "s": 168.453,
+          "e": 168.912
+        },
+        {
+          "word": "3 Feet",
+          "spoken": "three feet",
+          "s": 168.912,
+          "e": 169.737
+        },
+        {
+          "word": "long—roughly",
+          "spoken": "long—roughly",
+          "s": 169.737,
+          "e": 170.745
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 170.745,
+          "e": 171.02
+        },
+        {
+          "word": "size",
+          "spoken": "size",
+          "s": 171.02,
+          "e": 171.387
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 171.387,
+          "e": 171.57
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 171.57,
+          "e": 171.753
+        },
+        {
+          "word": "grown-up",
+          "spoken": "grown-up",
+          "s": 171.753,
+          "e": 172.395
+        },
+        {
+          "word": "human's",
+          "spoken": "human's",
+          "s": 172.395,
+          "e": 172.945
+        },
+        {
+          "word": "arm.",
+          "spoken": "arm.",
+          "s": 172.945,
+          "e": 173.22
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "Next to a [forty-foot|40-Foot] body, three-foot arms look funny, like putting teacup handles on a giant monster truck!",
+      "spoken": "Next to a forty-foot body, three-foot arms look funny, like putting teacup handles on a giant monster truck!",
+      "s": 173.3,
+      "e": 180.725,
+      "words": [
+        {
+          "word": "Next",
+          "spoken": "Next",
+          "s": 173.3,
+          "e": 173.638
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 173.638,
+          "e": 173.806
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 173.806,
+          "e": 173.975
+        },
+        {
+          "word": "40-Foot",
+          "spoken": "forty-foot",
+          "s": 173.975,
+          "e": 174.734
+        },
+        {
+          "word": "body,",
+          "spoken": "body,",
+          "s": 174.734,
+          "e": 175.072
+        },
+        {
+          "word": "three-foot",
+          "spoken": "three-foot",
+          "s": 175.072,
+          "e": 175.831
+        },
+        {
+          "word": "arms",
+          "spoken": "arms",
+          "s": 175.831,
+          "e": 176.169
+        },
+        {
+          "word": "look",
+          "spoken": "look",
+          "s": 176.169,
+          "e": 176.506
+        },
+        {
+          "word": "funny,",
+          "spoken": "funny,",
+          "s": 176.506,
+          "e": 176.928
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 176.928,
+          "e": 177.266
+        },
+        {
+          "word": "putting",
+          "spoken": "putting",
+          "s": 177.266,
+          "e": 177.856
+        },
+        {
+          "word": "teacup",
+          "spoken": "teacup",
+          "s": 177.856,
+          "e": 178.363
+        },
+        {
+          "word": "handles",
+          "spoken": "handles",
+          "s": 178.363,
+          "e": 178.953
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 178.953,
+          "e": 179.122
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 179.122,
+          "e": 179.291
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 179.291,
+          "e": 179.712
+        },
+        {
+          "word": "monster",
+          "spoken": "monster",
+          "s": 179.712,
+          "e": 180.303
+        },
+        {
+          "word": "truck!",
+          "spoken": "truck!",
+          "s": 180.303,
+          "e": 180.725
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": "Even its hands looked unusual, because instead of five fingers like ours, [T Rex|T-Rex] only had two sharp claws per hand.",
+      "spoken": "Even its hands looked unusual, because instead of five fingers like ours, T Rex only had two sharp claws per hand.",
+      "s": 180.905,
+      "e": 189.28,
+      "words": [
+        {
+          "word": "Even",
+          "spoken": "Even",
+          "s": 180.905,
+          "e": 181.273
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 181.273,
+          "e": 181.549
+        },
+        {
+          "word": "hands",
+          "spoken": "hands",
+          "s": 181.549,
+          "e": 182.009
+        },
+        {
+          "word": "looked",
+          "spoken": "looked",
+          "s": 182.009,
+          "e": 182.562
+        },
+        {
+          "word": "unusual,",
+          "spoken": "unusual,",
+          "s": 182.562,
+          "e": 183.206
+        },
+        {
+          "word": "because",
+          "spoken": "because",
+          "s": 183.206,
+          "e": 183.85
+        },
+        {
+          "word": "instead",
+          "spoken": "instead",
+          "s": 183.85,
+          "e": 184.494
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 184.494,
+          "e": 184.678
+        },
+        {
+          "word": "five",
+          "spoken": "five",
+          "s": 184.678,
+          "e": 185.046
+        },
+        {
+          "word": "fingers",
+          "spoken": "fingers",
+          "s": 185.046,
+          "e": 185.691
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 185.691,
+          "e": 186.059
+        },
+        {
+          "word": "ours,",
+          "spoken": "ours,",
+          "s": 186.059,
+          "e": 186.427
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 186.427,
+          "e": 186.795
+        },
+        {
+          "word": "only",
+          "spoken": "only",
+          "s": 186.795,
+          "e": 187.163
+        },
+        {
+          "word": "had",
+          "spoken": "had",
+          "s": 187.163,
+          "e": 187.439
+        },
+        {
+          "word": "two",
+          "spoken": "two",
+          "s": 187.439,
+          "e": 187.715
+        },
+        {
+          "word": "sharp",
+          "spoken": "sharp",
+          "s": 187.715,
+          "e": 188.176
+        },
+        {
+          "word": "claws",
+          "spoken": "claws",
+          "s": 188.176,
+          "e": 188.636
+        },
+        {
+          "word": "per",
+          "spoken": "per",
+          "s": 188.636,
+          "e": 188.912
+        },
+        {
+          "word": "hand.",
+          "spoken": "hand.",
+          "s": 188.912,
+          "e": 189.28
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "text": "Hold on, explorers! Does that mean those tiny arms were completely useless leftovers, or did they have a secret job?",
+      "spoken": "Hold on, explorers! Does that mean those tiny arms were completely useless leftovers, or did they have a secret job?",
+      "s": 189.36,
+      "e": 197.835,
+      "words": [
+        {
+          "word": "Hold",
+          "spoken": "Hold",
+          "s": 189.36,
+          "e": 189.721
+        },
+        {
+          "word": "on,",
+          "spoken": "on,",
+          "s": 189.721,
+          "e": 189.901
+        },
+        {
+          "word": "explorers!",
+          "spoken": "explorers!",
+          "s": 189.901,
+          "e": 190.712
+        },
+        {
+          "word": "Does",
+          "spoken": "Does",
+          "s": 190.712,
+          "e": 191.073
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 191.073,
+          "e": 191.434
+        },
+        {
+          "word": "mean",
+          "spoken": "mean",
+          "s": 191.434,
+          "e": 191.794
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 191.794,
+          "e": 192.245
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 192.245,
+          "e": 192.606
+        },
+        {
+          "word": "arms",
+          "spoken": "arms",
+          "s": 192.606,
+          "e": 192.966
+        },
+        {
+          "word": "were",
+          "spoken": "were",
+          "s": 192.966,
+          "e": 193.327
+        },
+        {
+          "word": "completely",
+          "spoken": "completely",
+          "s": 193.327,
+          "e": 194.229
+        },
+        {
+          "word": "useless",
+          "spoken": "useless",
+          "s": 194.229,
+          "e": 194.86
+        },
+        {
+          "word": "leftovers,",
+          "spoken": "leftovers,",
+          "s": 194.86,
+          "e": 195.671
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 195.671,
+          "e": 195.851
+        },
+        {
+          "word": "did",
+          "spoken": "did",
+          "s": 195.851,
+          "e": 196.122
+        },
+        {
+          "word": "they",
+          "spoken": "they",
+          "s": 196.122,
+          "e": 196.483
+        },
+        {
+          "word": "have",
+          "spoken": "have",
+          "s": 196.483,
+          "e": 196.843
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 196.843,
+          "e": 197.024
+        },
+        {
+          "word": "secret",
+          "spoken": "secret",
+          "s": 197.024,
+          "e": 197.565
+        },
+        {
+          "word": "job?",
+          "spoken": "job?",
+          "s": 197.565,
+          "e": 197.835
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "text": "Welcome to Chapter Three, where paleontologists—dinosaur bone detectives—solved the mystery using fossil clues!",
+      "spoken": "Welcome to Chapter Three, where paleontologists—dinosaur bone detectives—solved the mystery using fossil clues!",
+      "s": 198.015,
+      "e": 206.54,
+      "words": [
+        {
+          "word": "Welcome",
+          "spoken": "Welcome",
+          "s": 198.015,
+          "e": 198.643
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 198.643,
+          "e": 198.823
+        },
+        {
+          "word": "Chapter",
+          "spoken": "Chapter",
+          "s": 198.823,
+          "e": 199.451
+        },
+        {
+          "word": "Three,",
+          "spoken": "Three,",
+          "s": 199.451,
+          "e": 199.899
+        },
+        {
+          "word": "where",
+          "spoken": "where",
+          "s": 199.899,
+          "e": 200.348
+        },
+        {
+          "word": "paleontologists—dinosaur",
+          "spoken": "paleontologists—dinosaur",
+          "s": 200.348,
+          "e": 202.412
+        },
+        {
+          "word": "bone",
+          "spoken": "bone",
+          "s": 202.412,
+          "e": 202.771
+        },
+        {
+          "word": "detectives—solved",
+          "spoken": "detectives—solved",
+          "s": 202.771,
+          "e": 204.207
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 204.207,
+          "e": 204.476
+        },
+        {
+          "word": "mystery",
+          "spoken": "mystery",
+          "s": 204.476,
+          "e": 205.104
+        },
+        {
+          "word": "using",
+          "spoken": "using",
+          "s": 205.104,
+          "e": 205.553
+        },
+        {
+          "word": "fossil",
+          "spoken": "fossil",
+          "s": 205.553,
+          "e": 206.091
+        },
+        {
+          "word": "clues!",
+          "spoken": "clues!",
+          "s": 206.091,
+          "e": 206.54
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "text": "When scientists dug up [T Rex|T-Rex] arm bones in Montana, they spotted deep, bumpy grooves along the bone.",
+      "spoken": "When scientists dug up T Rex arm bones in Montana, they spotted deep, bumpy grooves along the bone.",
+      "s": 206.72,
+      "e": 213.745,
+      "words": [
+        {
+          "word": "When",
+          "spoken": "When",
+          "s": 206.72,
+          "e": 207.076
+        },
+        {
+          "word": "scientists",
+          "spoken": "scientists",
+          "s": 207.076,
+          "e": 207.965
+        },
+        {
+          "word": "dug",
+          "spoken": "dug",
+          "s": 207.965,
+          "e": 208.232
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 208.232,
+          "e": 208.41
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 208.41,
+          "e": 208.765
+        },
+        {
+          "word": "arm",
+          "spoken": "arm",
+          "s": 208.765,
+          "e": 209.032
+        },
+        {
+          "word": "bones",
+          "spoken": "bones",
+          "s": 209.032,
+          "e": 209.477
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 209.477,
+          "e": 209.654
+        },
+        {
+          "word": "Montana,",
+          "spoken": "Montana,",
+          "s": 209.654,
+          "e": 210.277
+        },
+        {
+          "word": "they",
+          "spoken": "they",
+          "s": 210.277,
+          "e": 210.633
+        },
+        {
+          "word": "spotted",
+          "spoken": "spotted",
+          "s": 210.633,
+          "e": 211.255
+        },
+        {
+          "word": "deep,",
+          "spoken": "deep,",
+          "s": 211.255,
+          "e": 211.611
+        },
+        {
+          "word": "bumpy",
+          "spoken": "bumpy",
+          "s": 211.611,
+          "e": 212.055
+        },
+        {
+          "word": "grooves",
+          "spoken": "grooves",
+          "s": 212.055,
+          "e": 212.678
+        },
+        {
+          "word": "along",
+          "spoken": "along",
+          "s": 212.678,
+          "e": 213.123
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 213.123,
+          "e": 213.389
+        },
+        {
+          "word": "bone.",
+          "spoken": "bone.",
+          "s": 213.389,
+          "e": 213.745
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "text": "Those bumpy grooves only appear when super strong muscles pull on a bone day after day.",
+      "spoken": "Those bumpy grooves only appear when super strong muscles pull on a bone day after day.",
+      "s": 213.825,
+      "e": 220.025,
+      "words": [
+        {
+          "word": "Those",
+          "spoken": "Those",
+          "s": 213.825,
+          "e": 214.256
+        },
+        {
+          "word": "bumpy",
+          "spoken": "bumpy",
+          "s": 214.256,
+          "e": 214.686
+        },
+        {
+          "word": "grooves",
+          "spoken": "grooves",
+          "s": 214.686,
+          "e": 215.289
+        },
+        {
+          "word": "only",
+          "spoken": "only",
+          "s": 215.289,
+          "e": 215.633
+        },
+        {
+          "word": "appear",
+          "spoken": "appear",
+          "s": 215.633,
+          "e": 216.15
+        },
+        {
+          "word": "when",
+          "spoken": "when",
+          "s": 216.15,
+          "e": 216.494
+        },
+        {
+          "word": "super",
+          "spoken": "super",
+          "s": 216.494,
+          "e": 216.925
+        },
+        {
+          "word": "strong",
+          "spoken": "strong",
+          "s": 216.925,
+          "e": 217.442
+        },
+        {
+          "word": "muscles",
+          "spoken": "muscles",
+          "s": 217.442,
+          "e": 218.044
+        },
+        {
+          "word": "pull",
+          "spoken": "pull",
+          "s": 218.044,
+          "e": 218.389
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 218.389,
+          "e": 218.561
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 218.561,
+          "e": 218.733
+        },
+        {
+          "word": "bone",
+          "spoken": "bone",
+          "s": 218.733,
+          "e": 219.078
+        },
+        {
+          "word": "day",
+          "spoken": "day",
+          "s": 219.078,
+          "e": 219.336
+        },
+        {
+          "word": "after",
+          "spoken": "after",
+          "s": 219.336,
+          "e": 219.767
+        },
+        {
+          "word": "day.",
+          "spoken": "day.",
+          "s": 219.767,
+          "e": 220.025
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "text": "Surprise! Even though those arms were short, each tiny arm was packed with thick, mighty muscles!",
+      "spoken": "Surprise! Even though those arms were short, each tiny arm was packed with thick, mighty muscles!",
+      "s": 220.105,
+      "e": 226.855,
+      "words": [
+        {
+          "word": "Surprise!",
+          "spoken": "Surprise!",
+          "s": 220.105,
+          "e": 220.797
+        },
+        {
+          "word": "Even",
+          "spoken": "Even",
+          "s": 220.797,
+          "e": 221.143
+        },
+        {
+          "word": "though",
+          "spoken": "though",
+          "s": 221.143,
+          "e": 221.663
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 221.663,
+          "e": 222.095
+        },
+        {
+          "word": "arms",
+          "spoken": "arms",
+          "s": 222.095,
+          "e": 222.442
+        },
+        {
+          "word": "were",
+          "spoken": "were",
+          "s": 222.442,
+          "e": 222.788
+        },
+        {
+          "word": "short,",
+          "spoken": "short,",
+          "s": 222.788,
+          "e": 223.22
+        },
+        {
+          "word": "each",
+          "spoken": "each",
+          "s": 223.22,
+          "e": 223.567
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 223.567,
+          "e": 223.913
+        },
+        {
+          "word": "arm",
+          "spoken": "arm",
+          "s": 223.913,
+          "e": 224.172
+        },
+        {
+          "word": "was",
+          "spoken": "was",
+          "s": 224.172,
+          "e": 224.432
+        },
+        {
+          "word": "packed",
+          "spoken": "packed",
+          "s": 224.432,
+          "e": 224.951
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 224.951,
+          "e": 225.297
+        },
+        {
+          "word": "thick,",
+          "spoken": "thick,",
+          "s": 225.297,
+          "e": 225.73
+        },
+        {
+          "word": "mighty",
+          "spoken": "mighty",
+          "s": 225.73,
+          "e": 226.249
+        },
+        {
+          "word": "muscles!",
+          "spoken": "muscles!",
+          "s": 226.249,
+          "e": 226.855
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "text": "A single [T Rex|T-Rex] arm could curl over [four hundred pounds|400 Pounds]—that is heavier than a giant Bengal tiger!",
+      "spoken": "A single T Rex arm could curl over four hundred pounds—that is heavier than a giant Bengal tiger!",
+      "s": 227.035,
+      "e": 234.21,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 227.035,
+          "e": 227.214
+        },
+        {
+          "word": "single",
+          "spoken": "single",
+          "s": 227.214,
+          "e": 227.752
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 227.752,
+          "e": 228.111
+        },
+        {
+          "word": "arm",
+          "spoken": "arm",
+          "s": 228.111,
+          "e": 228.38
+        },
+        {
+          "word": "could",
+          "spoken": "could",
+          "s": 228.38,
+          "e": 228.829
+        },
+        {
+          "word": "curl",
+          "spoken": "curl",
+          "s": 228.829,
+          "e": 229.187
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "s": 229.187,
+          "e": 229.546
+        },
+        {
+          "word": "400 Pounds",
+          "spoken": "four hundred pounds",
+          "s": 229.546,
+          "e": 231.071
+        },
+        {
+          "word": "—that",
+          "spoken": "—that",
+          "s": 231.071,
+          "e": 231.43
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 231.43,
+          "e": 231.609
+        },
+        {
+          "word": "heavier",
+          "spoken": "heavier",
+          "s": 231.609,
+          "e": 232.237
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 232.237,
+          "e": 232.596
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 232.596,
+          "e": 232.775
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 232.775,
+          "e": 233.223
+        },
+        {
+          "word": "Bengal",
+          "spoken": "Bengal",
+          "s": 233.223,
+          "e": 233.762
+        },
+        {
+          "word": "tiger!",
+          "spoken": "tiger!",
+          "s": 233.762,
+          "e": 234.21
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "text": "Scientists think those compact, muscular arms worked like super-strong grappling hooks at close range.",
+      "spoken": "Scientists think those compact, muscular arms worked like super-strong grappling hooks at close range.",
+      "s": 234.39,
+      "e": 241.39,
+      "words": [
+        {
+          "word": "Scientists",
+          "spoken": "Scientists",
+          "s": 234.39,
+          "e": 235.204
+        },
+        {
+          "word": "think",
+          "spoken": "think",
+          "s": 235.204,
+          "e": 235.611
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 235.611,
+          "e": 236.018
+        },
+        {
+          "word": "compact,",
+          "spoken": "compact,",
+          "s": 236.018,
+          "e": 236.588
+        },
+        {
+          "word": "muscular",
+          "spoken": "muscular",
+          "s": 236.588,
+          "e": 237.239
+        },
+        {
+          "word": "arms",
+          "spoken": "arms",
+          "s": 237.239,
+          "e": 237.564
+        },
+        {
+          "word": "worked",
+          "spoken": "worked",
+          "s": 237.564,
+          "e": 238.053
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 238.053,
+          "e": 238.378
+        },
+        {
+          "word": "super-strong",
+          "spoken": "super-strong",
+          "s": 238.378,
+          "e": 239.274
+        },
+        {
+          "word": "grappling",
+          "spoken": "grappling",
+          "s": 239.274,
+          "e": 240.006
+        },
+        {
+          "word": "hooks",
+          "spoken": "hooks",
+          "s": 240.006,
+          "e": 240.413
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 240.413,
+          "e": 240.576
+        },
+        {
+          "word": "close",
+          "spoken": "close",
+          "s": 240.576,
+          "e": 240.983
+        },
+        {
+          "word": "range.",
+          "spoken": "range.",
+          "s": 240.983,
+          "e": 241.39
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "text": "When [T Rex|T-Rex] gripped a struggling Triceratops with its massive jaws, the little arms helped hold dinner steady.",
+      "spoken": "When T Rex gripped a struggling Triceratops with its massive jaws, the little arms helped hold dinner steady.",
+      "s": 241.47,
+      "e": 248.795,
+      "words": [
+        {
+          "word": "When",
+          "spoken": "When",
+          "s": 241.47,
+          "e": 241.792
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 241.792,
+          "e": 242.114
+        },
+        {
+          "word": "gripped",
+          "spoken": "gripped",
+          "s": 242.114,
+          "e": 242.677
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 242.677,
+          "e": 242.838
+        },
+        {
+          "word": "struggling",
+          "spoken": "struggling",
+          "s": 242.838,
+          "e": 243.643
+        },
+        {
+          "word": "Triceratops",
+          "spoken": "Triceratops",
+          "s": 243.643,
+          "e": 244.529
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 244.529,
+          "e": 244.851
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 244.851,
+          "e": 245.092
+        },
+        {
+          "word": "massive",
+          "spoken": "massive",
+          "s": 245.092,
+          "e": 245.656
+        },
+        {
+          "word": "jaws,",
+          "spoken": "jaws,",
+          "s": 245.656,
+          "e": 245.978
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 245.978,
+          "e": 246.219
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 246.219,
+          "e": 246.702
+        },
+        {
+          "word": "arms",
+          "spoken": "arms",
+          "s": 246.702,
+          "e": 247.024
+        },
+        {
+          "word": "helped",
+          "spoken": "helped",
+          "s": 247.024,
+          "e": 247.507
+        },
+        {
+          "word": "hold",
+          "spoken": "hold",
+          "s": 247.507,
+          "e": 247.829
+        },
+        {
+          "word": "dinner",
+          "spoken": "dinner",
+          "s": 247.829,
+          "e": 248.312
+        },
+        {
+          "word": "steady.",
+          "spoken": "steady.",
+          "s": 248.312,
+          "e": 248.795
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "text": "Other dinosaur detectives noticed that tiny arms also stayed safely out of the way during messy feeding frenzies.",
+      "spoken": "Other dinosaur detectives noticed that tiny arms also stayed safely out of the way during messy feeding frenzies.",
+      "s": 248.875,
+      "e": 256.95,
+      "words": [
+        {
+          "word": "Other",
+          "spoken": "Other",
+          "s": 248.875,
+          "e": 249.3
+        },
+        {
+          "word": "dinosaur",
+          "spoken": "dinosaur",
+          "s": 249.3,
+          "e": 249.98
+        },
+        {
+          "word": "detectives",
+          "spoken": "detectives",
+          "s": 249.98,
+          "e": 250.83
+        },
+        {
+          "word": "noticed",
+          "spoken": "noticed",
+          "s": 250.83,
+          "e": 251.425
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 251.425,
+          "e": 251.765
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 251.765,
+          "e": 252.105
+        },
+        {
+          "word": "arms",
+          "spoken": "arms",
+          "s": 252.105,
+          "e": 252.445
+        },
+        {
+          "word": "also",
+          "spoken": "also",
+          "s": 252.445,
+          "e": 252.785
+        },
+        {
+          "word": "stayed",
+          "spoken": "stayed",
+          "s": 252.785,
+          "e": 253.295
+        },
+        {
+          "word": "safely",
+          "spoken": "safely",
+          "s": 253.295,
+          "e": 253.805
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 253.805,
+          "e": 254.06
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 254.06,
+          "e": 254.23
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 254.23,
+          "e": 254.485
+        },
+        {
+          "word": "way",
+          "spoken": "way",
+          "s": 254.485,
+          "e": 254.74
+        },
+        {
+          "word": "during",
+          "spoken": "during",
+          "s": 254.74,
+          "e": 255.25
+        },
+        {
+          "word": "messy",
+          "spoken": "messy",
+          "s": 255.25,
+          "e": 255.675
+        },
+        {
+          "word": "feeding",
+          "spoken": "feeding",
+          "s": 255.675,
+          "e": 256.27
+        },
+        {
+          "word": "frenzies.",
+          "spoken": "frenzies.",
+          "s": 256.27,
+          "e": 256.95
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "text": "If several hungry [T Rex|T-Rex] dinosaurs crowded around one snack, long arms could easily get chomped by accident!",
+      "spoken": "If several hungry T Rex dinosaurs crowded around one snack, long arms could easily get chomped by accident!",
+      "s": 257.03,
+      "e": 264.855,
+      "words": [
+        {
+          "word": "If",
+          "spoken": "If",
+          "s": 257.03,
+          "e": 257.208
+        },
+        {
+          "word": "several",
+          "spoken": "several",
+          "s": 257.208,
+          "e": 257.83
+        },
+        {
+          "word": "hungry",
+          "spoken": "hungry",
+          "s": 257.83,
+          "e": 258.364
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 258.364,
+          "e": 258.719
+        },
+        {
+          "word": "dinosaurs",
+          "spoken": "dinosaurs",
+          "s": 258.719,
+          "e": 259.52
+        },
+        {
+          "word": "crowded",
+          "spoken": "crowded",
+          "s": 259.52,
+          "e": 260.142
+        },
+        {
+          "word": "around",
+          "spoken": "around",
+          "s": 260.142,
+          "e": 260.676
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 260.676,
+          "e": 260.942
+        },
+        {
+          "word": "snack,",
+          "spoken": "snack,",
+          "s": 260.942,
+          "e": 261.387
+        },
+        {
+          "word": "long",
+          "spoken": "long",
+          "s": 261.387,
+          "e": 261.743
+        },
+        {
+          "word": "arms",
+          "spoken": "arms",
+          "s": 261.743,
+          "e": 262.098
+        },
+        {
+          "word": "could",
+          "spoken": "could",
+          "s": 262.098,
+          "e": 262.543
+        },
+        {
+          "word": "easily",
+          "spoken": "easily",
+          "s": 262.543,
+          "e": 263.077
+        },
+        {
+          "word": "get",
+          "spoken": "get",
+          "s": 263.077,
+          "e": 263.343
+        },
+        {
+          "word": "chomped",
+          "spoken": "chomped",
+          "s": 263.343,
+          "e": 263.966
+        },
+        {
+          "word": "by",
+          "spoken": "by",
+          "s": 263.966,
+          "e": 264.144
+        },
+        {
+          "word": "accident!",
+          "spoken": "accident!",
+          "s": 264.144,
+          "e": 264.855
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "text": "So keeping those arms short and tucked close against the chest was actually a brilliant safety shield.",
+      "spoken": "So keeping those arms short and tucked close against the chest was actually a brilliant safety shield.",
+      "s": 265.035,
+      "e": 271.885,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 265.035,
+          "e": 265.194
+        },
+        {
+          "word": "keeping",
+          "spoken": "keeping",
+          "s": 265.194,
+          "e": 265.752
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 265.752,
+          "e": 266.15
+        },
+        {
+          "word": "arms",
+          "spoken": "arms",
+          "s": 266.15,
+          "e": 266.469
+        },
+        {
+          "word": "short",
+          "spoken": "short",
+          "s": 266.469,
+          "e": 266.867
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 266.867,
+          "e": 267.106
+        },
+        {
+          "word": "tucked",
+          "spoken": "tucked",
+          "s": 267.106,
+          "e": 267.584
+        },
+        {
+          "word": "close",
+          "spoken": "close",
+          "s": 267.584,
+          "e": 267.982
+        },
+        {
+          "word": "against",
+          "spoken": "against",
+          "s": 267.982,
+          "e": 268.54
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 268.54,
+          "e": 268.779
+        },
+        {
+          "word": "chest",
+          "spoken": "chest",
+          "s": 268.779,
+          "e": 269.177
+        },
+        {
+          "word": "was",
+          "spoken": "was",
+          "s": 269.177,
+          "e": 269.416
+        },
+        {
+          "word": "actually",
+          "spoken": "actually",
+          "s": 269.416,
+          "e": 270.053
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 270.053,
+          "e": 270.212
+        },
+        {
+          "word": "brilliant",
+          "spoken": "brilliant",
+          "s": 270.212,
+          "e": 270.929
+        },
+        {
+          "word": "safety",
+          "spoken": "safety",
+          "s": 270.929,
+          "e": 271.407
+        },
+        {
+          "word": "shield.",
+          "spoken": "shield.",
+          "s": 271.407,
+          "e": 271.885
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "text": "And guess what? Some clever scientists also think [T Rex|T-Rex] used its little arms as push-up helpers!",
+      "spoken": "And guess what? Some clever scientists also think T Rex used its little arms as push-up helpers!",
+      "s": 271.965,
+      "e": 278.94,
+      "words": [
+        {
+          "word": "And",
+          "spoken": "And",
+          "s": 271.965,
+          "e": 272.237
+        },
+        {
+          "word": "guess",
+          "spoken": "guess",
+          "s": 272.237,
+          "e": 272.69
+        },
+        {
+          "word": "what?",
+          "spoken": "what?",
+          "s": 272.69,
+          "e": 273.052
+        },
+        {
+          "word": "Some",
+          "spoken": "Some",
+          "s": 273.052,
+          "e": 273.414
+        },
+        {
+          "word": "clever",
+          "spoken": "clever",
+          "s": 273.414,
+          "e": 273.958
+        },
+        {
+          "word": "scientists",
+          "spoken": "scientists",
+          "s": 273.958,
+          "e": 274.864
+        },
+        {
+          "word": "also",
+          "spoken": "also",
+          "s": 274.864,
+          "e": 275.226
+        },
+        {
+          "word": "think",
+          "spoken": "think",
+          "s": 275.226,
+          "e": 275.679
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 275.679,
+          "e": 276.041
+        },
+        {
+          "word": "used",
+          "spoken": "used",
+          "s": 276.041,
+          "e": 276.404
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 276.404,
+          "e": 276.675
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 276.675,
+          "e": 277.219
+        },
+        {
+          "word": "arms",
+          "spoken": "arms",
+          "s": 277.219,
+          "e": 277.581
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 277.581,
+          "e": 277.762
+        },
+        {
+          "word": "push-up",
+          "spoken": "push-up",
+          "s": 277.762,
+          "e": 278.306
+        },
+        {
+          "word": "helpers!",
+          "spoken": "helpers!",
+          "s": 278.306,
+          "e": 278.94
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "text": "Imagine waking up from a long dinosaur nap flat on your belly in the soft prehistoric grass.",
+      "spoken": "Imagine waking up from a long dinosaur nap flat on your belly in the soft prehistoric grass.",
+      "s": 279.12,
+      "e": 285.845,
+      "words": [
+        {
+          "word": "Imagine",
+          "spoken": "Imagine",
+          "s": 279.12,
+          "e": 279.739
+        },
+        {
+          "word": "waking",
+          "spoken": "waking",
+          "s": 279.739,
+          "e": 280.27
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 280.27,
+          "e": 280.447
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 280.447,
+          "e": 280.801
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 280.801,
+          "e": 280.978
+        },
+        {
+          "word": "long",
+          "spoken": "long",
+          "s": 280.978,
+          "e": 281.332
+        },
+        {
+          "word": "dinosaur",
+          "spoken": "dinosaur",
+          "s": 281.332,
+          "e": 282.04
+        },
+        {
+          "word": "nap",
+          "spoken": "nap",
+          "s": 282.04,
+          "e": 282.306
+        },
+        {
+          "word": "flat",
+          "spoken": "flat",
+          "s": 282.306,
+          "e": 282.659
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 282.659,
+          "e": 282.836
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 282.836,
+          "e": 283.19
+        },
+        {
+          "word": "belly",
+          "spoken": "belly",
+          "s": 283.19,
+          "e": 283.633
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 283.633,
+          "e": 283.81
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 283.81,
+          "e": 284.075
+        },
+        {
+          "word": "soft",
+          "spoken": "soft",
+          "s": 284.075,
+          "e": 284.429
+        },
+        {
+          "word": "prehistoric",
+          "spoken": "prehistoric",
+          "s": 284.429,
+          "e": 285.403
+        },
+        {
+          "word": "grass.",
+          "spoken": "grass.",
+          "s": 285.403,
+          "e": 285.845
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "text": "With huge back legs and a giant head, pressing those strong mini arms against the ground helped lift its chest up.",
+      "spoken": "With huge back legs and a giant head, pressing those strong mini arms against the ground helped lift its chest up.",
+      "s": 285.925,
+      "e": 293.675,
+      "words": [
+        {
+          "word": "With",
+          "spoken": "With",
+          "s": 285.925,
+          "e": 286.258
+        },
+        {
+          "word": "huge",
+          "spoken": "huge",
+          "s": 286.258,
+          "e": 286.592
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 286.592,
+          "e": 286.925
+        },
+        {
+          "word": "legs",
+          "spoken": "legs",
+          "s": 286.925,
+          "e": 287.258
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 287.258,
+          "e": 287.508
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 287.508,
+          "e": 287.675
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 287.675,
+          "e": 288.092
+        },
+        {
+          "word": "head,",
+          "spoken": "head,",
+          "s": 288.092,
+          "e": 288.425
+        },
+        {
+          "word": "pressing",
+          "spoken": "pressing",
+          "s": 288.425,
+          "e": 289.092
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 289.092,
+          "e": 289.508
+        },
+        {
+          "word": "strong",
+          "spoken": "strong",
+          "s": 289.508,
+          "e": 290.008
+        },
+        {
+          "word": "mini",
+          "spoken": "mini",
+          "s": 290.008,
+          "e": 290.342
+        },
+        {
+          "word": "arms",
+          "spoken": "arms",
+          "s": 290.342,
+          "e": 290.675
+        },
+        {
+          "word": "against",
+          "spoken": "against",
+          "s": 290.675,
+          "e": 291.258
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 291.258,
+          "e": 291.508
+        },
+        {
+          "word": "ground",
+          "spoken": "ground",
+          "s": 291.508,
+          "e": 292.008
+        },
+        {
+          "word": "helped",
+          "spoken": "helped",
+          "s": 292.008,
+          "e": 292.508
+        },
+        {
+          "word": "lift",
+          "spoken": "lift",
+          "s": 292.508,
+          "e": 292.842
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 292.842,
+          "e": 293.092
+        },
+        {
+          "word": "chest",
+          "spoken": "chest",
+          "s": 293.092,
+          "e": 293.508
+        },
+        {
+          "word": "up.",
+          "spoken": "up.",
+          "s": 293.508,
+          "e": 293.675
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "text": "Whoosh! Up pops the mighty dino king, ready to stretch, roar, and explore the sunny valley again!",
+      "spoken": "Whoosh! Up pops the mighty dino king, ready to stretch, roar, and explore the sunny valley again!",
+      "s": 293.755,
+      "e": 300.38,
+      "words": [
+        {
+          "word": "Whoosh!",
+          "spoken": "Whoosh!",
+          "s": 293.755,
+          "e": 294.278
+        },
+        {
+          "word": "Up",
+          "spoken": "Up",
+          "s": 294.278,
+          "e": 294.452
+        },
+        {
+          "word": "pops",
+          "spoken": "pops",
+          "s": 294.452,
+          "e": 294.801
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 294.801,
+          "e": 295.063
+        },
+        {
+          "word": "mighty",
+          "spoken": "mighty",
+          "s": 295.063,
+          "e": 295.586
+        },
+        {
+          "word": "dino",
+          "spoken": "dino",
+          "s": 295.586,
+          "e": 295.934
+        },
+        {
+          "word": "king,",
+          "spoken": "king,",
+          "s": 295.934,
+          "e": 296.283
+        },
+        {
+          "word": "ready",
+          "spoken": "ready",
+          "s": 296.283,
+          "e": 296.719
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 296.719,
+          "e": 296.893
+        },
+        {
+          "word": "stretch,",
+          "spoken": "stretch,",
+          "s": 296.893,
+          "e": 297.503
+        },
+        {
+          "word": "roar,",
+          "spoken": "roar,",
+          "s": 297.503,
+          "e": 297.852
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 297.852,
+          "e": 298.114
+        },
+        {
+          "word": "explore",
+          "spoken": "explore",
+          "s": 298.114,
+          "e": 298.724
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 298.724,
+          "e": 298.985
+        },
+        {
+          "word": "sunny",
+          "spoken": "sunny",
+          "s": 298.985,
+          "e": 299.421
+        },
+        {
+          "word": "valley",
+          "spoken": "valley",
+          "s": 299.421,
+          "e": 299.944
+        },
+        {
+          "word": "again!",
+          "spoken": "again!",
+          "s": 299.944,
+          "e": 300.38
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "text": "Some fossils even show tiny claw scratches, hinting that [T Rex|T-Rex] may have used its hands during playful dino dances!",
+      "spoken": "Some fossils even show tiny claw scratches, hinting that T Rex may have used its hands during playful dino dances!",
+      "s": 300.56,
+      "e": 308.76,
+      "words": [
+        {
+          "word": "Some",
+          "spoken": "Some",
+          "s": 300.56,
+          "e": 300.913
+        },
+        {
+          "word": "fossils",
+          "spoken": "fossils",
+          "s": 300.913,
+          "e": 301.53
+        },
+        {
+          "word": "even",
+          "spoken": "even",
+          "s": 301.53,
+          "e": 301.883
+        },
+        {
+          "word": "show",
+          "spoken": "show",
+          "s": 301.883,
+          "e": 302.235
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 302.235,
+          "e": 302.588
+        },
+        {
+          "word": "claw",
+          "spoken": "claw",
+          "s": 302.588,
+          "e": 302.941
+        },
+        {
+          "word": "scratches,",
+          "spoken": "scratches,",
+          "s": 302.941,
+          "e": 303.734
+        },
+        {
+          "word": "hinting",
+          "spoken": "hinting",
+          "s": 303.734,
+          "e": 304.351
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 304.351,
+          "e": 304.704
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 304.704,
+          "e": 305.057
+        },
+        {
+          "word": "may",
+          "spoken": "may",
+          "s": 305.057,
+          "e": 305.321
+        },
+        {
+          "word": "have",
+          "spoken": "have",
+          "s": 305.321,
+          "e": 305.674
+        },
+        {
+          "word": "used",
+          "spoken": "used",
+          "s": 305.674,
+          "e": 306.027
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 306.027,
+          "e": 306.291
+        },
+        {
+          "word": "hands",
+          "spoken": "hands",
+          "s": 306.291,
+          "e": 306.732
+        },
+        {
+          "word": "during",
+          "spoken": "during",
+          "s": 306.732,
+          "e": 307.261
+        },
+        {
+          "word": "playful",
+          "spoken": "playful",
+          "s": 307.261,
+          "e": 307.878
+        },
+        {
+          "word": "dino",
+          "spoken": "dino",
+          "s": 307.878,
+          "e": 308.231
+        },
+        {
+          "word": "dances!",
+          "spoken": "dances!",
+          "s": 308.231,
+          "e": 308.76
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "text": "Now it is time for Chapter Four, our WonderSprout Explorer Quiz! Put on your thinking goggles!",
+      "spoken": "Now it is time for Chapter Four, our WonderSprout Explorer Quiz! Put on your thinking goggles!",
+      "s": 308.94,
+      "e": 315.54,
+      "words": [
+        {
+          "word": "Now",
+          "spoken": "Now",
+          "s": 308.94,
+          "e": 309.201
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 309.201,
+          "e": 309.374
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 309.374,
+          "e": 309.548
+        },
+        {
+          "word": "time",
+          "spoken": "time",
+          "s": 309.548,
+          "e": 309.895
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 309.895,
+          "e": 310.156
+        },
+        {
+          "word": "Chapter",
+          "spoken": "Chapter",
+          "s": 310.156,
+          "e": 310.764
+        },
+        {
+          "word": "Four,",
+          "spoken": "Four,",
+          "s": 310.764,
+          "e": 311.111
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 311.111,
+          "e": 311.372
+        },
+        {
+          "word": "WonderSprout",
+          "spoken": "WonderSprout",
+          "s": 311.372,
+          "e": 312.414
+        },
+        {
+          "word": "Explorer",
+          "spoken": "Explorer",
+          "s": 312.414,
+          "e": 313.108
+        },
+        {
+          "word": "Quiz!",
+          "spoken": "Quiz!",
+          "s": 313.108,
+          "e": 313.456
+        },
+        {
+          "word": "Put",
+          "spoken": "Put",
+          "s": 313.456,
+          "e": 313.716
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 313.716,
+          "e": 313.89
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 313.89,
+          "e": 314.237
+        },
+        {
+          "word": "thinking",
+          "spoken": "thinking",
+          "s": 314.237,
+          "e": 314.932
+        },
+        {
+          "word": "goggles!",
+          "spoken": "goggles!",
+          "s": 314.932,
+          "e": 315.54
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "text": "Question number one: how many banana-sized teeth did a [T Rex|T-Rex] carry inside its giant jaw?",
+      "spoken": "Question number one: how many banana-sized teeth did a T Rex carry inside its giant jaw?",
+      "s": 315.72,
+      "e": 322.195,
+      "words": [
+        {
+          "word": "Question",
+          "spoken": "Question",
+          "s": 315.72,
+          "e": 316.45
+        },
+        {
+          "word": "number",
+          "spoken": "number",
+          "s": 316.45,
+          "e": 316.997
+        },
+        {
+          "word": "one:",
+          "spoken": "one:",
+          "s": 316.997,
+          "e": 317.27
+        },
+        {
+          "word": "how",
+          "spoken": "how",
+          "s": 317.27,
+          "e": 317.544
+        },
+        {
+          "word": "many",
+          "spoken": "many",
+          "s": 317.544,
+          "e": 317.909
+        },
+        {
+          "word": "banana-sized",
+          "spoken": "banana-sized",
+          "s": 317.909,
+          "e": 318.912
+        },
+        {
+          "word": "teeth",
+          "spoken": "teeth",
+          "s": 318.912,
+          "e": 319.368
+        },
+        {
+          "word": "did",
+          "spoken": "did",
+          "s": 319.368,
+          "e": 319.641
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 319.641,
+          "e": 319.824
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 319.824,
+          "e": 320.189
+        },
+        {
+          "word": "carry",
+          "spoken": "carry",
+          "s": 320.189,
+          "e": 320.645
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 320.645,
+          "e": 321.192
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 321.192,
+          "e": 321.465
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 321.465,
+          "e": 321.921
+        },
+        {
+          "word": "jaw?",
+          "spoken": "jaw?",
+          "s": 321.921,
+          "e": 322.195
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "text": "Let us count to three together so you can shout your answer out loud... one, two, three!",
+      "spoken": "Let us count to three together so you can shout your answer out loud... one, two, three!",
+      "s": 322.375,
+      "e": 327.95,
+      "words": [
+        {
+          "word": "Let",
+          "spoken": "Let",
+          "s": 322.375,
+          "e": 322.628
+        },
+        {
+          "word": "us",
+          "spoken": "us",
+          "s": 322.628,
+          "e": 322.797
+        },
+        {
+          "word": "count",
+          "spoken": "count",
+          "s": 322.797,
+          "e": 323.22
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 323.22,
+          "e": 323.389
+        },
+        {
+          "word": "three",
+          "spoken": "three",
+          "s": 323.389,
+          "e": 323.811
+        },
+        {
+          "word": "together",
+          "spoken": "together",
+          "s": 323.811,
+          "e": 324.487
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 324.487,
+          "e": 324.656
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 324.656,
+          "e": 324.909
+        },
+        {
+          "word": "can",
+          "spoken": "can",
+          "s": 324.909,
+          "e": 325.163
+        },
+        {
+          "word": "shout",
+          "spoken": "shout",
+          "s": 325.163,
+          "e": 325.585
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 325.585,
+          "e": 325.923
+        },
+        {
+          "word": "answer",
+          "spoken": "answer",
+          "s": 325.923,
+          "e": 326.43
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 326.43,
+          "e": 326.683
+        },
+        {
+          "word": "loud...",
+          "spoken": "loud...",
+          "s": 326.683,
+          "e": 327.021
+        },
+        {
+          "word": "one,",
+          "spoken": "one,",
+          "s": 327.021,
+          "e": 327.274
+        },
+        {
+          "word": "two,",
+          "spoken": "two,",
+          "s": 327.274,
+          "e": 327.528
+        },
+        {
+          "word": "three!",
+          "spoken": "three!",
+          "s": 327.528,
+          "e": 327.95
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "text": "If you guessed [sixty|60] big teeth, give yourself a giant high-five, because you nailed it!",
+      "spoken": "If you guessed sixty big teeth, give yourself a giant high-five, because you nailed it!",
+      "s": 328.13,
+      "e": 333.805,
+      "words": [
+        {
+          "word": "If",
+          "spoken": "If",
+          "s": 328.13,
+          "e": 328.292
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 328.292,
+          "e": 328.535
+        },
+        {
+          "word": "guessed",
+          "spoken": "guessed",
+          "s": 328.535,
+          "e": 329.103
+        },
+        {
+          "word": "60",
+          "spoken": "sixty",
+          "s": 329.103,
+          "e": 329.508
+        },
+        {
+          "word": "big",
+          "spoken": "big",
+          "s": 329.508,
+          "e": 329.751
+        },
+        {
+          "word": "teeth,",
+          "spoken": "teeth,",
+          "s": 329.751,
+          "e": 330.157
+        },
+        {
+          "word": "give",
+          "spoken": "give",
+          "s": 330.157,
+          "e": 330.481
+        },
+        {
+          "word": "yourself",
+          "spoken": "yourself",
+          "s": 330.481,
+          "e": 331.13
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 331.13,
+          "e": 331.292
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 331.292,
+          "e": 331.697
+        },
+        {
+          "word": "high-five,",
+          "spoken": "high-five,",
+          "s": 331.697,
+          "e": 332.346
+        },
+        {
+          "word": "because",
+          "spoken": "because",
+          "s": 332.346,
+          "e": 332.913
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 332.913,
+          "e": 333.156
+        },
+        {
+          "word": "nailed",
+          "spoken": "nailed",
+          "s": 333.156,
+          "e": 333.643
+        },
+        {
+          "word": "it!",
+          "spoken": "it!",
+          "s": 333.643,
+          "e": 333.805
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "text": "Question number two: could a [T Rex|T-Rex] arm lift something as heavy as a [four-hundred-pound|400-Pound] tiger?",
+      "spoken": "Question number two: could a T Rex arm lift something as heavy as a four-hundred-pound tiger?",
+      "s": 333.985,
+      "e": 340.385,
+      "words": [
+        {
+          "word": "Question",
+          "spoken": "Question",
+          "s": 333.985,
+          "e": 334.659
+        },
+        {
+          "word": "number",
+          "spoken": "number",
+          "s": 334.659,
+          "e": 335.164
+        },
+        {
+          "word": "two:",
+          "spoken": "two:",
+          "s": 335.164,
+          "e": 335.417
+        },
+        {
+          "word": "could",
+          "spoken": "could",
+          "s": 335.417,
+          "e": 335.838
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 335.838,
+          "e": 336.006
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 336.006,
+          "e": 336.343
+        },
+        {
+          "word": "arm",
+          "spoken": "arm",
+          "s": 336.343,
+          "e": 336.596
+        },
+        {
+          "word": "lift",
+          "spoken": "lift",
+          "s": 336.596,
+          "e": 336.932
+        },
+        {
+          "word": "something",
+          "spoken": "something",
+          "s": 336.932,
+          "e": 337.69
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 337.69,
+          "e": 337.859
+        },
+        {
+          "word": "heavy",
+          "spoken": "heavy",
+          "s": 337.859,
+          "e": 338.28
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 338.28,
+          "e": 338.448
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 338.448,
+          "e": 338.617
+        },
+        {
+          "word": "400-Pound",
+          "spoken": "four-hundred-pound",
+          "s": 338.617,
+          "e": 339.964
+        },
+        {
+          "word": "tiger?",
+          "spoken": "tiger?",
+          "s": 339.964,
+          "e": 340.385
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "text": "Take a deep breath and count with Sprouty... one, two, three—yes or no?",
+      "spoken": "Take a deep breath and count with Sprouty... one, two, three—yes or no?",
+      "s": 340.565,
+      "e": 345.89,
+      "words": [
+        {
+          "word": "Take",
+          "spoken": "Take",
+          "s": 340.565,
+          "e": 340.967
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 340.967,
+          "e": 341.168
+        },
+        {
+          "word": "deep",
+          "spoken": "deep",
+          "s": 341.168,
+          "e": 341.57
+        },
+        {
+          "word": "breath",
+          "spoken": "breath",
+          "s": 341.57,
+          "e": 342.173
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 342.173,
+          "e": 342.474
+        },
+        {
+          "word": "count",
+          "spoken": "count",
+          "s": 342.474,
+          "e": 342.976
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 342.976,
+          "e": 343.378
+        },
+        {
+          "word": "Sprouty...",
+          "spoken": "Sprouty...",
+          "s": 343.378,
+          "e": 344.082
+        },
+        {
+          "word": "one,",
+          "spoken": "one,",
+          "s": 344.082,
+          "e": 344.383
+        },
+        {
+          "word": "two,",
+          "spoken": "two,",
+          "s": 344.383,
+          "e": 344.684
+        },
+        {
+          "word": "three—yes",
+          "spoken": "three—yes",
+          "s": 344.684,
+          "e": 345.488
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 345.488,
+          "e": 345.689
+        },
+        {
+          "word": "no?",
+          "spoken": "no?",
+          "s": 345.689,
+          "e": 345.89
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "text": "Yes! Even though they looked tiny, those fossil muscle marks prove its arms were super strong!",
+      "spoken": "Yes! Even though they looked tiny, those fossil muscle marks prove its arms were super strong!",
+      "s": 346.07,
+      "e": 352.37,
+      "words": [
+        {
+          "word": "Yes!",
+          "spoken": "Yes!",
+          "s": 346.07,
+          "e": 346.319
+        },
+        {
+          "word": "Even",
+          "spoken": "Even",
+          "s": 346.319,
+          "e": 346.65
+        },
+        {
+          "word": "though",
+          "spoken": "though",
+          "s": 346.65,
+          "e": 347.148
+        },
+        {
+          "word": "they",
+          "spoken": "they",
+          "s": 347.148,
+          "e": 347.479
+        },
+        {
+          "word": "looked",
+          "spoken": "looked",
+          "s": 347.479,
+          "e": 347.977
+        },
+        {
+          "word": "tiny,",
+          "spoken": "tiny,",
+          "s": 347.977,
+          "e": 348.308
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 348.308,
+          "e": 348.723
+        },
+        {
+          "word": "fossil",
+          "spoken": "fossil",
+          "s": 348.723,
+          "e": 349.22
+        },
+        {
+          "word": "muscle",
+          "spoken": "muscle",
+          "s": 349.22,
+          "e": 349.717
+        },
+        {
+          "word": "marks",
+          "spoken": "marks",
+          "s": 349.717,
+          "e": 350.132
+        },
+        {
+          "word": "prove",
+          "spoken": "prove",
+          "s": 350.132,
+          "e": 350.546
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 350.546,
+          "e": 350.795
+        },
+        {
+          "word": "arms",
+          "spoken": "arms",
+          "s": 350.795,
+          "e": 351.127
+        },
+        {
+          "word": "were",
+          "spoken": "were",
+          "s": 351.127,
+          "e": 351.458
+        },
+        {
+          "word": "super",
+          "spoken": "super",
+          "s": 351.458,
+          "e": 351.873
+        },
+        {
+          "word": "strong!",
+          "spoken": "strong!",
+          "s": 351.873,
+          "e": 352.37
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "text": "Question number three: how many fingers did each tiny [T Rex|T-Rex] hand have—five fingers or two claws?",
+      "spoken": "Question number three: how many fingers did each tiny T Rex hand have—five fingers or two claws?",
+      "s": 352.55,
+      "e": 359.725,
+      "words": [
+        {
+          "word": "Question",
+          "spoken": "Question",
+          "s": 352.55,
+          "e": 353.295
+        },
+        {
+          "word": "number",
+          "spoken": "number",
+          "s": 353.295,
+          "e": 353.855
+        },
+        {
+          "word": "three:",
+          "spoken": "three:",
+          "s": 353.855,
+          "e": 354.32
+        },
+        {
+          "word": "how",
+          "spoken": "how",
+          "s": 354.32,
+          "e": 354.6
+        },
+        {
+          "word": "many",
+          "spoken": "many",
+          "s": 354.6,
+          "e": 354.973
+        },
+        {
+          "word": "fingers",
+          "spoken": "fingers",
+          "s": 354.973,
+          "e": 355.625
+        },
+        {
+          "word": "did",
+          "spoken": "did",
+          "s": 355.625,
+          "e": 355.905
+        },
+        {
+          "word": "each",
+          "spoken": "each",
+          "s": 355.905,
+          "e": 356.277
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 356.277,
+          "e": 356.65
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 356.65,
+          "e": 357.023
+        },
+        {
+          "word": "hand",
+          "spoken": "hand",
+          "s": 357.023,
+          "e": 357.395
+        },
+        {
+          "word": "have—five",
+          "spoken": "have—five",
+          "s": 357.395,
+          "e": 358.141
+        },
+        {
+          "word": "fingers",
+          "spoken": "fingers",
+          "s": 358.141,
+          "e": 358.793
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 358.793,
+          "e": 358.98
+        },
+        {
+          "word": "two",
+          "spoken": "two",
+          "s": 358.98,
+          "e": 359.259
+        },
+        {
+          "word": "claws?",
+          "spoken": "claws?",
+          "s": 359.259,
+          "e": 359.725
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "text": "Count to three with me... one, two, three—shout out your best dinosaur detective guess!",
+      "spoken": "Count to three with me... one, two, three—shout out your best dinosaur detective guess!",
+      "s": 359.905,
+      "e": 365.755,
+      "words": [
+        {
+          "word": "Count",
+          "spoken": "Count",
+          "s": 359.905,
+          "e": 360.342
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 360.342,
+          "e": 360.516
+        },
+        {
+          "word": "three",
+          "spoken": "three",
+          "s": 360.516,
+          "e": 360.953
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 360.953,
+          "e": 361.302
+        },
+        {
+          "word": "me...",
+          "spoken": "me...",
+          "s": 361.302,
+          "e": 361.477
+        },
+        {
+          "word": "one,",
+          "spoken": "one,",
+          "s": 361.477,
+          "e": 361.739
+        },
+        {
+          "word": "two,",
+          "spoken": "two,",
+          "s": 361.739,
+          "e": 362.001
+        },
+        {
+          "word": "three—shout",
+          "spoken": "three—shout",
+          "s": 362.001,
+          "e": 362.874
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 362.874,
+          "e": 363.136
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 363.136,
+          "e": 363.485
+        },
+        {
+          "word": "best",
+          "spoken": "best",
+          "s": 363.485,
+          "e": 363.834
+        },
+        {
+          "word": "dinosaur",
+          "spoken": "dinosaur",
+          "s": 363.834,
+          "e": 364.533
+        },
+        {
+          "word": "detective",
+          "spoken": "detective",
+          "s": 364.533,
+          "e": 365.318
+        },
+        {
+          "word": "guess!",
+          "spoken": "guess!",
+          "s": 365.318,
+          "e": 365.755
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "text": "Two! Each mini hand had just two strong claws—almost like giant built-in ice tongs!",
+      "spoken": "Two! Each mini hand had just two strong claws—almost like giant built-in ice tongs!",
+      "s": 365.935,
+      "e": 372.135,
+      "words": [
+        {
+          "word": "Two!",
+          "spoken": "Two!",
+          "s": 365.935,
+          "e": 366.217
+        },
+        {
+          "word": "Each",
+          "spoken": "Each",
+          "s": 366.217,
+          "e": 366.593
+        },
+        {
+          "word": "mini",
+          "spoken": "mini",
+          "s": 366.593,
+          "e": 366.968
+        },
+        {
+          "word": "hand",
+          "spoken": "hand",
+          "s": 366.968,
+          "e": 367.344
+        },
+        {
+          "word": "had",
+          "spoken": "had",
+          "s": 367.344,
+          "e": 367.626
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 367.626,
+          "e": 368.002
+        },
+        {
+          "word": "two",
+          "spoken": "two",
+          "s": 368.002,
+          "e": 368.283
+        },
+        {
+          "word": "strong",
+          "spoken": "strong",
+          "s": 368.283,
+          "e": 368.847
+        },
+        {
+          "word": "claws—almost",
+          "spoken": "claws—almost",
+          "s": 368.847,
+          "e": 369.88
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 369.88,
+          "e": 370.256
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 370.256,
+          "e": 370.726
+        },
+        {
+          "word": "built-in",
+          "spoken": "built-in",
+          "s": 370.726,
+          "e": 371.383
+        },
+        {
+          "word": "ice",
+          "spoken": "ice",
+          "s": 371.383,
+          "e": 371.665
+        },
+        {
+          "word": "tongs!",
+          "spoken": "tongs!",
+          "s": 371.665,
+          "e": 372.135
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "text": "Bonus question four: why could a [T Rex|T-Rex] NOT clap its hands together like we do?",
+      "spoken": "Bonus question four: why could a T Rex NOT clap its hands together like we do?",
+      "s": 372.315,
+      "e": 377.815,
+      "words": [
+        {
+          "word": "Bonus",
+          "spoken": "Bonus",
+          "s": 372.315,
+          "e": 372.759
+        },
+        {
+          "word": "question",
+          "spoken": "question",
+          "s": 372.759,
+          "e": 373.468
+        },
+        {
+          "word": "four:",
+          "spoken": "four:",
+          "s": 373.468,
+          "e": 373.823
+        },
+        {
+          "word": "why",
+          "spoken": "why",
+          "s": 373.823,
+          "e": 374.089
+        },
+        {
+          "word": "could",
+          "spoken": "could",
+          "s": 374.089,
+          "e": 374.533
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 374.533,
+          "e": 374.71
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 374.71,
+          "e": 375.065
+        },
+        {
+          "word": "NOT",
+          "spoken": "NOT",
+          "s": 375.065,
+          "e": 375.331
+        },
+        {
+          "word": "clap",
+          "spoken": "clap",
+          "s": 375.331,
+          "e": 375.686
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 375.686,
+          "e": 375.952
+        },
+        {
+          "word": "hands",
+          "spoken": "hands",
+          "s": 375.952,
+          "e": 376.396
+        },
+        {
+          "word": "together",
+          "spoken": "together",
+          "s": 376.396,
+          "e": 377.105
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 377.105,
+          "e": 377.46
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 377.46,
+          "e": 377.638
+        },
+        {
+          "word": "do?",
+          "spoken": "do?",
+          "s": 377.638,
+          "e": 377.815
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "text": "Look closely at its chest bones in our time-glider viewer—its palms always faced inward toward each other.",
+      "spoken": "Look closely at its chest bones in our time-glider viewer—its palms always faced inward toward each other.",
+      "s": 377.995,
+      "e": 385.445,
+      "words": [
+        {
+          "word": "Look",
+          "spoken": "Look",
+          "s": 377.995,
+          "e": 378.338
+        },
+        {
+          "word": "closely",
+          "spoken": "closely",
+          "s": 378.338,
+          "e": 378.937
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 378.937,
+          "e": 379.108
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 379.108,
+          "e": 379.365
+        },
+        {
+          "word": "chest",
+          "spoken": "chest",
+          "s": 379.365,
+          "e": 379.793
+        },
+        {
+          "word": "bones",
+          "spoken": "bones",
+          "s": 379.793,
+          "e": 380.221
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 380.221,
+          "e": 380.393
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 380.393,
+          "e": 380.65
+        },
+        {
+          "word": "time-glider",
+          "spoken": "time-glider",
+          "s": 380.65,
+          "e": 381.506
+        },
+        {
+          "word": "viewer—its",
+          "spoken": "viewer—its",
+          "s": 381.506,
+          "e": 382.277
+        },
+        {
+          "word": "palms",
+          "spoken": "palms",
+          "s": 382.277,
+          "e": 382.705
+        },
+        {
+          "word": "always",
+          "spoken": "always",
+          "s": 382.705,
+          "e": 383.219
+        },
+        {
+          "word": "faced",
+          "spoken": "faced",
+          "s": 383.219,
+          "e": 383.647
+        },
+        {
+          "word": "inward",
+          "spoken": "inward",
+          "s": 383.647,
+          "e": 384.161
+        },
+        {
+          "word": "toward",
+          "spoken": "toward",
+          "s": 384.161,
+          "e": 384.674
+        },
+        {
+          "word": "each",
+          "spoken": "each",
+          "s": 384.674,
+          "e": 385.017
+        },
+        {
+          "word": "other.",
+          "spoken": "other.",
+          "s": 385.017,
+          "e": 385.445
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "text": "Because its shoulder joints stayed wide apart, those little two-fingered hands could never reach across to clap!",
+      "spoken": "Because its shoulder joints stayed wide apart, those little two-fingered hands could never reach across to clap!",
+      "s": 385.525,
+      "e": 392.675,
+      "words": [
+        {
+          "word": "Because",
+          "spoken": "Because",
+          "s": 385.525,
+          "e": 386.063
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 386.063,
+          "e": 386.294
+        },
+        {
+          "word": "shoulder",
+          "spoken": "shoulder",
+          "s": 386.294,
+          "e": 386.909
+        },
+        {
+          "word": "joints",
+          "spoken": "joints",
+          "s": 386.909,
+          "e": 387.37
+        },
+        {
+          "word": "stayed",
+          "spoken": "stayed",
+          "s": 387.37,
+          "e": 387.831
+        },
+        {
+          "word": "wide",
+          "spoken": "wide",
+          "s": 387.831,
+          "e": 388.139
+        },
+        {
+          "word": "apart,",
+          "spoken": "apart,",
+          "s": 388.139,
+          "e": 388.523
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 388.523,
+          "e": 388.908
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 388.908,
+          "e": 389.369
+        },
+        {
+          "word": "two-fingered",
+          "spoken": "two-fingered",
+          "s": 389.369,
+          "e": 390.215
+        },
+        {
+          "word": "hands",
+          "spoken": "hands",
+          "s": 390.215,
+          "e": 390.599
+        },
+        {
+          "word": "could",
+          "spoken": "could",
+          "s": 390.599,
+          "e": 390.984
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 390.984,
+          "e": 391.368
+        },
+        {
+          "word": "reach",
+          "spoken": "reach",
+          "s": 391.368,
+          "e": 391.752
+        },
+        {
+          "word": "across",
+          "spoken": "across",
+          "s": 391.752,
+          "e": 392.214
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 392.214,
+          "e": 392.367
+        },
+        {
+          "word": "clap!",
+          "spoken": "clap!",
+          "s": 392.367,
+          "e": 392.675
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "text": "Before we fly home in Chapter Five, let us remember the coolest lesson from our dinosaur adventure.",
+      "spoken": "Before we fly home in Chapter Five, let us remember the coolest lesson from our dinosaur adventure.",
+      "s": 392.855,
+      "e": 399.505,
+      "words": [
+        {
+          "word": "Before",
+          "spoken": "Before",
+          "s": 392.855,
+          "e": 393.348
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 393.348,
+          "e": 393.512
+        },
+        {
+          "word": "fly",
+          "spoken": "fly",
+          "s": 393.512,
+          "e": 393.758
+        },
+        {
+          "word": "home",
+          "spoken": "home",
+          "s": 393.758,
+          "e": 394.086
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 394.086,
+          "e": 394.251
+        },
+        {
+          "word": "Chapter",
+          "spoken": "Chapter",
+          "s": 394.251,
+          "e": 394.825
+        },
+        {
+          "word": "Five,",
+          "spoken": "Five,",
+          "s": 394.825,
+          "e": 395.154
+        },
+        {
+          "word": "let",
+          "spoken": "let",
+          "s": 395.154,
+          "e": 395.4
+        },
+        {
+          "word": "us",
+          "spoken": "us",
+          "s": 395.4,
+          "e": 395.564
+        },
+        {
+          "word": "remember",
+          "spoken": "remember",
+          "s": 395.564,
+          "e": 396.221
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 396.221,
+          "e": 396.467
+        },
+        {
+          "word": "coolest",
+          "spoken": "coolest",
+          "s": 396.467,
+          "e": 397.042
+        },
+        {
+          "word": "lesson",
+          "spoken": "lesson",
+          "s": 397.042,
+          "e": 397.535
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 397.535,
+          "e": 397.863
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 397.863,
+          "e": 398.109
+        },
+        {
+          "word": "dinosaur",
+          "spoken": "dinosaur",
+          "s": 398.109,
+          "e": 398.766
+        },
+        {
+          "word": "adventure.",
+          "spoken": "adventure.",
+          "s": 398.766,
+          "e": 399.505
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "text": "Every creature on Earth—big or small—has special tools designed just right for the way it lives.",
+      "spoken": "Every creature on Earth—big or small—has special tools designed just right for the way it lives.",
+      "s": 399.585,
+      "e": 406.51,
+      "words": [
+        {
+          "word": "Every",
+          "spoken": "Every",
+          "s": 399.585,
+          "e": 400.029
+        },
+        {
+          "word": "creature",
+          "spoken": "creature",
+          "s": 400.029,
+          "e": 400.739
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 400.739,
+          "e": 400.917
+        },
+        {
+          "word": "Earth—big",
+          "spoken": "Earth—big",
+          "s": 400.917,
+          "e": 401.627
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 401.627,
+          "e": 401.805
+        },
+        {
+          "word": "small—has",
+          "spoken": "small—has",
+          "s": 401.805,
+          "e": 402.515
+        },
+        {
+          "word": "special",
+          "spoken": "special",
+          "s": 402.515,
+          "e": 403.136
+        },
+        {
+          "word": "tools",
+          "spoken": "tools",
+          "s": 403.136,
+          "e": 403.58
+        },
+        {
+          "word": "designed",
+          "spoken": "designed",
+          "s": 403.58,
+          "e": 404.29
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 404.29,
+          "e": 404.646
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 404.646,
+          "e": 405.089
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 405.089,
+          "e": 405.356
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 405.356,
+          "e": 405.622
+        },
+        {
+          "word": "way",
+          "spoken": "way",
+          "s": 405.622,
+          "e": 405.889
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 405.889,
+          "e": 406.066
+        },
+        {
+          "word": "lives.",
+          "spoken": "lives.",
+          "s": 406.066,
+          "e": 406.51
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "text": "A giraffe has a sky-high neck for treetops, a penguin has flipper wings for icy oceans, and [T Rex|T-Rex] had mighty mini arms!",
+      "spoken": "A giraffe has a sky-high neck for treetops, a penguin has flipper wings for icy oceans, and T Rex had mighty mini arms!",
+      "s": 406.59,
+      "e": 415.665,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 406.59,
+          "e": 406.779
+        },
+        {
+          "word": "giraffe",
+          "spoken": "giraffe",
+          "s": 406.779,
+          "e": 407.441
+        },
+        {
+          "word": "has",
+          "spoken": "has",
+          "s": 407.441,
+          "e": 407.724
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 407.724,
+          "e": 407.913
+        },
+        {
+          "word": "sky-high",
+          "spoken": "sky-high",
+          "s": 407.913,
+          "e": 408.575
+        },
+        {
+          "word": "neck",
+          "spoken": "neck",
+          "s": 408.575,
+          "e": 408.953
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 408.953,
+          "e": 409.237
+        },
+        {
+          "word": "treetops,",
+          "spoken": "treetops,",
+          "s": 409.237,
+          "e": 409.993
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 409.993,
+          "e": 410.182
+        },
+        {
+          "word": "penguin",
+          "spoken": "penguin",
+          "s": 410.182,
+          "e": 410.844
+        },
+        {
+          "word": "has",
+          "spoken": "has",
+          "s": 410.844,
+          "e": 411.127
+        },
+        {
+          "word": "flipper",
+          "spoken": "flipper",
+          "s": 411.127,
+          "e": 411.789
+        },
+        {
+          "word": "wings",
+          "spoken": "wings",
+          "s": 411.789,
+          "e": 412.262
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 412.262,
+          "e": 412.545
+        },
+        {
+          "word": "icy",
+          "spoken": "icy",
+          "s": 412.545,
+          "e": 412.829
+        },
+        {
+          "word": "oceans,",
+          "spoken": "oceans,",
+          "s": 412.829,
+          "e": 413.396
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 413.396,
+          "e": 413.68
+        },
+        {
+          "word": "T-Rex",
+          "spoken": "T Rex",
+          "s": 413.68,
+          "e": 414.058
+        },
+        {
+          "word": "had",
+          "spoken": "had",
+          "s": 414.058,
+          "e": 414.342
+        },
+        {
+          "word": "mighty",
+          "spoken": "mighty",
+          "s": 414.342,
+          "e": 414.909
+        },
+        {
+          "word": "mini",
+          "spoken": "mini",
+          "s": 414.909,
+          "e": 415.287
+        },
+        {
+          "word": "arms!",
+          "spoken": "arms!",
+          "s": 415.287,
+          "e": 415.665
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "text": "Something that looks tiny or silly at first might actually hold surprising strength and clever purpose inside!",
+      "spoken": "Something that looks tiny or silly at first might actually hold surprising strength and clever purpose inside!",
+      "s": 415.845,
+      "e": 423.37,
+      "words": [
+        {
+          "word": "Something",
+          "spoken": "Something",
+          "s": 415.845,
+          "e": 416.573
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 416.573,
+          "e": 416.897
+        },
+        {
+          "word": "looks",
+          "spoken": "looks",
+          "s": 416.897,
+          "e": 417.301
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 417.301,
+          "e": 417.625
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 417.625,
+          "e": 417.787
+        },
+        {
+          "word": "silly",
+          "spoken": "silly",
+          "s": 417.787,
+          "e": 418.192
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 418.192,
+          "e": 418.353
+        },
+        {
+          "word": "first",
+          "spoken": "first",
+          "s": 418.353,
+          "e": 418.758
+        },
+        {
+          "word": "might",
+          "spoken": "might",
+          "s": 418.758,
+          "e": 419.162
+        },
+        {
+          "word": "actually",
+          "spoken": "actually",
+          "s": 419.162,
+          "e": 419.81
+        },
+        {
+          "word": "hold",
+          "spoken": "hold",
+          "s": 419.81,
+          "e": 420.133
+        },
+        {
+          "word": "surprising",
+          "spoken": "surprising",
+          "s": 420.133,
+          "e": 420.943
+        },
+        {
+          "word": "strength",
+          "spoken": "strength",
+          "s": 420.943,
+          "e": 421.59
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 421.59,
+          "e": 421.833
+        },
+        {
+          "word": "clever",
+          "spoken": "clever",
+          "s": 421.833,
+          "e": 422.318
+        },
+        {
+          "word": "purpose",
+          "spoken": "purpose",
+          "s": 422.318,
+          "e": 422.885
+        },
+        {
+          "word": "inside!",
+          "spoken": "inside!",
+          "s": 422.885,
+          "e": 423.37
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "text": "So next time you see a museum skeleton or a picture book dinosaur, show a friend what you learned today.",
+      "spoken": "So next time you see a museum skeleton or a picture book dinosaur, show a friend what you learned today.",
+      "s": 423.55,
+      "e": 430.175,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 423.55,
+          "e": 423.704
+        },
+        {
+          "word": "next",
+          "spoken": "next",
+          "s": 423.704,
+          "e": 424.012
+        },
+        {
+          "word": "time",
+          "spoken": "time",
+          "s": 424.012,
+          "e": 424.32
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 424.32,
+          "e": 424.551
+        },
+        {
+          "word": "see",
+          "spoken": "see",
+          "s": 424.551,
+          "e": 424.783
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 424.783,
+          "e": 424.937
+        },
+        {
+          "word": "museum",
+          "spoken": "museum",
+          "s": 424.937,
+          "e": 425.399
+        },
+        {
+          "word": "skeleton",
+          "spoken": "skeleton",
+          "s": 425.399,
+          "e": 426.015
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 426.015,
+          "e": 426.169
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 426.169,
+          "e": 426.323
+        },
+        {
+          "word": "picture",
+          "spoken": "picture",
+          "s": 426.323,
+          "e": 426.862
+        },
+        {
+          "word": "book",
+          "spoken": "book",
+          "s": 426.862,
+          "e": 427.171
+        },
+        {
+          "word": "dinosaur,",
+          "spoken": "dinosaur,",
+          "s": 427.171,
+          "e": 427.787
+        },
+        {
+          "word": "show",
+          "spoken": "show",
+          "s": 427.787,
+          "e": 428.095
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 428.095,
+          "e": 428.249
+        },
+        {
+          "word": "friend",
+          "spoken": "friend",
+          "s": 428.249,
+          "e": 428.711
+        },
+        {
+          "word": "what",
+          "spoken": "what",
+          "s": 428.711,
+          "e": 429.019
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 429.019,
+          "e": 429.251
+        },
+        {
+          "word": "learned",
+          "spoken": "learned",
+          "s": 429.251,
+          "e": 429.79
+        },
+        {
+          "word": "today.",
+          "spoken": "today.",
+          "s": 429.79,
+          "e": 430.175
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "text": "Tell them about the giant seesaw tail, the sixty banana teeth, and the super strong four-hundred-pound mini arms!",
+      "spoken": "Tell them about the giant seesaw tail, the sixty banana teeth, and the super strong four-hundred-pound mini arms!",
+      "s": 430.255,
+      "e": 437.905,
+      "words": [
+        {
+          "word": "Tell",
+          "spoken": "Tell",
+          "s": 430.255,
+          "e": 430.591
+        },
+        {
+          "word": "them",
+          "spoken": "them",
+          "s": 430.591,
+          "e": 430.928
+        },
+        {
+          "word": "about",
+          "spoken": "about",
+          "s": 430.928,
+          "e": 431.348
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 431.348,
+          "e": 431.6
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 431.6,
+          "e": 432.02
+        },
+        {
+          "word": "seesaw",
+          "spoken": "seesaw",
+          "s": 432.02,
+          "e": 432.525
+        },
+        {
+          "word": "tail,",
+          "spoken": "tail,",
+          "s": 432.525,
+          "e": 432.861
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 432.861,
+          "e": 433.113
+        },
+        {
+          "word": "sixty",
+          "spoken": "sixty",
+          "s": 433.113,
+          "e": 433.534
+        },
+        {
+          "word": "banana",
+          "spoken": "banana",
+          "s": 433.534,
+          "e": 434.038
+        },
+        {
+          "word": "teeth,",
+          "spoken": "teeth,",
+          "s": 434.038,
+          "e": 434.458
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 434.458,
+          "e": 434.71
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 434.71,
+          "e": 434.963
+        },
+        {
+          "word": "super",
+          "spoken": "super",
+          "s": 434.963,
+          "e": 435.383
+        },
+        {
+          "word": "strong",
+          "spoken": "strong",
+          "s": 435.383,
+          "e": 435.887
+        },
+        {
+          "word": "four-hundred-pound",
+          "spoken": "four-hundred-pound",
+          "s": 435.887,
+          "e": 437.232
+        },
+        {
+          "word": "mini",
+          "spoken": "mini",
+          "s": 437.232,
+          "e": 437.569
+        },
+        {
+          "word": "arms!",
+          "spoken": "arms!",
+          "s": 437.569,
+          "e": 437.905
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "text": "Great exploring today, superstar scientist! Thank you for flying with Sprouty through prehistoric time.",
+      "spoken": "Great exploring today, superstar scientist! Thank you for flying with Sprouty through prehistoric time.",
+      "s": 438.085,
+      "e": 445.41,
+      "words": [
+        {
+          "word": "Great",
+          "spoken": "Great",
+          "s": 438.085,
+          "e": 438.506
+        },
+        {
+          "word": "exploring",
+          "spoken": "exploring",
+          "s": 438.506,
+          "e": 439.264
+        },
+        {
+          "word": "today,",
+          "spoken": "today,",
+          "s": 439.264,
+          "e": 439.685
+        },
+        {
+          "word": "superstar",
+          "spoken": "superstar",
+          "s": 439.685,
+          "e": 440.442
+        },
+        {
+          "word": "scientist!",
+          "spoken": "scientist!",
+          "s": 440.442,
+          "e": 441.2
+        },
+        {
+          "word": "Thank",
+          "spoken": "Thank",
+          "s": 441.2,
+          "e": 441.621
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 441.621,
+          "e": 441.874
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 441.874,
+          "e": 442.126
+        },
+        {
+          "word": "flying",
+          "spoken": "flying",
+          "s": 442.126,
+          "e": 442.632
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 442.632,
+          "e": 442.968
+        },
+        {
+          "word": "Sprouty",
+          "spoken": "Sprouty",
+          "s": 442.968,
+          "e": 443.558
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 443.558,
+          "e": 444.147
+        },
+        {
+          "word": "prehistoric",
+          "spoken": "prehistoric",
+          "s": 444.147,
+          "e": 445.073
+        },
+        {
+          "word": "time.",
+          "spoken": "time.",
+          "s": 445.073,
+          "e": 445.41
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "text": "Next up on WonderSprout Kids, let us blast off into deep space to discover why Saturn wears giant icy rings!",
+      "spoken": "Next up on WonderSprout Kids, let us blast off into deep space to discover why Saturn wears giant icy rings!",
+      "s": 445.49,
+      "e": 453.615,
+      "words": [
+        {
+          "word": "Next",
+          "spoken": "Next",
+          "s": 445.49,
+          "e": 445.864
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 445.864,
+          "e": 446.05
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 446.05,
+          "e": 446.237
+        },
+        {
+          "word": "WonderSprout",
+          "spoken": "WonderSprout",
+          "s": 446.237,
+          "e": 447.358
+        },
+        {
+          "word": "Kids,",
+          "spoken": "Kids,",
+          "s": 447.358,
+          "e": 447.731
+        },
+        {
+          "word": "let",
+          "spoken": "let",
+          "s": 447.731,
+          "e": 448.012
+        },
+        {
+          "word": "us",
+          "spoken": "us",
+          "s": 448.012,
+          "e": 448.198
+        },
+        {
+          "word": "blast",
+          "spoken": "blast",
+          "s": 448.198,
+          "e": 448.665
+        },
+        {
+          "word": "off",
+          "spoken": "off",
+          "s": 448.665,
+          "e": 448.945
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 448.945,
+          "e": 449.319
+        },
+        {
+          "word": "deep",
+          "spoken": "deep",
+          "s": 449.319,
+          "e": 449.693
+        },
+        {
+          "word": "space",
+          "spoken": "space",
+          "s": 449.693,
+          "e": 450.16
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 450.16,
+          "e": 450.346
+        },
+        {
+          "word": "discover",
+          "spoken": "discover",
+          "s": 450.346,
+          "e": 451.093
+        },
+        {
+          "word": "why",
+          "spoken": "why",
+          "s": 451.093,
+          "e": 451.374
+        },
+        {
+          "word": "Saturn",
+          "spoken": "Saturn",
+          "s": 451.374,
+          "e": 451.934
+        },
+        {
+          "word": "wears",
+          "spoken": "wears",
+          "s": 451.934,
+          "e": 452.401
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 452.401,
+          "e": 452.868
+        },
+        {
+          "word": "icy",
+          "spoken": "icy",
+          "s": 452.868,
+          "e": 453.148
+        },
+        {
+          "word": "rings!",
+          "spoken": "rings!",
+          "s": 453.148,
+          "e": 453.615
+        }
+      ]
+    }
+  ]
+}
