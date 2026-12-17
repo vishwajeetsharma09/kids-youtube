@@ -36,6 +36,13 @@ test("llm: discovers mock agy binary and rejects models agy does not list", () =
   });
 });
 
+test("llm: discovers installed agy binary on this host when BITSLOGIC_AGY_BIN is unset", () => {
+  return withMockEnv({ BITSLOGIC_AGY_BIN: undefined }, () => {
+    const bin = findAgyBinary();
+    assert.ok(bin && existsSync(bin), `Expected installed agy binary to exist, got: ${bin}`);
+  });
+});
+
 test("llm: effort is capped at high (xhigh/max lowered, unset becomes high)", () => {
   assert.equal(capEffort(undefined), "high");
   assert.equal(capEffort("low"), "low");

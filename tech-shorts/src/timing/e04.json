@@ -1,0 +1,8402 @@
+{
+  "episode": "e04",
+  "voice": "af_heart",
+  "sampleRate": 24000,
+  "duration": 547.47,
+  "lines": [
+    {
+      "index": 0,
+      "text": "How can a giant golden planet float like a beach ball? Let's unlock Saturn's amazing secrets!",
+      "spoken": "How can a giant golden planet float like a beach ball? Let's unlock Saturn's amazing secrets!",
+      "s": 0,
+      "e": 6.7,
+      "words": [
+        {
+          "word": "How",
+          "spoken": "How",
+          "s": 0,
+          "e": 0.264
+        },
+        {
+          "word": "can",
+          "spoken": "can",
+          "s": 0.264,
+          "e": 0.529
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 0.529,
+          "e": 0.705
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 0.705,
+          "e": 1.146
+        },
+        {
+          "word": "golden",
+          "spoken": "golden",
+          "s": 1.146,
+          "e": 1.675
+        },
+        {
+          "word": "planet",
+          "spoken": "planet",
+          "s": 1.675,
+          "e": 2.204
+        },
+        {
+          "word": "float",
+          "spoken": "float",
+          "s": 2.204,
+          "e": 2.645
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 2.645,
+          "e": 2.997
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 2.997,
+          "e": 3.174
+        },
+        {
+          "word": "beach",
+          "spoken": "beach",
+          "s": 3.174,
+          "e": 3.614
+        },
+        {
+          "word": "ball?",
+          "spoken": "ball?",
+          "s": 3.614,
+          "e": 3.967
+        },
+        {
+          "word": "Let's",
+          "spoken": "Let's",
+          "s": 3.967,
+          "e": 4.32
+        },
+        {
+          "word": "unlock",
+          "spoken": "unlock",
+          "s": 4.32,
+          "e": 4.849
+        },
+        {
+          "word": "Saturn's",
+          "spoken": "Saturn's",
+          "s": 4.849,
+          "e": 5.466
+        },
+        {
+          "word": "amazing",
+          "spoken": "amazing",
+          "s": 5.466,
+          "e": 6.083
+        },
+        {
+          "word": "secrets!",
+          "spoken": "secrets!",
+          "s": 6.083,
+          "e": 6.7
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Hello, little space explorers! I am Sprouty, your cheerful green sprout-astronaut, and today we are zooming into the brightest, sparkliest neighborhood in our entire solar system.",
+      "spoken": "Hello, little space explorers! I am Sprouty, your cheerful green sprout-astronaut, and today we are zooming into the brightest, sparkliest neighborhood in our entire solar system.",
+      "s": 6.88,
+      "e": 19.23,
+      "words": [
+        {
+          "word": "Hello,",
+          "spoken": "Hello,",
+          "s": 6.88,
+          "e": 7.297
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 7.297,
+          "e": 7.798
+        },
+        {
+          "word": "space",
+          "spoken": "space",
+          "s": 7.798,
+          "e": 8.215
+        },
+        {
+          "word": "explorers!",
+          "spoken": "explorers!",
+          "s": 8.215,
+          "e": 8.966
+        },
+        {
+          "word": "I",
+          "spoken": "I",
+          "s": 8.966,
+          "e": 9.133
+        },
+        {
+          "word": "am",
+          "spoken": "am",
+          "s": 9.133,
+          "e": 9.3
+        },
+        {
+          "word": "Sprouty,",
+          "spoken": "Sprouty,",
+          "s": 9.3,
+          "e": 9.884
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 9.884,
+          "e": 10.218
+        },
+        {
+          "word": "cheerful",
+          "spoken": "cheerful",
+          "s": 10.218,
+          "e": 10.885
+        },
+        {
+          "word": "green",
+          "spoken": "green",
+          "s": 10.885,
+          "e": 11.303
+        },
+        {
+          "word": "sprout-astronaut,",
+          "spoken": "sprout-astronaut,",
+          "s": 11.303,
+          "e": 12.554
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 12.554,
+          "e": 12.805
+        },
+        {
+          "word": "today",
+          "spoken": "today",
+          "s": 12.805,
+          "e": 13.222
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 13.222,
+          "e": 13.389
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 13.389,
+          "e": 13.639
+        },
+        {
+          "word": "zooming",
+          "spoken": "zooming",
+          "s": 13.639,
+          "e": 14.223
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 14.223,
+          "e": 14.557
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 14.557,
+          "e": 14.807
+        },
+        {
+          "word": "brightest,",
+          "spoken": "brightest,",
+          "s": 14.807,
+          "e": 15.558
+        },
+        {
+          "word": "sparkliest",
+          "spoken": "sparkliest",
+          "s": 15.558,
+          "e": 16.393
+        },
+        {
+          "word": "neighborhood",
+          "spoken": "neighborhood",
+          "s": 16.393,
+          "e": 17.394
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 17.394,
+          "e": 17.561
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 17.561,
+          "e": 17.811
+        },
+        {
+          "word": "entire",
+          "spoken": "entire",
+          "s": 17.811,
+          "e": 18.312
+        },
+        {
+          "word": "solar",
+          "spoken": "solar",
+          "s": 18.312,
+          "e": 18.729
+        },
+        {
+          "word": "system.",
+          "spoken": "system.",
+          "s": 18.729,
+          "e": 19.23
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Hop right inside my glowing acorn star-bubble and buckle up your cozy seatbelt. Together, we are going on a magical journey to meet golden, ringed Saturn!",
+      "spoken": "Hop right inside my glowing acorn star-bubble and buckle up your cozy seatbelt. Together, we are going on a magical journey to meet golden, ringed Saturn!",
+      "s": 19.31,
+      "e": 30.51,
+      "words": [
+        {
+          "word": "Hop",
+          "spoken": "Hop",
+          "s": 19.31,
+          "e": 19.579
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 19.579,
+          "e": 20.027
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 20.027,
+          "e": 20.564
+        },
+        {
+          "word": "my",
+          "spoken": "my",
+          "s": 20.564,
+          "e": 20.744
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 20.744,
+          "e": 21.371
+        },
+        {
+          "word": "acorn",
+          "spoken": "acorn",
+          "s": 21.371,
+          "e": 21.819
+        },
+        {
+          "word": "star-bubble",
+          "spoken": "star-bubble",
+          "s": 21.819,
+          "e": 22.715
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 22.715,
+          "e": 22.984
+        },
+        {
+          "word": "buckle",
+          "spoken": "buckle",
+          "s": 22.984,
+          "e": 23.521
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 23.521,
+          "e": 23.7
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 23.7,
+          "e": 24.059
+        },
+        {
+          "word": "cozy",
+          "spoken": "cozy",
+          "s": 24.059,
+          "e": 24.417
+        },
+        {
+          "word": "seatbelt.",
+          "spoken": "seatbelt.",
+          "s": 24.417,
+          "e": 25.134
+        },
+        {
+          "word": "Together,",
+          "spoken": "Together,",
+          "s": 25.134,
+          "e": 25.851
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 25.851,
+          "e": 26.03
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 26.03,
+          "e": 26.299
+        },
+        {
+          "word": "going",
+          "spoken": "going",
+          "s": 26.299,
+          "e": 26.747
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 26.747,
+          "e": 26.926
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 26.926,
+          "e": 27.105
+        },
+        {
+          "word": "magical",
+          "spoken": "magical",
+          "s": 27.105,
+          "e": 27.732
+        },
+        {
+          "word": "journey",
+          "spoken": "journey",
+          "s": 27.732,
+          "e": 28.36
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 28.36,
+          "e": 28.539
+        },
+        {
+          "word": "meet",
+          "spoken": "meet",
+          "s": 28.539,
+          "e": 28.897
+        },
+        {
+          "word": "golden,",
+          "spoken": "golden,",
+          "s": 28.897,
+          "e": 29.435
+        },
+        {
+          "word": "ringed",
+          "spoken": "ringed",
+          "s": 29.435,
+          "e": 29.972
+        },
+        {
+          "word": "Saturn!",
+          "spoken": "Saturn!",
+          "s": 29.972,
+          "e": 30.51
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Before we launch, I have a wonderful promise for you. Today we will discover [three|3] amazing cosmic secrets that even some grown-ups do not know about yet!",
+      "spoken": "Before we launch, I have a wonderful promise for you. Today we will discover three amazing cosmic secrets that even some grown-ups do not know about yet!",
+      "s": 30.69,
+      "e": 41.215,
+      "words": [
+        {
+          "word": "Before",
+          "spoken": "Before",
+          "s": 30.69,
+          "e": 31.195
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 31.195,
+          "e": 31.364
+        },
+        {
+          "word": "launch,",
+          "spoken": "launch,",
+          "s": 31.364,
+          "e": 31.869
+        },
+        {
+          "word": "I",
+          "spoken": "I",
+          "s": 31.869,
+          "e": 32.037
+        },
+        {
+          "word": "have",
+          "spoken": "have",
+          "s": 32.037,
+          "e": 32.374
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 32.374,
+          "e": 32.542
+        },
+        {
+          "word": "wonderful",
+          "spoken": "wonderful",
+          "s": 32.542,
+          "e": 33.3
+        },
+        {
+          "word": "promise",
+          "spoken": "promise",
+          "s": 33.3,
+          "e": 33.89
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 33.89,
+          "e": 34.142
+        },
+        {
+          "word": "you.",
+          "spoken": "you.",
+          "s": 34.142,
+          "e": 34.395
+        },
+        {
+          "word": "Today",
+          "spoken": "Today",
+          "s": 34.395,
+          "e": 34.816
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 34.816,
+          "e": 34.984
+        },
+        {
+          "word": "will",
+          "spoken": "will",
+          "s": 34.984,
+          "e": 35.321
+        },
+        {
+          "word": "discover",
+          "spoken": "discover",
+          "s": 35.321,
+          "e": 35.995
+        },
+        {
+          "word": "3",
+          "spoken": "three",
+          "s": 35.995,
+          "e": 36.416
+        },
+        {
+          "word": "amazing",
+          "spoken": "amazing",
+          "s": 36.416,
+          "e": 37.005
+        },
+        {
+          "word": "cosmic",
+          "spoken": "cosmic",
+          "s": 37.005,
+          "e": 37.51
+        },
+        {
+          "word": "secrets",
+          "spoken": "secrets",
+          "s": 37.51,
+          "e": 38.1
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 38.1,
+          "e": 38.436
+        },
+        {
+          "word": "even",
+          "spoken": "even",
+          "s": 38.436,
+          "e": 38.773
+        },
+        {
+          "word": "some",
+          "spoken": "some",
+          "s": 38.773,
+          "e": 39.11
+        },
+        {
+          "word": "grown-ups",
+          "spoken": "grown-ups",
+          "s": 39.11,
+          "e": 39.784
+        },
+        {
+          "word": "do",
+          "spoken": "do",
+          "s": 39.784,
+          "e": 39.952
+        },
+        {
+          "word": "not",
+          "spoken": "not",
+          "s": 39.952,
+          "e": 40.205
+        },
+        {
+          "word": "know",
+          "spoken": "know",
+          "s": 40.205,
+          "e": 40.541
+        },
+        {
+          "word": "about",
+          "spoken": "about",
+          "s": 40.541,
+          "e": 40.962
+        },
+        {
+          "word": "yet!",
+          "spoken": "yet!",
+          "s": 40.962,
+          "e": 41.215
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "First, we will peek inside Saturn's famous golden rings. Next, we will visit a frosty moon with sparkling snow fountains, and then play a silly floating game!",
+      "spoken": "First, we will peek inside Saturn's famous golden rings. Next, we will visit a frosty moon with sparkling snow fountains, and then play a silly floating game!",
+      "s": 41.395,
+      "e": 52.27,
+      "words": [
+        {
+          "word": "First,",
+          "spoken": "First,",
+          "s": 41.395,
+          "e": 41.82
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 41.82,
+          "e": 41.99
+        },
+        {
+          "word": "will",
+          "spoken": "will",
+          "s": 41.99,
+          "e": 42.33
+        },
+        {
+          "word": "peek",
+          "spoken": "peek",
+          "s": 42.33,
+          "e": 42.669
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 42.669,
+          "e": 43.179
+        },
+        {
+          "word": "Saturn's",
+          "spoken": "Saturn's",
+          "s": 43.179,
+          "e": 43.774
+        },
+        {
+          "word": "famous",
+          "spoken": "famous",
+          "s": 43.774,
+          "e": 44.284
+        },
+        {
+          "word": "golden",
+          "spoken": "golden",
+          "s": 44.284,
+          "e": 44.793
+        },
+        {
+          "word": "rings.",
+          "spoken": "rings.",
+          "s": 44.793,
+          "e": 45.218
+        },
+        {
+          "word": "Next,",
+          "spoken": "Next,",
+          "s": 45.218,
+          "e": 45.558
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 45.558,
+          "e": 45.728
+        },
+        {
+          "word": "will",
+          "spoken": "will",
+          "s": 45.728,
+          "e": 46.068
+        },
+        {
+          "word": "visit",
+          "spoken": "visit",
+          "s": 46.068,
+          "e": 46.493
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 46.493,
+          "e": 46.663
+        },
+        {
+          "word": "frosty",
+          "spoken": "frosty",
+          "s": 46.663,
+          "e": 47.172
+        },
+        {
+          "word": "moon",
+          "spoken": "moon",
+          "s": 47.172,
+          "e": 47.512
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 47.512,
+          "e": 47.852
+        },
+        {
+          "word": "sparkling",
+          "spoken": "sparkling",
+          "s": 47.852,
+          "e": 48.617
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 48.617,
+          "e": 48.957
+        },
+        {
+          "word": "fountains,",
+          "spoken": "fountains,",
+          "s": 48.957,
+          "e": 49.721
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 49.721,
+          "e": 49.976
+        },
+        {
+          "word": "then",
+          "spoken": "then",
+          "s": 49.976,
+          "e": 50.316
+        },
+        {
+          "word": "play",
+          "spoken": "play",
+          "s": 50.316,
+          "e": 50.656
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 50.656,
+          "e": 50.826
+        },
+        {
+          "word": "silly",
+          "spoken": "silly",
+          "s": 50.826,
+          "e": 51.25
+        },
+        {
+          "word": "floating",
+          "spoken": "floating",
+          "s": 51.25,
+          "e": 51.93
+        },
+        {
+          "word": "game!",
+          "spoken": "game!",
+          "s": 51.93,
+          "e": 52.27
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Are your eyes wide open and your explorer hats ready? Count down with me from [three|3]... [two|2]... [one|1]... and whoosh! Up, up, and away we go!",
+      "spoken": "Are your eyes wide open and your explorer hats ready? Count down with me from three... two... one... and whoosh! Up, up, and away we go!",
+      "s": 52.45,
+      "e": 62.425,
+      "words": [
+        {
+          "word": "Are",
+          "spoken": "Are",
+          "s": 52.45,
+          "e": 52.741
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 52.741,
+          "e": 53.128
+        },
+        {
+          "word": "eyes",
+          "spoken": "eyes",
+          "s": 53.128,
+          "e": 53.515
+        },
+        {
+          "word": "wide",
+          "spoken": "wide",
+          "s": 53.515,
+          "e": 53.903
+        },
+        {
+          "word": "open",
+          "spoken": "open",
+          "s": 53.903,
+          "e": 54.29
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 54.29,
+          "e": 54.581
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 54.581,
+          "e": 54.968
+        },
+        {
+          "word": "explorer",
+          "spoken": "explorer",
+          "s": 54.968,
+          "e": 55.743
+        },
+        {
+          "word": "hats",
+          "spoken": "hats",
+          "s": 55.743,
+          "e": 56.13
+        },
+        {
+          "word": "ready?",
+          "spoken": "ready?",
+          "s": 56.13,
+          "e": 56.614
+        },
+        {
+          "word": "Count",
+          "spoken": "Count",
+          "s": 56.614,
+          "e": 57.099
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 57.099,
+          "e": 57.486
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 57.486,
+          "e": 57.873
+        },
+        {
+          "word": "me",
+          "spoken": "me",
+          "s": 57.873,
+          "e": 58.067
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 58.067,
+          "e": 58.454
+        },
+        {
+          "word": "3",
+          "spoken": "three",
+          "s": 58.454,
+          "e": 58.939
+        },
+        {
+          "word": "...",
+          "spoken": "...",
+          "s": 58.939,
+          "e": 59.132
+        },
+        {
+          "word": "2",
+          "spoken": "two",
+          "s": 59.132,
+          "e": 59.423
+        },
+        {
+          "word": "...",
+          "spoken": "...",
+          "s": 59.423,
+          "e": 59.617
+        },
+        {
+          "word": "1",
+          "spoken": "one",
+          "s": 59.617,
+          "e": 59.907
+        },
+        {
+          "word": "...",
+          "spoken": "...",
+          "s": 59.907,
+          "e": 60.101
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 60.101,
+          "e": 60.391
+        },
+        {
+          "word": "whoosh!",
+          "spoken": "whoosh!",
+          "s": 60.391,
+          "e": 60.972
+        },
+        {
+          "word": "Up,",
+          "spoken": "Up,",
+          "s": 60.972,
+          "e": 61.166
+        },
+        {
+          "word": "up,",
+          "spoken": "up,",
+          "s": 61.166,
+          "e": 61.36
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 61.36,
+          "e": 61.65
+        },
+        {
+          "word": "away",
+          "spoken": "away",
+          "s": 61.65,
+          "e": 62.038
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 62.038,
+          "e": 62.231
+        },
+        {
+          "word": "go!",
+          "spoken": "go!",
+          "s": 62.231,
+          "e": 62.425
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Whoosh! Our glowing acorn star-bubble lifts gently off the green grass, glides past fluffy white clouds, and pops right out into the velvety, twinkling blue-black sky.",
+      "spoken": "Whoosh! Our glowing acorn star-bubble lifts gently off the green grass, glides past fluffy white clouds, and pops right out into the velvety, twinkling blue-black sky.",
+      "s": 62.605,
+      "e": 74.505,
+      "words": [
+        {
+          "word": "Whoosh!",
+          "spoken": "Whoosh!",
+          "s": 62.605,
+          "e": 63.134
+        },
+        {
+          "word": "Our",
+          "spoken": "Our",
+          "s": 63.134,
+          "e": 63.398
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 63.398,
+          "e": 64.015
+        },
+        {
+          "word": "acorn",
+          "spoken": "acorn",
+          "s": 64.015,
+          "e": 64.456
+        },
+        {
+          "word": "star-bubble",
+          "spoken": "star-bubble",
+          "s": 64.456,
+          "e": 65.338
+        },
+        {
+          "word": "lifts",
+          "spoken": "lifts",
+          "s": 65.338,
+          "e": 65.778
+        },
+        {
+          "word": "gently",
+          "spoken": "gently",
+          "s": 65.778,
+          "e": 66.307
+        },
+        {
+          "word": "off",
+          "spoken": "off",
+          "s": 66.307,
+          "e": 66.572
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 66.572,
+          "e": 66.836
+        },
+        {
+          "word": "green",
+          "spoken": "green",
+          "s": 66.836,
+          "e": 67.277
+        },
+        {
+          "word": "grass,",
+          "spoken": "grass,",
+          "s": 67.277,
+          "e": 67.718
+        },
+        {
+          "word": "glides",
+          "spoken": "glides",
+          "s": 67.718,
+          "e": 68.246
+        },
+        {
+          "word": "past",
+          "spoken": "past",
+          "s": 68.246,
+          "e": 68.599
+        },
+        {
+          "word": "fluffy",
+          "spoken": "fluffy",
+          "s": 68.599,
+          "e": 69.128
+        },
+        {
+          "word": "white",
+          "spoken": "white",
+          "s": 69.128,
+          "e": 69.569
+        },
+        {
+          "word": "clouds,",
+          "spoken": "clouds,",
+          "s": 69.569,
+          "e": 70.098
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 70.098,
+          "e": 70.362
+        },
+        {
+          "word": "pops",
+          "spoken": "pops",
+          "s": 70.362,
+          "e": 70.715
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 70.715,
+          "e": 71.155
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 71.155,
+          "e": 71.42
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 71.42,
+          "e": 71.772
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 71.772,
+          "e": 72.037
+        },
+        {
+          "word": "velvety,",
+          "spoken": "velvety,",
+          "s": 72.037,
+          "e": 72.654
+        },
+        {
+          "word": "twinkling",
+          "spoken": "twinkling",
+          "s": 72.654,
+          "e": 73.447
+        },
+        {
+          "word": "blue-black",
+          "spoken": "blue-black",
+          "s": 73.447,
+          "e": 74.241
+        },
+        {
+          "word": "sky.",
+          "spoken": "sky.",
+          "s": 74.241,
+          "e": 74.505
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Look out the bubble window! There is our friendly silver Moon waving goodbye, covered in dusty craters that look just like giant scoops of vanilla ice cream.",
+      "spoken": "Look out the bubble window! There is our friendly silver Moon waving goodbye, covered in dusty craters that look just like giant scoops of vanilla ice cream.",
+      "s": 74.585,
+      "e": 84.76,
+      "words": [
+        {
+          "word": "Look",
+          "spoken": "Look",
+          "s": 74.585,
+          "e": 74.903
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 74.903,
+          "e": 75.141
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 75.141,
+          "e": 75.38
+        },
+        {
+          "word": "bubble",
+          "spoken": "bubble",
+          "s": 75.38,
+          "e": 75.857
+        },
+        {
+          "word": "window!",
+          "spoken": "window!",
+          "s": 75.857,
+          "e": 76.334
+        },
+        {
+          "word": "There",
+          "spoken": "There",
+          "s": 76.334,
+          "e": 76.731
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 76.731,
+          "e": 76.89
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 76.89,
+          "e": 77.129
+        },
+        {
+          "word": "friendly",
+          "spoken": "friendly",
+          "s": 77.129,
+          "e": 77.765
+        },
+        {
+          "word": "silver",
+          "spoken": "silver",
+          "s": 77.765,
+          "e": 78.242
+        },
+        {
+          "word": "Moon",
+          "spoken": "Moon",
+          "s": 78.242,
+          "e": 78.56
+        },
+        {
+          "word": "waving",
+          "spoken": "waving",
+          "s": 78.56,
+          "e": 79.037
+        },
+        {
+          "word": "goodbye,",
+          "spoken": "goodbye,",
+          "s": 79.037,
+          "e": 79.593
+        },
+        {
+          "word": "covered",
+          "spoken": "covered",
+          "s": 79.593,
+          "e": 80.149
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 80.149,
+          "e": 80.308
+        },
+        {
+          "word": "dusty",
+          "spoken": "dusty",
+          "s": 80.308,
+          "e": 80.706
+        },
+        {
+          "word": "craters",
+          "spoken": "craters",
+          "s": 80.706,
+          "e": 81.262
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 81.262,
+          "e": 81.58
+        },
+        {
+          "word": "look",
+          "spoken": "look",
+          "s": 81.58,
+          "e": 81.898
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 81.898,
+          "e": 82.216
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 82.216,
+          "e": 82.534
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 82.534,
+          "e": 82.932
+        },
+        {
+          "word": "scoops",
+          "spoken": "scoops",
+          "s": 82.932,
+          "e": 83.409
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 83.409,
+          "e": 83.568
+        },
+        {
+          "word": "vanilla",
+          "spoken": "vanilla",
+          "s": 83.568,
+          "e": 84.124
+        },
+        {
+          "word": "ice",
+          "spoken": "ice",
+          "s": 84.124,
+          "e": 84.363
+        },
+        {
+          "word": "cream.",
+          "spoken": "cream.",
+          "s": 84.363,
+          "e": 84.76
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Zip, zoom! Next we swoosh past rusty-red Mars, where tall red mountains and swirling orange dust clouds glow warmly like a cozy campfire in the dark.",
+      "spoken": "Zip, zoom! Next we swoosh past rusty-red Mars, where tall red mountains and swirling orange dust clouds glow warmly like a cozy campfire in the dark.",
+      "s": 84.84,
+      "e": 96.315,
+      "words": [
+        {
+          "word": "Zip,",
+          "spoken": "Zip,",
+          "s": 84.84,
+          "e": 85.127
+        },
+        {
+          "word": "zoom!",
+          "spoken": "zoom!",
+          "s": 85.127,
+          "e": 85.509
+        },
+        {
+          "word": "Next",
+          "spoken": "Next",
+          "s": 85.509,
+          "e": 85.892
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 85.892,
+          "e": 86.083
+        },
+        {
+          "word": "swoosh",
+          "spoken": "swoosh",
+          "s": 86.083,
+          "e": 86.657
+        },
+        {
+          "word": "past",
+          "spoken": "past",
+          "s": 86.657,
+          "e": 87.039
+        },
+        {
+          "word": "rusty-red",
+          "spoken": "rusty-red",
+          "s": 87.039,
+          "e": 87.804
+        },
+        {
+          "word": "Mars,",
+          "spoken": "Mars,",
+          "s": 87.804,
+          "e": 88.187
+        },
+        {
+          "word": "where",
+          "spoken": "where",
+          "s": 88.187,
+          "e": 88.665
+        },
+        {
+          "word": "tall",
+          "spoken": "tall",
+          "s": 88.665,
+          "e": 89.047
+        },
+        {
+          "word": "red",
+          "spoken": "red",
+          "s": 89.047,
+          "e": 89.334
+        },
+        {
+          "word": "mountains",
+          "spoken": "mountains",
+          "s": 89.334,
+          "e": 90.195
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 90.195,
+          "e": 90.482
+        },
+        {
+          "word": "swirling",
+          "spoken": "swirling",
+          "s": 90.482,
+          "e": 91.247
+        },
+        {
+          "word": "orange",
+          "spoken": "orange",
+          "s": 91.247,
+          "e": 91.821
+        },
+        {
+          "word": "dust",
+          "spoken": "dust",
+          "s": 91.821,
+          "e": 92.203
+        },
+        {
+          "word": "clouds",
+          "spoken": "clouds",
+          "s": 92.203,
+          "e": 92.777
+        },
+        {
+          "word": "glow",
+          "spoken": "glow",
+          "s": 92.777,
+          "e": 93.159
+        },
+        {
+          "word": "warmly",
+          "spoken": "warmly",
+          "s": 93.159,
+          "e": 93.733
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 93.733,
+          "e": 94.116
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 94.116,
+          "e": 94.307
+        },
+        {
+          "word": "cozy",
+          "spoken": "cozy",
+          "s": 94.307,
+          "e": 94.689
+        },
+        {
+          "word": "campfire",
+          "spoken": "campfire",
+          "s": 94.689,
+          "e": 95.454
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 95.454,
+          "e": 95.646
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 95.646,
+          "e": 95.932
+        },
+        {
+          "word": "dark.",
+          "spoken": "dark.",
+          "s": 95.932,
+          "e": 96.315
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "We keep cruising farther and farther from the Sun, past floating space rocks tumbling slowly like sleepy potatoes. Wait—do you see something glowing up ahead?",
+      "spoken": "We keep cruising farther and farther from the Sun, past floating space rocks tumbling slowly like sleepy potatoes. Wait—do you see something glowing up ahead?",
+      "s": 96.395,
+      "e": 106.995,
+      "words": [
+        {
+          "word": "We",
+          "spoken": "We",
+          "s": 96.395,
+          "e": 96.558
+        },
+        {
+          "word": "keep",
+          "spoken": "keep",
+          "s": 96.558,
+          "e": 96.884
+        },
+        {
+          "word": "cruising",
+          "spoken": "cruising",
+          "s": 96.884,
+          "e": 97.537
+        },
+        {
+          "word": "farther",
+          "spoken": "farther",
+          "s": 97.537,
+          "e": 98.107
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 98.107,
+          "e": 98.352
+        },
+        {
+          "word": "farther",
+          "spoken": "farther",
+          "s": 98.352,
+          "e": 98.923
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 98.923,
+          "e": 99.249
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 99.249,
+          "e": 99.493
+        },
+        {
+          "word": "Sun,",
+          "spoken": "Sun,",
+          "s": 99.493,
+          "e": 99.738
+        },
+        {
+          "word": "past",
+          "spoken": "past",
+          "s": 99.738,
+          "e": 100.064
+        },
+        {
+          "word": "floating",
+          "spoken": "floating",
+          "s": 100.064,
+          "e": 100.717
+        },
+        {
+          "word": "space",
+          "spoken": "space",
+          "s": 100.717,
+          "e": 101.124
+        },
+        {
+          "word": "rocks",
+          "spoken": "rocks",
+          "s": 101.124,
+          "e": 101.532
+        },
+        {
+          "word": "tumbling",
+          "spoken": "tumbling",
+          "s": 101.532,
+          "e": 102.184
+        },
+        {
+          "word": "slowly",
+          "spoken": "slowly",
+          "s": 102.184,
+          "e": 102.673
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 102.673,
+          "e": 103
+        },
+        {
+          "word": "sleepy",
+          "spoken": "sleepy",
+          "s": 103,
+          "e": 103.489
+        },
+        {
+          "word": "potatoes.",
+          "spoken": "potatoes.",
+          "s": 103.489,
+          "e": 104.141
+        },
+        {
+          "word": "Wait—do",
+          "spoken": "Wait—do",
+          "s": 104.141,
+          "e": 104.63
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 104.63,
+          "e": 104.875
+        },
+        {
+          "word": "see",
+          "spoken": "see",
+          "s": 104.875,
+          "e": 105.12
+        },
+        {
+          "word": "something",
+          "spoken": "something",
+          "s": 105.12,
+          "e": 105.853
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 105.853,
+          "e": 106.424
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 106.424,
+          "e": 106.587
+        },
+        {
+          "word": "ahead?",
+          "spoken": "ahead?",
+          "s": 106.587,
+          "e": 106.995
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Ooh, look! Shining bright against the starry sky is Saturn, the [sixth|6th] planet from the Sun, wearing the biggest, prettiest golden halo you have ever seen!",
+      "spoken": "Ooh, look! Shining bright against the starry sky is Saturn, the sixth planet from the Sun, wearing the biggest, prettiest golden halo you have ever seen!",
+      "s": 107.175,
+      "e": 117.15,
+      "words": [
+        {
+          "word": "Ooh,",
+          "spoken": "Ooh,",
+          "s": 107.175,
+          "e": 107.42
+        },
+        {
+          "word": "look!",
+          "spoken": "look!",
+          "s": 107.42,
+          "e": 107.747
+        },
+        {
+          "word": "Shining",
+          "spoken": "Shining",
+          "s": 107.747,
+          "e": 108.32
+        },
+        {
+          "word": "bright",
+          "spoken": "bright",
+          "s": 108.32,
+          "e": 108.81
+        },
+        {
+          "word": "against",
+          "spoken": "against",
+          "s": 108.81,
+          "e": 109.383
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 109.383,
+          "e": 109.628
+        },
+        {
+          "word": "starry",
+          "spoken": "starry",
+          "s": 109.628,
+          "e": 110.118
+        },
+        {
+          "word": "sky",
+          "spoken": "sky",
+          "s": 110.118,
+          "e": 110.364
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 110.364,
+          "e": 110.527
+        },
+        {
+          "word": "Saturn,",
+          "spoken": "Saturn,",
+          "s": 110.527,
+          "e": 111.018
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 111.018,
+          "e": 111.263
+        },
+        {
+          "word": "6th",
+          "spoken": "sixth",
+          "s": 111.263,
+          "e": 111.672
+        },
+        {
+          "word": "planet",
+          "spoken": "planet",
+          "s": 111.672,
+          "e": 112.163
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 112.163,
+          "e": 112.49
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 112.49,
+          "e": 112.735
+        },
+        {
+          "word": "Sun,",
+          "spoken": "Sun,",
+          "s": 112.735,
+          "e": 112.98
+        },
+        {
+          "word": "wearing",
+          "spoken": "wearing",
+          "s": 112.98,
+          "e": 113.552
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 113.552,
+          "e": 113.798
+        },
+        {
+          "word": "biggest,",
+          "spoken": "biggest,",
+          "s": 113.798,
+          "e": 114.37
+        },
+        {
+          "word": "prettiest",
+          "spoken": "prettiest",
+          "s": 114.37,
+          "e": 115.106
+        },
+        {
+          "word": "golden",
+          "spoken": "golden",
+          "s": 115.106,
+          "e": 115.597
+        },
+        {
+          "word": "halo",
+          "spoken": "halo",
+          "s": 115.597,
+          "e": 115.924
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 115.924,
+          "e": 116.169
+        },
+        {
+          "word": "have",
+          "spoken": "have",
+          "s": 116.169,
+          "e": 116.496
+        },
+        {
+          "word": "ever",
+          "spoken": "ever",
+          "s": 116.496,
+          "e": 116.823
+        },
+        {
+          "word": "seen!",
+          "spoken": "seen!",
+          "s": 116.823,
+          "e": 117.15
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "From far away, Saturn looks like a smooth butterscotch marble wearing giant golden hula-hoops. Those rings look so solid, you might think we could land on them!",
+      "spoken": "From far away, Saturn looks like a smooth butterscotch marble wearing giant golden hula-hoops. Those rings look so solid, you might think we could land on them!",
+      "s": 117.33,
+      "e": 128.305,
+      "words": [
+        {
+          "word": "From",
+          "spoken": "From",
+          "s": 117.33,
+          "e": 117.668
+        },
+        {
+          "word": "far",
+          "spoken": "far",
+          "s": 117.668,
+          "e": 117.921
+        },
+        {
+          "word": "away,",
+          "spoken": "away,",
+          "s": 117.921,
+          "e": 118.259
+        },
+        {
+          "word": "Saturn",
+          "spoken": "Saturn",
+          "s": 118.259,
+          "e": 118.765
+        },
+        {
+          "word": "looks",
+          "spoken": "looks",
+          "s": 118.765,
+          "e": 119.187
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 119.187,
+          "e": 119.525
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 119.525,
+          "e": 119.694
+        },
+        {
+          "word": "smooth",
+          "spoken": "smooth",
+          "s": 119.694,
+          "e": 120.2
+        },
+        {
+          "word": "butterscotch",
+          "spoken": "butterscotch",
+          "s": 120.2,
+          "e": 121.213
+        },
+        {
+          "word": "marble",
+          "spoken": "marble",
+          "s": 121.213,
+          "e": 121.72
+        },
+        {
+          "word": "wearing",
+          "spoken": "wearing",
+          "s": 121.72,
+          "e": 122.311
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 122.311,
+          "e": 122.733
+        },
+        {
+          "word": "golden",
+          "spoken": "golden",
+          "s": 122.733,
+          "e": 123.24
+        },
+        {
+          "word": "hula-hoops.",
+          "spoken": "hula-hoops.",
+          "s": 123.24,
+          "e": 123.999
+        },
+        {
+          "word": "Those",
+          "spoken": "Those",
+          "s": 123.999,
+          "e": 124.422
+        },
+        {
+          "word": "rings",
+          "spoken": "rings",
+          "s": 124.422,
+          "e": 124.844
+        },
+        {
+          "word": "look",
+          "spoken": "look",
+          "s": 124.844,
+          "e": 125.181
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 125.181,
+          "e": 125.35
+        },
+        {
+          "word": "solid,",
+          "spoken": "solid,",
+          "s": 125.35,
+          "e": 125.772
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 125.772,
+          "e": 126.026
+        },
+        {
+          "word": "might",
+          "spoken": "might",
+          "s": 126.026,
+          "e": 126.448
+        },
+        {
+          "word": "think",
+          "spoken": "think",
+          "s": 126.448,
+          "e": 126.87
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 126.87,
+          "e": 127.039
+        },
+        {
+          "word": "could",
+          "spoken": "could",
+          "s": 127.039,
+          "e": 127.461
+        },
+        {
+          "word": "land",
+          "spoken": "land",
+          "s": 127.461,
+          "e": 127.798
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 127.798,
+          "e": 127.967
+        },
+        {
+          "word": "them!",
+          "spoken": "them!",
+          "s": 127.967,
+          "e": 128.305
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "Do you think those shiny rings are made of solid gold, or smooth yellow plastic? Let's steer our acorn star-bubble closer and find out with our own eyes!",
+      "spoken": "Do you think those shiny rings are made of solid gold, or smooth yellow plastic? Let's steer our acorn star-bubble closer and find out with our own eyes!",
+      "s": 128.485,
+      "e": 139.235,
+      "words": [
+        {
+          "word": "Do",
+          "spoken": "Do",
+          "s": 128.485,
+          "e": 128.663
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 128.663,
+          "e": 128.929
+        },
+        {
+          "word": "think",
+          "spoken": "think",
+          "s": 128.929,
+          "e": 129.373
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 129.373,
+          "e": 129.818
+        },
+        {
+          "word": "shiny",
+          "spoken": "shiny",
+          "s": 129.818,
+          "e": 130.262
+        },
+        {
+          "word": "rings",
+          "spoken": "rings",
+          "s": 130.262,
+          "e": 130.706
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 130.706,
+          "e": 130.973
+        },
+        {
+          "word": "made",
+          "spoken": "made",
+          "s": 130.973,
+          "e": 131.328
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 131.328,
+          "e": 131.506
+        },
+        {
+          "word": "solid",
+          "spoken": "solid",
+          "s": 131.506,
+          "e": 131.95
+        },
+        {
+          "word": "gold,",
+          "spoken": "gold,",
+          "s": 131.95,
+          "e": 132.305
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 132.305,
+          "e": 132.483
+        },
+        {
+          "word": "smooth",
+          "spoken": "smooth",
+          "s": 132.483,
+          "e": 133.016
+        },
+        {
+          "word": "yellow",
+          "spoken": "yellow",
+          "s": 133.016,
+          "e": 133.549
+        },
+        {
+          "word": "plastic?",
+          "spoken": "plastic?",
+          "s": 133.549,
+          "e": 134.171
+        },
+        {
+          "word": "Let's",
+          "spoken": "Let's",
+          "s": 134.171,
+          "e": 134.526
+        },
+        {
+          "word": "steer",
+          "spoken": "steer",
+          "s": 134.526,
+          "e": 134.971
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 134.971,
+          "e": 135.237
+        },
+        {
+          "word": "acorn",
+          "spoken": "acorn",
+          "s": 135.237,
+          "e": 135.681
+        },
+        {
+          "word": "star-bubble",
+          "spoken": "star-bubble",
+          "s": 135.681,
+          "e": 136.57
+        },
+        {
+          "word": "closer",
+          "spoken": "closer",
+          "s": 136.57,
+          "e": 137.103
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 137.103,
+          "e": 137.369
+        },
+        {
+          "word": "find",
+          "spoken": "find",
+          "s": 137.369,
+          "e": 137.725
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 137.725,
+          "e": 137.991
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 137.991,
+          "e": 138.347
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 138.347,
+          "e": 138.613
+        },
+        {
+          "word": "own",
+          "spoken": "own",
+          "s": 138.613,
+          "e": 138.88
+        },
+        {
+          "word": "eyes!",
+          "spoken": "eyes!",
+          "s": 138.88,
+          "e": 139.235
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "Hum, hum, hum! As we glide nearer, the giant rings stretch out wider and wider like a shimmering highway made of starlight, stretching across the whole window.",
+      "spoken": "Hum, hum, hum! As we glide nearer, the giant rings stretch out wider and wider like a shimmering highway made of starlight, stretching across the whole window.",
+      "s": 139.415,
+      "e": 150.54,
+      "words": [
+        {
+          "word": "Hum,",
+          "spoken": "Hum,",
+          "s": 139.415,
+          "e": 139.676
+        },
+        {
+          "word": "hum,",
+          "spoken": "hum,",
+          "s": 139.676,
+          "e": 139.936
+        },
+        {
+          "word": "hum!",
+          "spoken": "hum!",
+          "s": 139.936,
+          "e": 140.197
+        },
+        {
+          "word": "As",
+          "spoken": "As",
+          "s": 140.197,
+          "e": 140.371
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 140.371,
+          "e": 140.545
+        },
+        {
+          "word": "glide",
+          "spoken": "glide",
+          "s": 140.545,
+          "e": 140.979
+        },
+        {
+          "word": "nearer,",
+          "spoken": "nearer,",
+          "s": 140.979,
+          "e": 141.501
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 141.501,
+          "e": 141.762
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 141.762,
+          "e": 142.196
+        },
+        {
+          "word": "rings",
+          "spoken": "rings",
+          "s": 142.196,
+          "e": 142.631
+        },
+        {
+          "word": "stretch",
+          "spoken": "stretch",
+          "s": 142.631,
+          "e": 143.239
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 143.239,
+          "e": 143.5
+        },
+        {
+          "word": "wider",
+          "spoken": "wider",
+          "s": 143.5,
+          "e": 143.935
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 143.935,
+          "e": 144.195
+        },
+        {
+          "word": "wider",
+          "spoken": "wider",
+          "s": 144.195,
+          "e": 144.63
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 144.63,
+          "e": 144.977
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 144.977,
+          "e": 145.151
+        },
+        {
+          "word": "shimmering",
+          "spoken": "shimmering",
+          "s": 145.151,
+          "e": 146.02
+        },
+        {
+          "word": "highway",
+          "spoken": "highway",
+          "s": 146.02,
+          "e": 146.629
+        },
+        {
+          "word": "made",
+          "spoken": "made",
+          "s": 146.629,
+          "e": 146.977
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 146.977,
+          "e": 147.15
+        },
+        {
+          "word": "starlight,",
+          "spoken": "starlight,",
+          "s": 147.15,
+          "e": 147.933
+        },
+        {
+          "word": "stretching",
+          "spoken": "stretching",
+          "s": 147.933,
+          "e": 148.802
+        },
+        {
+          "word": "across",
+          "spoken": "across",
+          "s": 148.802,
+          "e": 149.323
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 149.323,
+          "e": 149.584
+        },
+        {
+          "word": "whole",
+          "spoken": "whole",
+          "s": 149.584,
+          "e": 150.019
+        },
+        {
+          "word": "window.",
+          "spoken": "window.",
+          "s": 150.019,
+          "e": 150.54
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "Hold onto your explorer hats! Sprouty is steering our glowing bubble right toward the edge of the rings, and something surprising is starting to happen up close.",
+      "spoken": "Hold onto your explorer hats! Sprouty is steering our glowing bubble right toward the edge of the rings, and something surprising is starting to happen up close.",
+      "s": 150.62,
+      "e": 160.67,
+      "words": [
+        {
+          "word": "Hold",
+          "spoken": "Hold",
+          "s": 150.62,
+          "e": 150.925
+        },
+        {
+          "word": "onto",
+          "spoken": "onto",
+          "s": 150.925,
+          "e": 151.229
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 151.229,
+          "e": 151.534
+        },
+        {
+          "word": "explorer",
+          "spoken": "explorer",
+          "s": 151.534,
+          "e": 152.143
+        },
+        {
+          "word": "hats!",
+          "spoken": "hats!",
+          "s": 152.143,
+          "e": 152.447
+        },
+        {
+          "word": "Sprouty",
+          "spoken": "Sprouty",
+          "s": 152.447,
+          "e": 152.98
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 152.98,
+          "e": 153.133
+        },
+        {
+          "word": "steering",
+          "spoken": "steering",
+          "s": 153.133,
+          "e": 153.742
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 153.742,
+          "e": 153.97
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 153.97,
+          "e": 154.503
+        },
+        {
+          "word": "bubble",
+          "spoken": "bubble",
+          "s": 154.503,
+          "e": 154.96
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 154.96,
+          "e": 155.34
+        },
+        {
+          "word": "toward",
+          "spoken": "toward",
+          "s": 155.34,
+          "e": 155.797
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 155.797,
+          "e": 156.026
+        },
+        {
+          "word": "edge",
+          "spoken": "edge",
+          "s": 156.026,
+          "e": 156.33
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 156.33,
+          "e": 156.483
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 156.483,
+          "e": 156.711
+        },
+        {
+          "word": "rings,",
+          "spoken": "rings,",
+          "s": 156.711,
+          "e": 157.092
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 157.092,
+          "e": 157.32
+        },
+        {
+          "word": "something",
+          "spoken": "something",
+          "s": 157.32,
+          "e": 158.005
+        },
+        {
+          "word": "surprising",
+          "spoken": "surprising",
+          "s": 158.005,
+          "e": 158.767
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 158.767,
+          "e": 158.919
+        },
+        {
+          "word": "starting",
+          "spoken": "starting",
+          "s": 158.919,
+          "e": 159.528
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 159.528,
+          "e": 159.68
+        },
+        {
+          "word": "happen",
+          "spoken": "happen",
+          "s": 159.68,
+          "e": 160.137
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 160.137,
+          "e": 160.289
+        },
+        {
+          "word": "close.",
+          "spoken": "close.",
+          "s": 160.289,
+          "e": 160.67
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "Wait a second! The smooth golden hula-hoop is breaking apart into millions and billions of tiny, sparkly pieces! Look at them twinkling like spilled diamonds everywhere!",
+      "spoken": "Wait a second! The smooth golden hula-hoop is breaking apart into millions and billions of tiny, sparkly pieces! Look at them twinkling like spilled diamonds everywhere!",
+      "s": 160.85,
+      "e": 172.475,
+      "words": [
+        {
+          "word": "Wait",
+          "spoken": "Wait",
+          "s": 160.85,
+          "e": 161.182
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 161.182,
+          "e": 161.348
+        },
+        {
+          "word": "second!",
+          "spoken": "second!",
+          "s": 161.348,
+          "e": 161.846
+        },
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 161.846,
+          "e": 162.096
+        },
+        {
+          "word": "smooth",
+          "spoken": "smooth",
+          "s": 162.096,
+          "e": 162.594
+        },
+        {
+          "word": "golden",
+          "spoken": "golden",
+          "s": 162.594,
+          "e": 163.092
+        },
+        {
+          "word": "hula-hoop",
+          "spoken": "hula-hoop",
+          "s": 163.092,
+          "e": 163.756
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 163.756,
+          "e": 163.922
+        },
+        {
+          "word": "breaking",
+          "spoken": "breaking",
+          "s": 163.922,
+          "e": 164.587
+        },
+        {
+          "word": "apart",
+          "spoken": "apart",
+          "s": 164.587,
+          "e": 165.002
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 165.002,
+          "e": 165.334
+        },
+        {
+          "word": "millions",
+          "spoken": "millions",
+          "s": 165.334,
+          "e": 165.998
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 165.998,
+          "e": 166.247
+        },
+        {
+          "word": "billions",
+          "spoken": "billions",
+          "s": 166.247,
+          "e": 166.912
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 166.912,
+          "e": 167.078
+        },
+        {
+          "word": "tiny,",
+          "spoken": "tiny,",
+          "s": 167.078,
+          "e": 167.41
+        },
+        {
+          "word": "sparkly",
+          "spoken": "sparkly",
+          "s": 167.41,
+          "e": 167.991
+        },
+        {
+          "word": "pieces!",
+          "spoken": "pieces!",
+          "s": 167.991,
+          "e": 168.489
+        },
+        {
+          "word": "Look",
+          "spoken": "Look",
+          "s": 168.489,
+          "e": 168.821
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 168.821,
+          "e": 168.988
+        },
+        {
+          "word": "them",
+          "spoken": "them",
+          "s": 168.988,
+          "e": 169.32
+        },
+        {
+          "word": "twinkling",
+          "spoken": "twinkling",
+          "s": 169.32,
+          "e": 170.067
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 170.067,
+          "e": 170.399
+        },
+        {
+          "word": "spilled",
+          "spoken": "spilled",
+          "s": 170.399,
+          "e": 170.98
+        },
+        {
+          "word": "diamonds",
+          "spoken": "diamonds",
+          "s": 170.98,
+          "e": 171.645
+        },
+        {
+          "word": "everywhere!",
+          "spoken": "everywhere!",
+          "s": 171.645,
+          "e": 172.475
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "Tinkle, clink, shimmer! We are flying right inside Saturn's rings, and they are not solid at all. They are actually billions of floating ice cubes and space snowballs!",
+      "spoken": "Tinkle, clink, shimmer! We are flying right inside Saturn's rings, and they are not solid at all. They are actually billions of floating ice cubes and space snowballs!",
+      "s": 172.655,
+      "e": 183.755,
+      "words": [
+        {
+          "word": "Tinkle,",
+          "spoken": "Tinkle,",
+          "s": 172.655,
+          "e": 173.156
+        },
+        {
+          "word": "clink,",
+          "spoken": "clink,",
+          "s": 173.156,
+          "e": 173.573
+        },
+        {
+          "word": "shimmer!",
+          "spoken": "shimmer!",
+          "s": 173.573,
+          "e": 174.157
+        },
+        {
+          "word": "We",
+          "spoken": "We",
+          "s": 174.157,
+          "e": 174.324
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 174.324,
+          "e": 174.575
+        },
+        {
+          "word": "flying",
+          "spoken": "flying",
+          "s": 174.575,
+          "e": 175.075
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 175.075,
+          "e": 175.493
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 175.493,
+          "e": 175.993
+        },
+        {
+          "word": "Saturn's",
+          "spoken": "Saturn's",
+          "s": 175.993,
+          "e": 176.578
+        },
+        {
+          "word": "rings,",
+          "spoken": "rings,",
+          "s": 176.578,
+          "e": 176.995
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 176.995,
+          "e": 177.245
+        },
+        {
+          "word": "they",
+          "spoken": "they",
+          "s": 177.245,
+          "e": 177.579
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 177.579,
+          "e": 177.829
+        },
+        {
+          "word": "not",
+          "spoken": "not",
+          "s": 177.829,
+          "e": 178.08
+        },
+        {
+          "word": "solid",
+          "spoken": "solid",
+          "s": 178.08,
+          "e": 178.497
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 178.497,
+          "e": 178.664
+        },
+        {
+          "word": "all.",
+          "spoken": "all.",
+          "s": 178.664,
+          "e": 178.914
+        },
+        {
+          "word": "They",
+          "spoken": "They",
+          "s": 178.914,
+          "e": 179.248
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 179.248,
+          "e": 179.499
+        },
+        {
+          "word": "actually",
+          "spoken": "actually",
+          "s": 179.499,
+          "e": 180.166
+        },
+        {
+          "word": "billions",
+          "spoken": "billions",
+          "s": 180.166,
+          "e": 180.834
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 180.834,
+          "e": 181.001
+        },
+        {
+          "word": "floating",
+          "spoken": "floating",
+          "s": 181.001,
+          "e": 181.669
+        },
+        {
+          "word": "ice",
+          "spoken": "ice",
+          "s": 181.669,
+          "e": 181.919
+        },
+        {
+          "word": "cubes",
+          "spoken": "cubes",
+          "s": 181.919,
+          "e": 182.336
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 182.336,
+          "e": 182.587
+        },
+        {
+          "word": "space",
+          "spoken": "space",
+          "s": 182.587,
+          "e": 183.004
+        },
+        {
+          "word": "snowballs!",
+          "spoken": "snowballs!",
+          "s": 183.004,
+          "e": 183.755
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "Some of these space snowballs are tiny as grains of sugar on a cookie. Others are chunky ice boulders as big as your house or a school bus!",
+      "spoken": "Some of these space snowballs are tiny as grains of sugar on a cookie. Others are chunky ice boulders as big as your house or a school bus!",
+      "s": 183.935,
+      "e": 193.435,
+      "words": [
+        {
+          "word": "Some",
+          "spoken": "Some",
+          "s": 183.935,
+          "e": 184.274
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 184.274,
+          "e": 184.444
+        },
+        {
+          "word": "these",
+          "spoken": "these",
+          "s": 184.444,
+          "e": 184.868
+        },
+        {
+          "word": "space",
+          "spoken": "space",
+          "s": 184.868,
+          "e": 185.292
+        },
+        {
+          "word": "snowballs",
+          "spoken": "snowballs",
+          "s": 185.292,
+          "e": 186.056
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 186.056,
+          "e": 186.31
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 186.31,
+          "e": 186.649
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 186.649,
+          "e": 186.819
+        },
+        {
+          "word": "grains",
+          "spoken": "grains",
+          "s": 186.819,
+          "e": 187.328
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 187.328,
+          "e": 187.498
+        },
+        {
+          "word": "sugar",
+          "spoken": "sugar",
+          "s": 187.498,
+          "e": 187.922
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 187.922,
+          "e": 188.091
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 188.091,
+          "e": 188.261
+        },
+        {
+          "word": "cookie.",
+          "spoken": "cookie.",
+          "s": 188.261,
+          "e": 188.77
+        },
+        {
+          "word": "Others",
+          "spoken": "Others",
+          "s": 188.77,
+          "e": 189.279
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 189.279,
+          "e": 189.533
+        },
+        {
+          "word": "chunky",
+          "spoken": "chunky",
+          "s": 189.533,
+          "e": 190.042
+        },
+        {
+          "word": "ice",
+          "spoken": "ice",
+          "s": 190.042,
+          "e": 190.297
+        },
+        {
+          "word": "boulders",
+          "spoken": "boulders",
+          "s": 190.297,
+          "e": 190.975
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 190.975,
+          "e": 191.145
+        },
+        {
+          "word": "big",
+          "spoken": "big",
+          "s": 191.145,
+          "e": 191.399
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 191.399,
+          "e": 191.569
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 191.569,
+          "e": 191.908
+        },
+        {
+          "word": "house",
+          "spoken": "house",
+          "s": 191.908,
+          "e": 192.332
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 192.332,
+          "e": 192.502
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 192.502,
+          "e": 192.672
+        },
+        {
+          "word": "school",
+          "spoken": "school",
+          "s": 192.672,
+          "e": 193.181
+        },
+        {
+          "word": "bus!",
+          "spoken": "bus!",
+          "s": 193.181,
+          "e": 193.435
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "Tap, tap, boing! A fluffy snowball gently bounces off our glowing star-bubble without making a scratch, then spins away in a slow, graceful dance around golden Saturn.",
+      "spoken": "Tap, tap, boing! A fluffy snowball gently bounces off our glowing star-bubble without making a scratch, then spins away in a slow, graceful dance around golden Saturn.",
+      "s": 193.615,
+      "e": 205.415,
+      "words": [
+        {
+          "word": "Tap,",
+          "spoken": "Tap,",
+          "s": 193.615,
+          "e": 193.873
+        },
+        {
+          "word": "tap,",
+          "spoken": "tap,",
+          "s": 193.873,
+          "e": 194.132
+        },
+        {
+          "word": "boing!",
+          "spoken": "boing!",
+          "s": 194.132,
+          "e": 194.562
+        },
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 194.562,
+          "e": 194.735
+        },
+        {
+          "word": "fluffy",
+          "spoken": "fluffy",
+          "s": 194.735,
+          "e": 195.251
+        },
+        {
+          "word": "snowball",
+          "spoken": "snowball",
+          "s": 195.251,
+          "e": 195.941
+        },
+        {
+          "word": "gently",
+          "spoken": "gently",
+          "s": 195.941,
+          "e": 196.457
+        },
+        {
+          "word": "bounces",
+          "spoken": "bounces",
+          "s": 196.457,
+          "e": 197.06
+        },
+        {
+          "word": "off",
+          "spoken": "off",
+          "s": 197.06,
+          "e": 197.319
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 197.319,
+          "e": 197.577
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 197.577,
+          "e": 198.18
+        },
+        {
+          "word": "star-bubble",
+          "spoken": "star-bubble",
+          "s": 198.18,
+          "e": 199.041
+        },
+        {
+          "word": "without",
+          "spoken": "without",
+          "s": 199.041,
+          "e": 199.644
+        },
+        {
+          "word": "making",
+          "spoken": "making",
+          "s": 199.644,
+          "e": 200.161
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 200.161,
+          "e": 200.333
+        },
+        {
+          "word": "scratch,",
+          "spoken": "scratch,",
+          "s": 200.333,
+          "e": 200.936
+        },
+        {
+          "word": "then",
+          "spoken": "then",
+          "s": 200.936,
+          "e": 201.281
+        },
+        {
+          "word": "spins",
+          "spoken": "spins",
+          "s": 201.281,
+          "e": 201.711
+        },
+        {
+          "word": "away",
+          "spoken": "away",
+          "s": 201.711,
+          "e": 202.056
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 202.056,
+          "e": 202.228
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 202.228,
+          "e": 202.4
+        },
+        {
+          "word": "slow,",
+          "spoken": "slow,",
+          "s": 202.4,
+          "e": 202.745
+        },
+        {
+          "word": "graceful",
+          "spoken": "graceful",
+          "s": 202.745,
+          "e": 203.434
+        },
+        {
+          "word": "dance",
+          "spoken": "dance",
+          "s": 203.434,
+          "e": 203.865
+        },
+        {
+          "word": "around",
+          "spoken": "around",
+          "s": 203.865,
+          "e": 204.381
+        },
+        {
+          "word": "golden",
+          "spoken": "golden",
+          "s": 204.381,
+          "e": 204.898
+        },
+        {
+          "word": "Saturn.",
+          "spoken": "Saturn.",
+          "s": 204.898,
+          "e": 205.415
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "Isn't that magical? Every single ice crystal and rocky snowball orbits around Saturn together like a giant, twinkling merry-go-round that never, ever gets tired of spinning!",
+      "spoken": "Isn't that magical? Every single ice crystal and rocky snowball orbits around Saturn together like a giant, twinkling merry-go-round that never, ever gets tired of spinning!",
+      "s": 205.495,
+      "e": 217.57,
+      "words": [
+        {
+          "word": "Isn't",
+          "spoken": "Isn't",
+          "s": 205.495,
+          "e": 205.835
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 205.835,
+          "e": 206.175
+        },
+        {
+          "word": "magical?",
+          "spoken": "magical?",
+          "s": 206.175,
+          "e": 206.771
+        },
+        {
+          "word": "Every",
+          "spoken": "Every",
+          "s": 206.771,
+          "e": 207.196
+        },
+        {
+          "word": "single",
+          "spoken": "single",
+          "s": 207.196,
+          "e": 207.706
+        },
+        {
+          "word": "ice",
+          "spoken": "ice",
+          "s": 207.706,
+          "e": 207.961
+        },
+        {
+          "word": "crystal",
+          "spoken": "crystal",
+          "s": 207.961,
+          "e": 208.556
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 208.556,
+          "e": 208.811
+        },
+        {
+          "word": "rocky",
+          "spoken": "rocky",
+          "s": 208.811,
+          "e": 209.237
+        },
+        {
+          "word": "snowball",
+          "spoken": "snowball",
+          "s": 209.237,
+          "e": 209.917
+        },
+        {
+          "word": "orbits",
+          "spoken": "orbits",
+          "s": 209.917,
+          "e": 210.427
+        },
+        {
+          "word": "around",
+          "spoken": "around",
+          "s": 210.427,
+          "e": 210.937
+        },
+        {
+          "word": "Saturn",
+          "spoken": "Saturn",
+          "s": 210.937,
+          "e": 211.447
+        },
+        {
+          "word": "together",
+          "spoken": "together",
+          "s": 211.447,
+          "e": 212.128
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 212.128,
+          "e": 212.468
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 212.468,
+          "e": 212.638
+        },
+        {
+          "word": "giant,",
+          "spoken": "giant,",
+          "s": 212.638,
+          "e": 213.063
+        },
+        {
+          "word": "twinkling",
+          "spoken": "twinkling",
+          "s": 213.063,
+          "e": 213.828
+        },
+        {
+          "word": "merry-go-round",
+          "spoken": "merry-go-round",
+          "s": 213.828,
+          "e": 214.849
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 214.849,
+          "e": 215.189
+        },
+        {
+          "word": "never,",
+          "spoken": "never,",
+          "s": 215.189,
+          "e": 215.614
+        },
+        {
+          "word": "ever",
+          "spoken": "ever",
+          "s": 215.614,
+          "e": 215.954
+        },
+        {
+          "word": "gets",
+          "spoken": "gets",
+          "s": 215.954,
+          "e": 216.294
+        },
+        {
+          "word": "tired",
+          "spoken": "tired",
+          "s": 216.294,
+          "e": 216.72
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 216.72,
+          "e": 216.89
+        },
+        {
+          "word": "spinning!",
+          "spoken": "spinning!",
+          "s": 216.89,
+          "e": 217.57
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "Now that we unlocked Secret Number One, let's cruise just outside the rings to meet some of Saturn's amazing moons. Did you know Saturn has over a hundred moons?",
+      "spoken": "Now that we unlocked Secret Number One, let's cruise just outside the rings to meet some of Saturn's amazing moons. Did you know Saturn has over a hundred moons?",
+      "s": 217.75,
+      "e": 228.375,
+      "words": [
+        {
+          "word": "Now",
+          "spoken": "Now",
+          "s": 217.75,
+          "e": 217.997
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 217.997,
+          "e": 218.327
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 218.327,
+          "e": 218.491
+        },
+        {
+          "word": "unlocked",
+          "spoken": "unlocked",
+          "s": 218.491,
+          "e": 219.15
+        },
+        {
+          "word": "Secret",
+          "spoken": "Secret",
+          "s": 219.15,
+          "e": 219.644
+        },
+        {
+          "word": "Number",
+          "spoken": "Number",
+          "s": 219.644,
+          "e": 220.139
+        },
+        {
+          "word": "One,",
+          "spoken": "One,",
+          "s": 220.139,
+          "e": 220.386
+        },
+        {
+          "word": "let's",
+          "spoken": "let's",
+          "s": 220.386,
+          "e": 220.715
+        },
+        {
+          "word": "cruise",
+          "spoken": "cruise",
+          "s": 220.715,
+          "e": 221.209
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 221.209,
+          "e": 221.539
+        },
+        {
+          "word": "outside",
+          "spoken": "outside",
+          "s": 221.539,
+          "e": 222.115
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 222.115,
+          "e": 222.362
+        },
+        {
+          "word": "rings",
+          "spoken": "rings",
+          "s": 222.362,
+          "e": 222.774
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 222.774,
+          "e": 222.939
+        },
+        {
+          "word": "meet",
+          "spoken": "meet",
+          "s": 222.939,
+          "e": 223.268
+        },
+        {
+          "word": "some",
+          "spoken": "some",
+          "s": 223.268,
+          "e": 223.598
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 223.598,
+          "e": 223.763
+        },
+        {
+          "word": "Saturn's",
+          "spoken": "Saturn's",
+          "s": 223.763,
+          "e": 224.339
+        },
+        {
+          "word": "amazing",
+          "spoken": "amazing",
+          "s": 224.339,
+          "e": 224.916
+        },
+        {
+          "word": "moons.",
+          "spoken": "moons.",
+          "s": 224.916,
+          "e": 225.328
+        },
+        {
+          "word": "Did",
+          "spoken": "Did",
+          "s": 225.328,
+          "e": 225.575
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 225.575,
+          "e": 225.822
+        },
+        {
+          "word": "know",
+          "spoken": "know",
+          "s": 225.822,
+          "e": 226.151
+        },
+        {
+          "word": "Saturn",
+          "spoken": "Saturn",
+          "s": 226.151,
+          "e": 226.645
+        },
+        {
+          "word": "has",
+          "spoken": "has",
+          "s": 226.645,
+          "e": 226.892
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "s": 226.892,
+          "e": 227.222
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 227.222,
+          "e": 227.387
+        },
+        {
+          "word": "hundred",
+          "spoken": "hundred",
+          "s": 227.387,
+          "e": 227.963
+        },
+        {
+          "word": "moons?",
+          "spoken": "moons?",
+          "s": 227.963,
+          "e": 228.375
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "Look over there! That bright, snowy-white moon is called Enceladus, and it is covered from top to bottom in a shiny blanket of clean, bright water ice.",
+      "spoken": "Look over there! That bright, snowy-white moon is called Enceladus, and it is covered from top to bottom in a shiny blanket of clean, bright water ice.",
+      "s": 228.555,
+      "e": 238.905,
+      "words": [
+        {
+          "word": "Look",
+          "spoken": "Look",
+          "s": 228.555,
+          "e": 228.9
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "s": 228.9,
+          "e": 229.245
+        },
+        {
+          "word": "there!",
+          "spoken": "there!",
+          "s": 229.245,
+          "e": 229.676
+        },
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 229.676,
+          "e": 230.021
+        },
+        {
+          "word": "bright,",
+          "spoken": "bright,",
+          "s": 230.021,
+          "e": 230.539
+        },
+        {
+          "word": "snowy-white",
+          "spoken": "snowy-white",
+          "s": 230.539,
+          "e": 231.401
+        },
+        {
+          "word": "moon",
+          "spoken": "moon",
+          "s": 231.401,
+          "e": 231.746
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 231.746,
+          "e": 231.919
+        },
+        {
+          "word": "called",
+          "spoken": "called",
+          "s": 231.919,
+          "e": 232.436
+        },
+        {
+          "word": "Enceladus,",
+          "spoken": "Enceladus,",
+          "s": 232.436,
+          "e": 233.213
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 233.213,
+          "e": 233.471
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 233.471,
+          "e": 233.644
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 233.644,
+          "e": 233.816
+        },
+        {
+          "word": "covered",
+          "spoken": "covered",
+          "s": 233.816,
+          "e": 234.42
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 234.42,
+          "e": 234.765
+        },
+        {
+          "word": "top",
+          "spoken": "top",
+          "s": 234.765,
+          "e": 235.024
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 235.024,
+          "e": 235.196
+        },
+        {
+          "word": "bottom",
+          "spoken": "bottom",
+          "s": 235.196,
+          "e": 235.714
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 235.714,
+          "e": 235.886
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 235.886,
+          "e": 236.059
+        },
+        {
+          "word": "shiny",
+          "spoken": "shiny",
+          "s": 236.059,
+          "e": 236.49
+        },
+        {
+          "word": "blanket",
+          "spoken": "blanket",
+          "s": 236.49,
+          "e": 237.094
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 237.094,
+          "e": 237.266
+        },
+        {
+          "word": "clean,",
+          "spoken": "clean,",
+          "s": 237.266,
+          "e": 237.698
+        },
+        {
+          "word": "bright",
+          "spoken": "bright",
+          "s": 237.698,
+          "e": 238.215
+        },
+        {
+          "word": "water",
+          "spoken": "water",
+          "s": 238.215,
+          "e": 238.646
+        },
+        {
+          "word": "ice.",
+          "spoken": "ice.",
+          "s": 238.646,
+          "e": 238.905
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "Watch closely near the bottom of Enceladus! Pssshhh! Giant sparkling geysers are shooting tall fountains of frosty water mist and tiny ice crystals straight out into space!",
+      "spoken": "Watch closely near the bottom of Enceladus! Pssshhh! Giant sparkling geysers are shooting tall fountains of frosty water mist and tiny ice crystals straight out into space!",
+      "s": 238.985,
+      "e": 252.335,
+      "words": [
+        {
+          "word": "Watch",
+          "spoken": "Watch",
+          "s": 238.985,
+          "e": 239.452
+        },
+        {
+          "word": "closely",
+          "spoken": "closely",
+          "s": 239.452,
+          "e": 240.105
+        },
+        {
+          "word": "near",
+          "spoken": "near",
+          "s": 240.105,
+          "e": 240.479
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 240.479,
+          "e": 240.759
+        },
+        {
+          "word": "bottom",
+          "spoken": "bottom",
+          "s": 240.759,
+          "e": 241.319
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 241.319,
+          "e": 241.506
+        },
+        {
+          "word": "Enceladus!",
+          "spoken": "Enceladus!",
+          "s": 241.506,
+          "e": 242.346
+        },
+        {
+          "word": "Pssshhh!",
+          "spoken": "Pssshhh!",
+          "s": 242.346,
+          "e": 242.999
+        },
+        {
+          "word": "Giant",
+          "spoken": "Giant",
+          "s": 242.999,
+          "e": 243.466
+        },
+        {
+          "word": "sparkling",
+          "spoken": "sparkling",
+          "s": 243.466,
+          "e": 244.306
+        },
+        {
+          "word": "geysers",
+          "spoken": "geysers",
+          "s": 244.306,
+          "e": 244.96
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 244.96,
+          "e": 245.24
+        },
+        {
+          "word": "shooting",
+          "spoken": "shooting",
+          "s": 245.24,
+          "e": 245.987
+        },
+        {
+          "word": "tall",
+          "spoken": "tall",
+          "s": 245.987,
+          "e": 246.36
+        },
+        {
+          "word": "fountains",
+          "spoken": "fountains",
+          "s": 246.36,
+          "e": 247.2
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 247.2,
+          "e": 247.387
+        },
+        {
+          "word": "frosty",
+          "spoken": "frosty",
+          "s": 247.387,
+          "e": 247.947
+        },
+        {
+          "word": "water",
+          "spoken": "water",
+          "s": 247.947,
+          "e": 248.414
+        },
+        {
+          "word": "mist",
+          "spoken": "mist",
+          "s": 248.414,
+          "e": 248.787
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 248.787,
+          "e": 249.068
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 249.068,
+          "e": 249.441
+        },
+        {
+          "word": "ice",
+          "spoken": "ice",
+          "s": 249.441,
+          "e": 249.721
+        },
+        {
+          "word": "crystals",
+          "spoken": "crystals",
+          "s": 249.721,
+          "e": 250.468
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 250.468,
+          "e": 251.215
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 251.215,
+          "e": 251.495
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 251.495,
+          "e": 251.868
+        },
+        {
+          "word": "space!",
+          "spoken": "space!",
+          "s": 251.868,
+          "e": 252.335
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "Those icy space fountains actually feed Saturn's outer ring, sprinkling fresh snowballs into the sky like a cosmic snow machine! Brrr—that looks chilly and super sparkly!",
+      "spoken": "Those icy space fountains actually feed Saturn's outer ring, sprinkling fresh snowballs into the sky like a cosmic snow machine! Brrr—that looks chilly and super sparkly!",
+      "s": 252.515,
+      "e": 265.09,
+      "words": [
+        {
+          "word": "Those",
+          "spoken": "Those",
+          "s": 252.515,
+          "e": 252.961
+        },
+        {
+          "word": "icy",
+          "spoken": "icy",
+          "s": 252.961,
+          "e": 253.228
+        },
+        {
+          "word": "space",
+          "spoken": "space",
+          "s": 253.228,
+          "e": 253.674
+        },
+        {
+          "word": "fountains",
+          "spoken": "fountains",
+          "s": 253.674,
+          "e": 254.477
+        },
+        {
+          "word": "actually",
+          "spoken": "actually",
+          "s": 254.477,
+          "e": 255.191
+        },
+        {
+          "word": "feed",
+          "spoken": "feed",
+          "s": 255.191,
+          "e": 255.547
+        },
+        {
+          "word": "Saturn's",
+          "spoken": "Saturn's",
+          "s": 255.547,
+          "e": 256.172
+        },
+        {
+          "word": "outer",
+          "spoken": "outer",
+          "s": 256.172,
+          "e": 256.617
+        },
+        {
+          "word": "ring,",
+          "spoken": "ring,",
+          "s": 256.617,
+          "e": 256.974
+        },
+        {
+          "word": "sprinkling",
+          "spoken": "sprinkling",
+          "s": 256.974,
+          "e": 257.866
+        },
+        {
+          "word": "fresh",
+          "spoken": "fresh",
+          "s": 257.866,
+          "e": 258.312
+        },
+        {
+          "word": "snowballs",
+          "spoken": "snowballs",
+          "s": 258.312,
+          "e": 259.115
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 259.115,
+          "e": 259.471
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 259.471,
+          "e": 259.739
+        },
+        {
+          "word": "sky",
+          "spoken": "sky",
+          "s": 259.739,
+          "e": 260.006
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 260.006,
+          "e": 260.363
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 260.363,
+          "e": 260.542
+        },
+        {
+          "word": "cosmic",
+          "spoken": "cosmic",
+          "s": 260.542,
+          "e": 261.077
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 261.077,
+          "e": 261.433
+        },
+        {
+          "word": "machine!",
+          "spoken": "machine!",
+          "s": 261.433,
+          "e": 262.058
+        },
+        {
+          "word": "Brrr—that",
+          "spoken": "Brrr—that",
+          "s": 262.058,
+          "e": 262.771
+        },
+        {
+          "word": "looks",
+          "spoken": "looks",
+          "s": 262.771,
+          "e": 263.217
+        },
+        {
+          "word": "chilly",
+          "spoken": "chilly",
+          "s": 263.217,
+          "e": 263.752
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 263.752,
+          "e": 264.02
+        },
+        {
+          "word": "super",
+          "spoken": "super",
+          "s": 264.02,
+          "e": 264.466
+        },
+        {
+          "word": "sparkly!",
+          "spoken": "sparkly!",
+          "s": 264.466,
+          "e": 265.09
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "Next door, we wave hello to Titan, Saturn's biggest moon, wrapped in thick, cozy orange-gold clouds. Titan is even bigger than the whole planet Mercury!",
+      "spoken": "Next door, we wave hello to Titan, Saturn's biggest moon, wrapped in thick, cozy orange-gold clouds. Titan is even bigger than the whole planet Mercury!",
+      "s": 265.27,
+      "e": 276.32,
+      "words": [
+        {
+          "word": "Next",
+          "spoken": "Next",
+          "s": 265.27,
+          "e": 265.638
+        },
+        {
+          "word": "door,",
+          "spoken": "door,",
+          "s": 265.638,
+          "e": 266.007
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 266.007,
+          "e": 266.191
+        },
+        {
+          "word": "wave",
+          "spoken": "wave",
+          "s": 266.191,
+          "e": 266.559
+        },
+        {
+          "word": "hello",
+          "spoken": "hello",
+          "s": 266.559,
+          "e": 267.02
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 267.02,
+          "e": 267.204
+        },
+        {
+          "word": "Titan,",
+          "spoken": "Titan,",
+          "s": 267.204,
+          "e": 267.664
+        },
+        {
+          "word": "Saturn's",
+          "spoken": "Saturn's",
+          "s": 267.664,
+          "e": 268.309
+        },
+        {
+          "word": "biggest",
+          "spoken": "biggest",
+          "s": 268.309,
+          "e": 268.953
+        },
+        {
+          "word": "moon,",
+          "spoken": "moon,",
+          "s": 268.953,
+          "e": 269.322
+        },
+        {
+          "word": "wrapped",
+          "spoken": "wrapped",
+          "s": 269.322,
+          "e": 269.966
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 269.966,
+          "e": 270.15
+        },
+        {
+          "word": "thick,",
+          "spoken": "thick,",
+          "s": 270.15,
+          "e": 270.611
+        },
+        {
+          "word": "cozy",
+          "spoken": "cozy",
+          "s": 270.611,
+          "e": 270.979
+        },
+        {
+          "word": "orange-gold",
+          "spoken": "orange-gold",
+          "s": 270.979,
+          "e": 271.9
+        },
+        {
+          "word": "clouds.",
+          "spoken": "clouds.",
+          "s": 271.9,
+          "e": 272.453
+        },
+        {
+          "word": "Titan",
+          "spoken": "Titan",
+          "s": 272.453,
+          "e": 272.913
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 272.913,
+          "e": 273.097
+        },
+        {
+          "word": "even",
+          "spoken": "even",
+          "s": 273.097,
+          "e": 273.465
+        },
+        {
+          "word": "bigger",
+          "spoken": "bigger",
+          "s": 273.465,
+          "e": 274.018
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 274.018,
+          "e": 274.386
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 274.386,
+          "e": 274.663
+        },
+        {
+          "word": "whole",
+          "spoken": "whole",
+          "s": 274.663,
+          "e": 275.123
+        },
+        {
+          "word": "planet",
+          "spoken": "planet",
+          "s": 275.123,
+          "e": 275.675
+        },
+        {
+          "word": "Mercury!",
+          "spoken": "Mercury!",
+          "s": 275.675,
+          "e": 276.32
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "Now let's zoom back toward Saturn itself for our biggest, silliest science secret yet! Look at the swirling golden, tan, and creamy-white stripes wrapped around the planet.",
+      "spoken": "Now let's zoom back toward Saturn itself for our biggest, silliest science secret yet! Look at the swirling golden, tan, and creamy-white stripes wrapped around the planet.",
+      "s": 276.5,
+      "e": 287.95,
+      "words": [
+        {
+          "word": "Now",
+          "spoken": "Now",
+          "s": 276.5,
+          "e": 276.747
+        },
+        {
+          "word": "let's",
+          "spoken": "let's",
+          "s": 276.747,
+          "e": 277.077
+        },
+        {
+          "word": "zoom",
+          "spoken": "zoom",
+          "s": 277.077,
+          "e": 277.406
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 277.406,
+          "e": 277.736
+        },
+        {
+          "word": "toward",
+          "spoken": "toward",
+          "s": 277.736,
+          "e": 278.23
+        },
+        {
+          "word": "Saturn",
+          "spoken": "Saturn",
+          "s": 278.23,
+          "e": 278.724
+        },
+        {
+          "word": "itself",
+          "spoken": "itself",
+          "s": 278.724,
+          "e": 279.218
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 279.218,
+          "e": 279.465
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 279.465,
+          "e": 279.713
+        },
+        {
+          "word": "biggest,",
+          "spoken": "biggest,",
+          "s": 279.713,
+          "e": 280.289
+        },
+        {
+          "word": "silliest",
+          "spoken": "silliest",
+          "s": 280.289,
+          "e": 280.948
+        },
+        {
+          "word": "science",
+          "spoken": "science",
+          "s": 280.948,
+          "e": 281.525
+        },
+        {
+          "word": "secret",
+          "spoken": "secret",
+          "s": 281.525,
+          "e": 282.019
+        },
+        {
+          "word": "yet!",
+          "spoken": "yet!",
+          "s": 282.019,
+          "e": 282.266
+        },
+        {
+          "word": "Look",
+          "spoken": "Look",
+          "s": 282.266,
+          "e": 282.596
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 282.596,
+          "e": 282.76
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 282.76,
+          "e": 283.008
+        },
+        {
+          "word": "swirling",
+          "spoken": "swirling",
+          "s": 283.008,
+          "e": 283.667
+        },
+        {
+          "word": "golden,",
+          "spoken": "golden,",
+          "s": 283.667,
+          "e": 284.161
+        },
+        {
+          "word": "tan,",
+          "spoken": "tan,",
+          "s": 284.161,
+          "e": 284.408
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 284.408,
+          "e": 284.655
+        },
+        {
+          "word": "creamy-white",
+          "spoken": "creamy-white",
+          "s": 284.655,
+          "e": 285.561
+        },
+        {
+          "word": "stripes",
+          "spoken": "stripes",
+          "s": 285.561,
+          "e": 286.138
+        },
+        {
+          "word": "wrapped",
+          "spoken": "wrapped",
+          "s": 286.138,
+          "e": 286.714
+        },
+        {
+          "word": "around",
+          "spoken": "around",
+          "s": 286.714,
+          "e": 287.209
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 287.209,
+          "e": 287.456
+        },
+        {
+          "word": "planet.",
+          "spoken": "planet.",
+          "s": 287.456,
+          "e": 287.95
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": "Saturn is truly humongous! If you could open Saturn up like a giant piggy bank, more than [seven hundred|700] Earths could fit snugly right inside of it!",
+      "spoken": "Saturn is truly humongous! If you could open Saturn up like a giant piggy bank, more than seven hundred Earths could fit snugly right inside of it!",
+      "s": 288.03,
+      "e": 297.98,
+      "words": [
+        {
+          "word": "Saturn",
+          "spoken": "Saturn",
+          "s": 288.03,
+          "e": 288.532
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 288.532,
+          "e": 288.699
+        },
+        {
+          "word": "truly",
+          "spoken": "truly",
+          "s": 288.699,
+          "e": 289.117
+        },
+        {
+          "word": "humongous!",
+          "spoken": "humongous!",
+          "s": 289.117,
+          "e": 289.869
+        },
+        {
+          "word": "If",
+          "spoken": "If",
+          "s": 289.869,
+          "e": 290.037
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 290.037,
+          "e": 290.288
+        },
+        {
+          "word": "could",
+          "spoken": "could",
+          "s": 290.288,
+          "e": 290.706
+        },
+        {
+          "word": "open",
+          "spoken": "open",
+          "s": 290.706,
+          "e": 291.04
+        },
+        {
+          "word": "Saturn",
+          "spoken": "Saturn",
+          "s": 291.04,
+          "e": 291.542
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 291.542,
+          "e": 291.709
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 291.709,
+          "e": 292.043
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 292.043,
+          "e": 292.211
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 292.211,
+          "e": 292.629
+        },
+        {
+          "word": "piggy",
+          "spoken": "piggy",
+          "s": 292.629,
+          "e": 293.047
+        },
+        {
+          "word": "bank,",
+          "spoken": "bank,",
+          "s": 293.047,
+          "e": 293.381
+        },
+        {
+          "word": "more",
+          "spoken": "more",
+          "s": 293.381,
+          "e": 293.716
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 293.716,
+          "e": 294.05
+        },
+        {
+          "word": "700",
+          "spoken": "seven hundred",
+          "s": 294.05,
+          "e": 295.054
+        },
+        {
+          "word": "Earths",
+          "spoken": "Earths",
+          "s": 295.054,
+          "e": 295.555
+        },
+        {
+          "word": "could",
+          "spoken": "could",
+          "s": 295.555,
+          "e": 295.973
+        },
+        {
+          "word": "fit",
+          "spoken": "fit",
+          "s": 295.973,
+          "e": 296.224
+        },
+        {
+          "word": "snugly",
+          "spoken": "snugly",
+          "s": 296.224,
+          "e": 296.726
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 296.726,
+          "e": 297.144
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 297.144,
+          "e": 297.646
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 297.646,
+          "e": 297.813
+        },
+        {
+          "word": "it!",
+          "spoken": "it!",
+          "s": 297.813,
+          "e": 297.98
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "text": "Whoa! Imagine [seven hundred|700] little blue-and-green Earths stacked together inside one giant planet. You might think something that huge must be super-duper heavy like a mountain of rocks!",
+      "spoken": "Whoa! Imagine seven hundred little blue-and-green Earths stacked together inside one giant planet. You might think something that huge must be super-duper heavy like a mountain of rocks!",
+      "s": 298.16,
+      "e": 310.31,
+      "words": [
+        {
+          "word": "Whoa!",
+          "spoken": "Whoa!",
+          "s": 298.16,
+          "e": 298.476
+        },
+        {
+          "word": "Imagine",
+          "spoken": "Imagine",
+          "s": 298.476,
+          "e": 299.028
+        },
+        {
+          "word": "700",
+          "spoken": "seven hundred",
+          "s": 299.028,
+          "e": 299.975
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 299.975,
+          "e": 300.448
+        },
+        {
+          "word": "blue-and-green",
+          "spoken": "blue-and-green",
+          "s": 300.448,
+          "e": 301.395
+        },
+        {
+          "word": "Earths",
+          "spoken": "Earths",
+          "s": 301.395,
+          "e": 301.868
+        },
+        {
+          "word": "stacked",
+          "spoken": "stacked",
+          "s": 301.868,
+          "e": 302.42
+        },
+        {
+          "word": "together",
+          "spoken": "together",
+          "s": 302.42,
+          "e": 303.052
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 303.052,
+          "e": 303.525
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 303.525,
+          "e": 303.762
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 303.762,
+          "e": 304.156
+        },
+        {
+          "word": "planet.",
+          "spoken": "planet.",
+          "s": 304.156,
+          "e": 304.629
+        },
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 304.629,
+          "e": 304.866
+        },
+        {
+          "word": "might",
+          "spoken": "might",
+          "s": 304.866,
+          "e": 305.261
+        },
+        {
+          "word": "think",
+          "spoken": "think",
+          "s": 305.261,
+          "e": 305.655
+        },
+        {
+          "word": "something",
+          "spoken": "something",
+          "s": 305.655,
+          "e": 306.365
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 306.365,
+          "e": 306.681
+        },
+        {
+          "word": "huge",
+          "spoken": "huge",
+          "s": 306.681,
+          "e": 306.996
+        },
+        {
+          "word": "must",
+          "spoken": "must",
+          "s": 306.996,
+          "e": 307.312
+        },
+        {
+          "word": "be",
+          "spoken": "be",
+          "s": 307.312,
+          "e": 307.47
+        },
+        {
+          "word": "super-duper",
+          "spoken": "super-duper",
+          "s": 307.47,
+          "e": 308.259
+        },
+        {
+          "word": "heavy",
+          "spoken": "heavy",
+          "s": 308.259,
+          "e": 308.653
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 308.653,
+          "e": 308.969
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 308.969,
+          "e": 309.127
+        },
+        {
+          "word": "mountain",
+          "spoken": "mountain",
+          "s": 309.127,
+          "e": 309.758
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 309.758,
+          "e": 309.916
+        },
+        {
+          "word": "rocks!",
+          "spoken": "rocks!",
+          "s": 309.916,
+          "e": 310.31
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "text": "Let's play a quick size-and-weight game to test that idea! Picture holding a heavy bowling ball in one hand, and a giant fluffy beach ball in the other.",
+      "spoken": "Let's play a quick size-and-weight game to test that idea! Picture holding a heavy bowling ball in one hand, and a giant fluffy beach ball in the other.",
+      "s": 310.49,
+      "e": 320.665,
+      "words": [
+        {
+          "word": "Let's",
+          "spoken": "Let's",
+          "s": 310.49,
+          "e": 310.824
+        },
+        {
+          "word": "play",
+          "spoken": "play",
+          "s": 310.824,
+          "e": 311.157
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 311.157,
+          "e": 311.324
+        },
+        {
+          "word": "quick",
+          "spoken": "quick",
+          "s": 311.324,
+          "e": 311.741
+        },
+        {
+          "word": "size-and-weight",
+          "spoken": "size-and-weight",
+          "s": 311.741,
+          "e": 312.825
+        },
+        {
+          "word": "game",
+          "spoken": "game",
+          "s": 312.825,
+          "e": 313.159
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 313.159,
+          "e": 313.326
+        },
+        {
+          "word": "test",
+          "spoken": "test",
+          "s": 313.326,
+          "e": 313.659
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 313.659,
+          "e": 313.993
+        },
+        {
+          "word": "idea!",
+          "spoken": "idea!",
+          "s": 313.993,
+          "e": 314.326
+        },
+        {
+          "word": "Picture",
+          "spoken": "Picture",
+          "s": 314.326,
+          "e": 314.91
+        },
+        {
+          "word": "holding",
+          "spoken": "holding",
+          "s": 314.91,
+          "e": 315.494
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 315.494,
+          "e": 315.661
+        },
+        {
+          "word": "heavy",
+          "spoken": "heavy",
+          "s": 315.661,
+          "e": 316.078
+        },
+        {
+          "word": "bowling",
+          "spoken": "bowling",
+          "s": 316.078,
+          "e": 316.662
+        },
+        {
+          "word": "ball",
+          "spoken": "ball",
+          "s": 316.662,
+          "e": 316.995
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 316.995,
+          "e": 317.162
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 317.162,
+          "e": 317.412
+        },
+        {
+          "word": "hand,",
+          "spoken": "hand,",
+          "s": 317.412,
+          "e": 317.746
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 317.746,
+          "e": 317.996
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 317.996,
+          "e": 318.163
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 318.163,
+          "e": 318.58
+        },
+        {
+          "word": "fluffy",
+          "spoken": "fluffy",
+          "s": 318.58,
+          "e": 319.08
+        },
+        {
+          "word": "beach",
+          "spoken": "beach",
+          "s": 319.08,
+          "e": 319.497
+        },
+        {
+          "word": "ball",
+          "spoken": "ball",
+          "s": 319.497,
+          "e": 319.831
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 319.831,
+          "e": 319.998
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 319.998,
+          "e": 320.248
+        },
+        {
+          "word": "other.",
+          "spoken": "other.",
+          "s": 320.248,
+          "e": 320.665
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "text": "Even though the beach ball is much bigger, it is filled with light, airy stuff, so it feels super light. Well, Saturn is just like that beach ball!",
+      "spoken": "Even though the beach ball is much bigger, it is filled with light, airy stuff, so it feels super light. Well, Saturn is just like that beach ball!",
+      "s": 320.745,
+      "e": 330.27,
+      "words": [
+        {
+          "word": "Even",
+          "spoken": "Even",
+          "s": 320.745,
+          "e": 321.079
+        },
+        {
+          "word": "though",
+          "spoken": "though",
+          "s": 321.079,
+          "e": 321.581
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 321.581,
+          "e": 321.831
+        },
+        {
+          "word": "beach",
+          "spoken": "beach",
+          "s": 321.831,
+          "e": 322.249
+        },
+        {
+          "word": "ball",
+          "spoken": "ball",
+          "s": 322.249,
+          "e": 322.583
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 322.583,
+          "e": 322.75
+        },
+        {
+          "word": "much",
+          "spoken": "much",
+          "s": 322.75,
+          "e": 323.084
+        },
+        {
+          "word": "bigger,",
+          "spoken": "bigger,",
+          "s": 323.084,
+          "e": 323.586
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 323.586,
+          "e": 323.753
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 323.753,
+          "e": 323.92
+        },
+        {
+          "word": "filled",
+          "spoken": "filled",
+          "s": 323.92,
+          "e": 324.421
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 324.421,
+          "e": 324.756
+        },
+        {
+          "word": "light,",
+          "spoken": "light,",
+          "s": 324.756,
+          "e": 325.173
+        },
+        {
+          "word": "airy",
+          "spoken": "airy",
+          "s": 325.173,
+          "e": 325.508
+        },
+        {
+          "word": "stuff,",
+          "spoken": "stuff,",
+          "s": 325.508,
+          "e": 325.925
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 325.925,
+          "e": 326.092
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 326.092,
+          "e": 326.259
+        },
+        {
+          "word": "feels",
+          "spoken": "feels",
+          "s": 326.259,
+          "e": 326.677
+        },
+        {
+          "word": "super",
+          "spoken": "super",
+          "s": 326.677,
+          "e": 327.095
+        },
+        {
+          "word": "light.",
+          "spoken": "light.",
+          "s": 327.095,
+          "e": 327.513
+        },
+        {
+          "word": "Well,",
+          "spoken": "Well,",
+          "s": 327.513,
+          "e": 327.847
+        },
+        {
+          "word": "Saturn",
+          "spoken": "Saturn",
+          "s": 327.847,
+          "e": 328.348
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 328.348,
+          "e": 328.515
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 328.515,
+          "e": 328.85
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 328.85,
+          "e": 329.184
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 329.184,
+          "e": 329.518
+        },
+        {
+          "word": "beach",
+          "spoken": "beach",
+          "s": 329.518,
+          "e": 329.936
+        },
+        {
+          "word": "ball!",
+          "spoken": "ball!",
+          "s": 329.936,
+          "e": 330.27
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "text": "Unlike rocky Earth where we walk on solid ground, Saturn is a gas giant made mostly of super light, fluffy gases called hydrogen and helium—the same stuff in party balloons!",
+      "spoken": "Unlike rocky Earth where we walk on solid ground, Saturn is a gas giant made mostly of super light, fluffy gases called hydrogen and helium—the same stuff in party balloons!",
+      "s": 330.45,
+      "e": 343.2,
+      "words": [
+        {
+          "word": "Unlike",
+          "spoken": "Unlike",
+          "s": 330.45,
+          "e": 330.993
+        },
+        {
+          "word": "rocky",
+          "spoken": "rocky",
+          "s": 330.993,
+          "e": 331.445
+        },
+        {
+          "word": "Earth",
+          "spoken": "Earth",
+          "s": 331.445,
+          "e": 331.897
+        },
+        {
+          "word": "where",
+          "spoken": "where",
+          "s": 331.897,
+          "e": 332.349
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 332.349,
+          "e": 332.53
+        },
+        {
+          "word": "walk",
+          "spoken": "walk",
+          "s": 332.53,
+          "e": 332.891
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 332.891,
+          "e": 333.072
+        },
+        {
+          "word": "solid",
+          "spoken": "solid",
+          "s": 333.072,
+          "e": 333.524
+        },
+        {
+          "word": "ground,",
+          "spoken": "ground,",
+          "s": 333.524,
+          "e": 334.067
+        },
+        {
+          "word": "Saturn",
+          "spoken": "Saturn",
+          "s": 334.067,
+          "e": 334.61
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 334.61,
+          "e": 334.79
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 334.79,
+          "e": 334.971
+        },
+        {
+          "word": "gas",
+          "spoken": "gas",
+          "s": 334.971,
+          "e": 335.243
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 335.243,
+          "e": 335.695
+        },
+        {
+          "word": "made",
+          "spoken": "made",
+          "s": 335.695,
+          "e": 336.056
+        },
+        {
+          "word": "mostly",
+          "spoken": "mostly",
+          "s": 336.056,
+          "e": 336.599
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 336.599,
+          "e": 336.78
+        },
+        {
+          "word": "super",
+          "spoken": "super",
+          "s": 336.78,
+          "e": 337.232
+        },
+        {
+          "word": "light,",
+          "spoken": "light,",
+          "s": 337.232,
+          "e": 337.684
+        },
+        {
+          "word": "fluffy",
+          "spoken": "fluffy",
+          "s": 337.684,
+          "e": 338.227
+        },
+        {
+          "word": "gases",
+          "spoken": "gases",
+          "s": 338.227,
+          "e": 338.679
+        },
+        {
+          "word": "called",
+          "spoken": "called",
+          "s": 338.679,
+          "e": 339.221
+        },
+        {
+          "word": "hydrogen",
+          "spoken": "hydrogen",
+          "s": 339.221,
+          "e": 339.945
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 339.945,
+          "e": 340.216
+        },
+        {
+          "word": "helium—the",
+          "spoken": "helium—the",
+          "s": 340.216,
+          "e": 341.03
+        },
+        {
+          "word": "same",
+          "spoken": "same",
+          "s": 341.03,
+          "e": 341.391
+        },
+        {
+          "word": "stuff",
+          "spoken": "stuff",
+          "s": 341.391,
+          "e": 341.844
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 341.844,
+          "e": 342.024
+        },
+        {
+          "word": "party",
+          "spoken": "party",
+          "s": 342.024,
+          "e": 342.477
+        },
+        {
+          "word": "balloons!",
+          "spoken": "balloons!",
+          "s": 342.477,
+          "e": 343.2
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "text": "Because Saturn is packed with light, airy gas instead of heavy rock, it has a wonderful superpower. Saturn is actually lighter than a tub of regular water!",
+      "spoken": "Because Saturn is packed with light, airy gas instead of heavy rock, it has a wonderful superpower. Saturn is actually lighter than a tub of regular water!",
+      "s": 343.38,
+      "e": 354.18,
+      "words": [
+        {
+          "word": "Because",
+          "spoken": "Because",
+          "s": 343.38,
+          "e": 343.975
+        },
+        {
+          "word": "Saturn",
+          "spoken": "Saturn",
+          "s": 343.975,
+          "e": 344.486
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 344.486,
+          "e": 344.656
+        },
+        {
+          "word": "packed",
+          "spoken": "packed",
+          "s": 344.656,
+          "e": 345.166
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 345.166,
+          "e": 345.506
+        },
+        {
+          "word": "light,",
+          "spoken": "light,",
+          "s": 345.506,
+          "e": 345.931
+        },
+        {
+          "word": "airy",
+          "spoken": "airy",
+          "s": 345.931,
+          "e": 346.271
+        },
+        {
+          "word": "gas",
+          "spoken": "gas",
+          "s": 346.271,
+          "e": 346.526
+        },
+        {
+          "word": "instead",
+          "spoken": "instead",
+          "s": 346.526,
+          "e": 347.122
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 347.122,
+          "e": 347.292
+        },
+        {
+          "word": "heavy",
+          "spoken": "heavy",
+          "s": 347.292,
+          "e": 347.717
+        },
+        {
+          "word": "rock,",
+          "spoken": "rock,",
+          "s": 347.717,
+          "e": 348.057
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 348.057,
+          "e": 348.227
+        },
+        {
+          "word": "has",
+          "spoken": "has",
+          "s": 348.227,
+          "e": 348.482
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 348.482,
+          "e": 348.652
+        },
+        {
+          "word": "wonderful",
+          "spoken": "wonderful",
+          "s": 348.652,
+          "e": 349.418
+        },
+        {
+          "word": "superpower.",
+          "spoken": "superpower.",
+          "s": 349.418,
+          "e": 350.268
+        },
+        {
+          "word": "Saturn",
+          "spoken": "Saturn",
+          "s": 350.268,
+          "e": 350.778
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 350.778,
+          "e": 350.949
+        },
+        {
+          "word": "actually",
+          "spoken": "actually",
+          "s": 350.949,
+          "e": 351.629
+        },
+        {
+          "word": "lighter",
+          "spoken": "lighter",
+          "s": 351.629,
+          "e": 352.224
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 352.224,
+          "e": 352.564
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 352.564,
+          "e": 352.734
+        },
+        {
+          "word": "tub",
+          "spoken": "tub",
+          "s": 352.734,
+          "e": 352.989
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 352.989,
+          "e": 353.16
+        },
+        {
+          "word": "regular",
+          "spoken": "regular",
+          "s": 353.16,
+          "e": 353.755
+        },
+        {
+          "word": "water!",
+          "spoken": "water!",
+          "s": 353.755,
+          "e": 354.18
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "text": "Imagine filling a gigantic cosmic bathtub with water big enough to hold a whole planet. If we gently plopped Saturn inside, splash—it would not sink at all!",
+      "spoken": "Imagine filling a gigantic cosmic bathtub with water big enough to hold a whole planet. If we gently plopped Saturn inside, splash—it would not sink at all!",
+      "s": 354.36,
+      "e": 365.485,
+      "words": [
+        {
+          "word": "Imagine",
+          "spoken": "Imagine",
+          "s": 354.36,
+          "e": 354.968
+        },
+        {
+          "word": "filling",
+          "spoken": "filling",
+          "s": 354.968,
+          "e": 355.577
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 355.577,
+          "e": 355.751
+        },
+        {
+          "word": "gigantic",
+          "spoken": "gigantic",
+          "s": 355.751,
+          "e": 356.446
+        },
+        {
+          "word": "cosmic",
+          "spoken": "cosmic",
+          "s": 356.446,
+          "e": 356.967
+        },
+        {
+          "word": "bathtub",
+          "spoken": "bathtub",
+          "s": 356.967,
+          "e": 357.576
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 357.576,
+          "e": 357.923
+        },
+        {
+          "word": "water",
+          "spoken": "water",
+          "s": 357.923,
+          "e": 358.358
+        },
+        {
+          "word": "big",
+          "spoken": "big",
+          "s": 358.358,
+          "e": 358.619
+        },
+        {
+          "word": "enough",
+          "spoken": "enough",
+          "s": 358.619,
+          "e": 359.14
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 359.14,
+          "e": 359.314
+        },
+        {
+          "word": "hold",
+          "spoken": "hold",
+          "s": 359.314,
+          "e": 359.662
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 359.662,
+          "e": 359.836
+        },
+        {
+          "word": "whole",
+          "spoken": "whole",
+          "s": 359.836,
+          "e": 360.27
+        },
+        {
+          "word": "planet.",
+          "spoken": "planet.",
+          "s": 360.27,
+          "e": 360.792
+        },
+        {
+          "word": "If",
+          "spoken": "If",
+          "s": 360.792,
+          "e": 360.965
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 360.965,
+          "e": 361.139
+        },
+        {
+          "word": "gently",
+          "spoken": "gently",
+          "s": 361.139,
+          "e": 361.661
+        },
+        {
+          "word": "plopped",
+          "spoken": "plopped",
+          "s": 361.661,
+          "e": 362.269
+        },
+        {
+          "word": "Saturn",
+          "spoken": "Saturn",
+          "s": 362.269,
+          "e": 362.791
+        },
+        {
+          "word": "inside,",
+          "spoken": "inside,",
+          "s": 362.791,
+          "e": 363.312
+        },
+        {
+          "word": "splash—it",
+          "spoken": "splash—it",
+          "s": 363.312,
+          "e": 364.007
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 364.007,
+          "e": 364.442
+        },
+        {
+          "word": "not",
+          "spoken": "not",
+          "s": 364.442,
+          "e": 364.703
+        },
+        {
+          "word": "sink",
+          "spoken": "sink",
+          "s": 364.703,
+          "e": 365.05
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 365.05,
+          "e": 365.224
+        },
+        {
+          "word": "all!",
+          "spoken": "all!",
+          "s": 365.224,
+          "e": 365.485
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "text": "Bob, bob, bob! Giant Saturn would float right on top of the water like a colossal golden beach ball, or a giant rubber ducky at bath time!",
+      "spoken": "Bob, bob, bob! Giant Saturn would float right on top of the water like a colossal golden beach ball, or a giant rubber ducky at bath time!",
+      "s": 365.665,
+      "e": 375.815,
+      "words": [
+        {
+          "word": "Bob,",
+          "spoken": "Bob,",
+          "s": 365.665,
+          "e": 365.944
+        },
+        {
+          "word": "bob,",
+          "spoken": "bob,",
+          "s": 365.944,
+          "e": 366.224
+        },
+        {
+          "word": "bob!",
+          "spoken": "bob!",
+          "s": 366.224,
+          "e": 366.503
+        },
+        {
+          "word": "Giant",
+          "spoken": "Giant",
+          "s": 366.503,
+          "e": 366.969
+        },
+        {
+          "word": "Saturn",
+          "spoken": "Saturn",
+          "s": 366.969,
+          "e": 367.527
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 367.527,
+          "e": 367.993
+        },
+        {
+          "word": "float",
+          "spoken": "float",
+          "s": 367.993,
+          "e": 368.459
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 368.459,
+          "e": 368.924
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 368.924,
+          "e": 369.11
+        },
+        {
+          "word": "top",
+          "spoken": "top",
+          "s": 369.11,
+          "e": 369.39
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 369.39,
+          "e": 369.576
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 369.576,
+          "e": 369.855
+        },
+        {
+          "word": "water",
+          "spoken": "water",
+          "s": 369.855,
+          "e": 370.321
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 370.321,
+          "e": 370.693
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 370.693,
+          "e": 370.88
+        },
+        {
+          "word": "colossal",
+          "spoken": "colossal",
+          "s": 370.88,
+          "e": 371.625
+        },
+        {
+          "word": "golden",
+          "spoken": "golden",
+          "s": 371.625,
+          "e": 372.183
+        },
+        {
+          "word": "beach",
+          "spoken": "beach",
+          "s": 372.183,
+          "e": 372.649
+        },
+        {
+          "word": "ball,",
+          "spoken": "ball,",
+          "s": 372.649,
+          "e": 373.021
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 373.021,
+          "e": 373.208
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 373.208,
+          "e": 373.394
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 373.394,
+          "e": 373.859
+        },
+        {
+          "word": "rubber",
+          "spoken": "rubber",
+          "s": 373.859,
+          "e": 374.418
+        },
+        {
+          "word": "ducky",
+          "spoken": "ducky",
+          "s": 374.418,
+          "e": 374.884
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 374.884,
+          "e": 375.07
+        },
+        {
+          "word": "bath",
+          "spoken": "bath",
+          "s": 375.07,
+          "e": 375.443
+        },
+        {
+          "word": "time!",
+          "spoken": "time!",
+          "s": 375.443,
+          "e": 375.815
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "text": "Of course, there is no bathtub in space big enough to hold Saturn. Still, scientists love comparing its lightness to water because it helps us understand gas giants.",
+      "spoken": "Of course, there is no bathtub in space big enough to hold Saturn. Still, scientists love comparing its lightness to water because it helps us understand gas giants.",
+      "s": 375.995,
+      "e": 387.57,
+      "words": [
+        {
+          "word": "Of",
+          "spoken": "Of",
+          "s": 375.995,
+          "e": 376.168
+        },
+        {
+          "word": "course,",
+          "spoken": "course,",
+          "s": 376.168,
+          "e": 376.686
+        },
+        {
+          "word": "there",
+          "spoken": "there",
+          "s": 376.686,
+          "e": 377.118
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 377.118,
+          "e": 377.291
+        },
+        {
+          "word": "no",
+          "spoken": "no",
+          "s": 377.291,
+          "e": 377.463
+        },
+        {
+          "word": "bathtub",
+          "spoken": "bathtub",
+          "s": 377.463,
+          "e": 378.068
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 378.068,
+          "e": 378.241
+        },
+        {
+          "word": "space",
+          "spoken": "space",
+          "s": 378.241,
+          "e": 378.673
+        },
+        {
+          "word": "big",
+          "spoken": "big",
+          "s": 378.673,
+          "e": 378.932
+        },
+        {
+          "word": "enough",
+          "spoken": "enough",
+          "s": 378.932,
+          "e": 379.45
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 379.45,
+          "e": 379.623
+        },
+        {
+          "word": "hold",
+          "spoken": "hold",
+          "s": 379.623,
+          "e": 379.969
+        },
+        {
+          "word": "Saturn.",
+          "spoken": "Saturn.",
+          "s": 379.969,
+          "e": 380.487
+        },
+        {
+          "word": "Still,",
+          "spoken": "Still,",
+          "s": 380.487,
+          "e": 380.919
+        },
+        {
+          "word": "scientists",
+          "spoken": "scientists",
+          "s": 380.919,
+          "e": 381.783
+        },
+        {
+          "word": "love",
+          "spoken": "love",
+          "s": 381.783,
+          "e": 382.128
+        },
+        {
+          "word": "comparing",
+          "spoken": "comparing",
+          "s": 382.128,
+          "e": 382.905
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 382.905,
+          "e": 383.165
+        },
+        {
+          "word": "lightness",
+          "spoken": "lightness",
+          "s": 383.165,
+          "e": 383.942
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 383.942,
+          "e": 384.115
+        },
+        {
+          "word": "water",
+          "spoken": "water",
+          "s": 384.115,
+          "e": 384.547
+        },
+        {
+          "word": "because",
+          "spoken": "because",
+          "s": 384.547,
+          "e": 385.151
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 385.151,
+          "e": 385.324
+        },
+        {
+          "word": "helps",
+          "spoken": "helps",
+          "s": 385.324,
+          "e": 385.756
+        },
+        {
+          "word": "us",
+          "spoken": "us",
+          "s": 385.756,
+          "e": 385.929
+        },
+        {
+          "word": "understand",
+          "spoken": "understand",
+          "s": 385.929,
+          "e": 386.793
+        },
+        {
+          "word": "gas",
+          "spoken": "gas",
+          "s": 386.793,
+          "e": 387.052
+        },
+        {
+          "word": "giants.",
+          "spoken": "giants.",
+          "s": 387.052,
+          "e": 387.57
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "text": "Let's pause and smile at how awesome that is: giant Saturn fits [seven hundred|700] Earths inside, yet floats like a lightweight beach ball in our imagination!",
+      "spoken": "Let's pause and smile at how awesome that is: giant Saturn fits seven hundred Earths inside, yet floats like a lightweight beach ball in our imagination!",
+      "s": 387.65,
+      "e": 398.25,
+      "words": [
+        {
+          "word": "Let's",
+          "spoken": "Let's",
+          "s": 387.65,
+          "e": 387.989
+        },
+        {
+          "word": "pause",
+          "spoken": "pause",
+          "s": 387.989,
+          "e": 388.413
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 388.413,
+          "e": 388.668
+        },
+        {
+          "word": "smile",
+          "spoken": "smile",
+          "s": 388.668,
+          "e": 389.092
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 389.092,
+          "e": 389.261
+        },
+        {
+          "word": "how",
+          "spoken": "how",
+          "s": 389.261,
+          "e": 389.516
+        },
+        {
+          "word": "awesome",
+          "spoken": "awesome",
+          "s": 389.516,
+          "e": 390.109
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 390.109,
+          "e": 390.448
+        },
+        {
+          "word": "is:",
+          "spoken": "is:",
+          "s": 390.448,
+          "e": 390.618
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 390.618,
+          "e": 391.042
+        },
+        {
+          "word": "Saturn",
+          "spoken": "Saturn",
+          "s": 391.042,
+          "e": 391.551
+        },
+        {
+          "word": "fits",
+          "spoken": "fits",
+          "s": 391.551,
+          "e": 391.89
+        },
+        {
+          "word": "700",
+          "spoken": "seven hundred",
+          "s": 391.89,
+          "e": 392.908
+        },
+        {
+          "word": "Earths",
+          "spoken": "Earths",
+          "s": 392.908,
+          "e": 393.416
+        },
+        {
+          "word": "inside,",
+          "spoken": "inside,",
+          "s": 393.416,
+          "e": 393.925
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 393.925,
+          "e": 394.18
+        },
+        {
+          "word": "floats",
+          "spoken": "floats",
+          "s": 394.18,
+          "e": 394.688
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 394.688,
+          "e": 395.028
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 395.028,
+          "e": 395.197
+        },
+        {
+          "word": "lightweight",
+          "spoken": "lightweight",
+          "s": 395.197,
+          "e": 396.13
+        },
+        {
+          "word": "beach",
+          "spoken": "beach",
+          "s": 396.13,
+          "e": 396.554
+        },
+        {
+          "word": "ball",
+          "spoken": "ball",
+          "s": 396.554,
+          "e": 396.893
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 396.893,
+          "e": 397.063
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 397.063,
+          "e": 397.317
+        },
+        {
+          "word": "imagination!",
+          "spoken": "imagination!",
+          "s": 397.317,
+          "e": 398.25
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "text": "Whoa, we learned so much! Before we fly home, Sprouty wants to play our [three|3]-question Space Explorer Mini-Quiz. Are you ready to test your super space brain?",
+      "spoken": "Whoa, we learned so much! Before we fly home, Sprouty wants to play our three-question Space Explorer Mini-Quiz. Are you ready to test your super space brain?",
+      "s": 398.43,
+      "e": 408.955,
+      "words": [
+        {
+          "word": "Whoa,",
+          "spoken": "Whoa,",
+          "s": 398.43,
+          "e": 398.767
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 398.767,
+          "e": 398.935
+        },
+        {
+          "word": "learned",
+          "spoken": "learned",
+          "s": 398.935,
+          "e": 399.525
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 399.525,
+          "e": 399.693
+        },
+        {
+          "word": "much!",
+          "spoken": "much!",
+          "s": 399.693,
+          "e": 400.03
+        },
+        {
+          "word": "Before",
+          "spoken": "Before",
+          "s": 400.03,
+          "e": 400.535
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 400.535,
+          "e": 400.703
+        },
+        {
+          "word": "fly",
+          "spoken": "fly",
+          "s": 400.703,
+          "e": 400.956
+        },
+        {
+          "word": "home,",
+          "spoken": "home,",
+          "s": 400.956,
+          "e": 401.293
+        },
+        {
+          "word": "Sprouty",
+          "spoken": "Sprouty",
+          "s": 401.293,
+          "e": 401.882
+        },
+        {
+          "word": "wants",
+          "spoken": "wants",
+          "s": 401.882,
+          "e": 402.303
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 402.303,
+          "e": 402.472
+        },
+        {
+          "word": "play",
+          "spoken": "play",
+          "s": 402.472,
+          "e": 402.808
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 402.808,
+          "e": 403.061
+        },
+        {
+          "word": "3",
+          "spoken": "three",
+          "s": 403.061,
+          "e": 403.482
+        },
+        {
+          "word": "-question",
+          "spoken": "-question",
+          "s": 403.482,
+          "e": 404.156
+        },
+        {
+          "word": "Space",
+          "spoken": "Space",
+          "s": 404.156,
+          "e": 404.577
+        },
+        {
+          "word": "Explorer",
+          "spoken": "Explorer",
+          "s": 404.577,
+          "e": 405.25
+        },
+        {
+          "word": "Mini-Quiz.",
+          "spoken": "Mini-Quiz.",
+          "s": 405.25,
+          "e": 405.924
+        },
+        {
+          "word": "Are",
+          "spoken": "Are",
+          "s": 405.924,
+          "e": 406.176
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 406.176,
+          "e": 406.429
+        },
+        {
+          "word": "ready",
+          "spoken": "ready",
+          "s": 406.429,
+          "e": 406.85
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 406.85,
+          "e": 407.018
+        },
+        {
+          "word": "test",
+          "spoken": "test",
+          "s": 407.018,
+          "e": 407.355
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 407.355,
+          "e": 407.692
+        },
+        {
+          "word": "super",
+          "spoken": "super",
+          "s": 407.692,
+          "e": 408.113
+        },
+        {
+          "word": "space",
+          "spoken": "space",
+          "s": 408.113,
+          "e": 408.534
+        },
+        {
+          "word": "brain?",
+          "spoken": "brain?",
+          "s": 408.534,
+          "e": 408.955
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "text": "Question number [one|1]! From far away, Saturn's rings look like solid golden hula-hoops. What are they really made of up close: melted cheese, or billions of ice crystals?",
+      "spoken": "Question number one! From far away, Saturn's rings look like solid golden hula-hoops. What are they really made of up close: melted cheese, or billions of ice crystals?",
+      "s": 409.135,
+      "e": 421.01,
+      "words": [
+        {
+          "word": "Question",
+          "spoken": "Question",
+          "s": 409.135,
+          "e": 409.839
+        },
+        {
+          "word": "number",
+          "spoken": "number",
+          "s": 409.839,
+          "e": 410.366
+        },
+        {
+          "word": "1",
+          "spoken": "one",
+          "s": 410.366,
+          "e": 410.63
+        },
+        {
+          "word": "!",
+          "spoken": "!",
+          "s": 410.63,
+          "e": 410.806
+        },
+        {
+          "word": "From",
+          "spoken": "From",
+          "s": 410.806,
+          "e": 411.158
+        },
+        {
+          "word": "far",
+          "spoken": "far",
+          "s": 411.158,
+          "e": 411.422
+        },
+        {
+          "word": "away,",
+          "spoken": "away,",
+          "s": 411.422,
+          "e": 411.774
+        },
+        {
+          "word": "Saturn's",
+          "spoken": "Saturn's",
+          "s": 411.774,
+          "e": 412.39
+        },
+        {
+          "word": "rings",
+          "spoken": "rings",
+          "s": 412.39,
+          "e": 412.829
+        },
+        {
+          "word": "look",
+          "spoken": "look",
+          "s": 412.829,
+          "e": 413.181
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 413.181,
+          "e": 413.533
+        },
+        {
+          "word": "solid",
+          "spoken": "solid",
+          "s": 413.533,
+          "e": 413.973
+        },
+        {
+          "word": "golden",
+          "spoken": "golden",
+          "s": 413.973,
+          "e": 414.501
+        },
+        {
+          "word": "hula-hoops.",
+          "spoken": "hula-hoops.",
+          "s": 414.501,
+          "e": 415.292
+        },
+        {
+          "word": "What",
+          "spoken": "What",
+          "s": 415.292,
+          "e": 415.644
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 415.644,
+          "e": 415.908
+        },
+        {
+          "word": "they",
+          "spoken": "they",
+          "s": 415.908,
+          "e": 416.26
+        },
+        {
+          "word": "really",
+          "spoken": "really",
+          "s": 416.26,
+          "e": 416.788
+        },
+        {
+          "word": "made",
+          "spoken": "made",
+          "s": 416.788,
+          "e": 417.14
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 417.14,
+          "e": 417.316
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 417.316,
+          "e": 417.491
+        },
+        {
+          "word": "close:",
+          "spoken": "close:",
+          "s": 417.491,
+          "e": 417.931
+        },
+        {
+          "word": "melted",
+          "spoken": "melted",
+          "s": 417.931,
+          "e": 418.459
+        },
+        {
+          "word": "cheese,",
+          "spoken": "cheese,",
+          "s": 418.459,
+          "e": 418.987
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 418.987,
+          "e": 419.163
+        },
+        {
+          "word": "billions",
+          "spoken": "billions",
+          "s": 419.163,
+          "e": 419.866
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 419.866,
+          "e": 420.042
+        },
+        {
+          "word": "ice",
+          "spoken": "ice",
+          "s": 420.042,
+          "e": 420.306
+        },
+        {
+          "word": "crystals?",
+          "spoken": "crystals?",
+          "s": 420.306,
+          "e": 421.01
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "text": "Wait—can you guess the answer before I say it? Count to [three|3] with me... [one|1]... [two|2]... [three|3]! Shout it out loud!",
+      "spoken": "Wait—can you guess the answer before I say it? Count to three with me... one... two... three! Shout it out loud!",
+      "s": 421.19,
+      "e": 428.915,
+      "words": [
+        {
+          "word": "Wait—can",
+          "spoken": "Wait—can",
+          "s": 421.19,
+          "e": 421.819
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 421.819,
+          "e": 422.088
+        },
+        {
+          "word": "guess",
+          "spoken": "guess",
+          "s": 422.088,
+          "e": 422.537
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 422.537,
+          "e": 422.807
+        },
+        {
+          "word": "answer",
+          "spoken": "answer",
+          "s": 422.807,
+          "e": 423.346
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 423.346,
+          "e": 423.885
+        },
+        {
+          "word": "I",
+          "spoken": "I",
+          "s": 423.885,
+          "e": 424.064
+        },
+        {
+          "word": "say",
+          "spoken": "say",
+          "s": 424.064,
+          "e": 424.334
+        },
+        {
+          "word": "it?",
+          "spoken": "it?",
+          "s": 424.334,
+          "e": 424.514
+        },
+        {
+          "word": "Count",
+          "spoken": "Count",
+          "s": 424.514,
+          "e": 424.963
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 424.963,
+          "e": 425.142
+        },
+        {
+          "word": "3",
+          "spoken": "three",
+          "s": 425.142,
+          "e": 425.591
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 425.591,
+          "e": 425.951
+        },
+        {
+          "word": "me...",
+          "spoken": "me...",
+          "s": 425.951,
+          "e": 426.13
+        },
+        {
+          "word": "1",
+          "spoken": "one",
+          "s": 426.13,
+          "e": 426.4
+        },
+        {
+          "word": "...",
+          "spoken": "...",
+          "s": 426.4,
+          "e": 426.58
+        },
+        {
+          "word": "2",
+          "spoken": "two",
+          "s": 426.58,
+          "e": 426.849
+        },
+        {
+          "word": "...",
+          "spoken": "...",
+          "s": 426.849,
+          "e": 427.029
+        },
+        {
+          "word": "3",
+          "spoken": "three",
+          "s": 427.029,
+          "e": 427.478
+        },
+        {
+          "word": "!",
+          "spoken": "!",
+          "s": 427.478,
+          "e": 427.657
+        },
+        {
+          "word": "Shout",
+          "spoken": "Shout",
+          "s": 427.657,
+          "e": 428.107
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 428.107,
+          "e": 428.286
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 428.286,
+          "e": 428.556
+        },
+        {
+          "word": "loud!",
+          "spoken": "loud!",
+          "s": 428.556,
+          "e": 428.915
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "text": "Ding, ding, ding! Yes, billions of floating ice crystals and space snowballs! You remembered how they twinkled and danced right past our acorn star-bubble window!",
+      "spoken": "Ding, ding, ding! Yes, billions of floating ice crystals and space snowballs! You remembered how they twinkled and danced right past our acorn star-bubble window!",
+      "s": 429.095,
+      "e": 440.97,
+      "words": [
+        {
+          "word": "Ding,",
+          "spoken": "Ding,",
+          "s": 429.095,
+          "e": 429.458
+        },
+        {
+          "word": "ding,",
+          "spoken": "ding,",
+          "s": 429.458,
+          "e": 429.82
+        },
+        {
+          "word": "ding!",
+          "spoken": "ding!",
+          "s": 429.82,
+          "e": 430.183
+        },
+        {
+          "word": "Yes,",
+          "spoken": "Yes,",
+          "s": 430.183,
+          "e": 430.455
+        },
+        {
+          "word": "billions",
+          "spoken": "billions",
+          "s": 430.455,
+          "e": 431.18
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 431.18,
+          "e": 431.361
+        },
+        {
+          "word": "floating",
+          "spoken": "floating",
+          "s": 431.361,
+          "e": 432.086
+        },
+        {
+          "word": "ice",
+          "spoken": "ice",
+          "s": 432.086,
+          "e": 432.358
+        },
+        {
+          "word": "crystals",
+          "spoken": "crystals",
+          "s": 432.358,
+          "e": 433.084
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 433.084,
+          "e": 433.355
+        },
+        {
+          "word": "space",
+          "spoken": "space",
+          "s": 433.355,
+          "e": 433.809
+        },
+        {
+          "word": "snowballs!",
+          "spoken": "snowballs!",
+          "s": 433.809,
+          "e": 434.625
+        },
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 434.625,
+          "e": 434.897
+        },
+        {
+          "word": "remembered",
+          "spoken": "remembered",
+          "s": 434.897,
+          "e": 435.803
+        },
+        {
+          "word": "how",
+          "spoken": "how",
+          "s": 435.803,
+          "e": 436.075
+        },
+        {
+          "word": "they",
+          "spoken": "they",
+          "s": 436.075,
+          "e": 436.438
+        },
+        {
+          "word": "twinkled",
+          "spoken": "twinkled",
+          "s": 436.438,
+          "e": 437.163
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 437.163,
+          "e": 437.435
+        },
+        {
+          "word": "danced",
+          "spoken": "danced",
+          "s": 437.435,
+          "e": 437.979
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 437.979,
+          "e": 438.432
+        },
+        {
+          "word": "past",
+          "spoken": "past",
+          "s": 438.432,
+          "e": 438.794
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 438.794,
+          "e": 439.066
+        },
+        {
+          "word": "acorn",
+          "spoken": "acorn",
+          "s": 439.066,
+          "e": 439.52
+        },
+        {
+          "word": "star-bubble",
+          "spoken": "star-bubble",
+          "s": 439.52,
+          "e": 440.426
+        },
+        {
+          "word": "window!",
+          "spoken": "window!",
+          "s": 440.426,
+          "e": 440.97
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "text": "Ready for question number [two|2]? Which icy moon did we see shooting sparkling frost geysers and snow fountains into space—was it our Earth's Moon, or snowy Enceladus?",
+      "spoken": "Ready for question number two? Which icy moon did we see shooting sparkling frost geysers and snow fountains into space—was it our Earth's Moon, or snowy Enceladus?",
+      "s": 441.15,
+      "e": 452.825,
+      "words": [
+        {
+          "word": "Ready",
+          "spoken": "Ready",
+          "s": 441.15,
+          "e": 441.582
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 441.582,
+          "e": 441.842
+        },
+        {
+          "word": "question",
+          "spoken": "question",
+          "s": 441.842,
+          "e": 442.534
+        },
+        {
+          "word": "number",
+          "spoken": "number",
+          "s": 442.534,
+          "e": 443.053
+        },
+        {
+          "word": "2",
+          "spoken": "two",
+          "s": 443.053,
+          "e": 443.312
+        },
+        {
+          "word": "?",
+          "spoken": "?",
+          "s": 443.312,
+          "e": 443.485
+        },
+        {
+          "word": "Which",
+          "spoken": "Which",
+          "s": 443.485,
+          "e": 443.917
+        },
+        {
+          "word": "icy",
+          "spoken": "icy",
+          "s": 443.917,
+          "e": 444.177
+        },
+        {
+          "word": "moon",
+          "spoken": "moon",
+          "s": 444.177,
+          "e": 444.523
+        },
+        {
+          "word": "did",
+          "spoken": "did",
+          "s": 444.523,
+          "e": 444.782
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 444.782,
+          "e": 444.955
+        },
+        {
+          "word": "see",
+          "spoken": "see",
+          "s": 444.955,
+          "e": 445.215
+        },
+        {
+          "word": "shooting",
+          "spoken": "shooting",
+          "s": 445.215,
+          "e": 445.906
+        },
+        {
+          "word": "sparkling",
+          "spoken": "sparkling",
+          "s": 445.906,
+          "e": 446.685
+        },
+        {
+          "word": "frost",
+          "spoken": "frost",
+          "s": 446.685,
+          "e": 447.117
+        },
+        {
+          "word": "geysers",
+          "spoken": "geysers",
+          "s": 447.117,
+          "e": 447.723
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 447.723,
+          "e": 447.982
+        },
+        {
+          "word": "snow",
+          "spoken": "snow",
+          "s": 447.982,
+          "e": 448.328
+        },
+        {
+          "word": "fountains",
+          "spoken": "fountains",
+          "s": 448.328,
+          "e": 449.106
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 449.106,
+          "e": 449.452
+        },
+        {
+          "word": "space—was",
+          "spoken": "space—was",
+          "s": 449.452,
+          "e": 450.144
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 450.144,
+          "e": 450.317
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 450.317,
+          "e": 450.576
+        },
+        {
+          "word": "Earth's",
+          "spoken": "Earth's",
+          "s": 450.576,
+          "e": 451.095
+        },
+        {
+          "word": "Moon,",
+          "spoken": "Moon,",
+          "s": 451.095,
+          "e": 451.441
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 451.441,
+          "e": 451.614
+        },
+        {
+          "word": "snowy",
+          "spoken": "snowy",
+          "s": 451.614,
+          "e": 452.047
+        },
+        {
+          "word": "Enceladus?",
+          "spoken": "Enceladus?",
+          "s": 452.047,
+          "e": 452.825
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "text": "Think carefully and tap your nose if you know! Let's count to [three|3] together... [one|1]... [two|2]... [three|3]! What is your cosmic guess?",
+      "spoken": "Think carefully and tap your nose if you know! Let's count to three together... one... two... three! What is your cosmic guess?",
+      "s": 453.005,
+      "e": 461.28,
+      "words": [
+        {
+          "word": "Think",
+          "spoken": "Think",
+          "s": 453.005,
+          "e": 453.423
+        },
+        {
+          "word": "carefully",
+          "spoken": "carefully",
+          "s": 453.423,
+          "e": 454.175
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 454.175,
+          "e": 454.426
+        },
+        {
+          "word": "tap",
+          "spoken": "tap",
+          "s": 454.426,
+          "e": 454.677
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 454.677,
+          "e": 455.011
+        },
+        {
+          "word": "nose",
+          "spoken": "nose",
+          "s": 455.011,
+          "e": 455.345
+        },
+        {
+          "word": "if",
+          "spoken": "if",
+          "s": 455.345,
+          "e": 455.513
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 455.513,
+          "e": 455.763
+        },
+        {
+          "word": "know!",
+          "spoken": "know!",
+          "s": 455.763,
+          "e": 456.098
+        },
+        {
+          "word": "Let's",
+          "spoken": "Let's",
+          "s": 456.098,
+          "e": 456.432
+        },
+        {
+          "word": "count",
+          "spoken": "count",
+          "s": 456.432,
+          "e": 456.85
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 456.85,
+          "e": 457.017
+        },
+        {
+          "word": "3",
+          "spoken": "three",
+          "s": 457.017,
+          "e": 457.435
+        },
+        {
+          "word": "together...",
+          "spoken": "together...",
+          "s": 457.435,
+          "e": 458.104
+        },
+        {
+          "word": "1",
+          "spoken": "one",
+          "s": 458.104,
+          "e": 458.354
+        },
+        {
+          "word": "...",
+          "spoken": "...",
+          "s": 458.354,
+          "e": 458.522
+        },
+        {
+          "word": "2",
+          "spoken": "two",
+          "s": 458.522,
+          "e": 458.772
+        },
+        {
+          "word": "...",
+          "spoken": "...",
+          "s": 458.772,
+          "e": 458.94
+        },
+        {
+          "word": "3",
+          "spoken": "three",
+          "s": 458.94,
+          "e": 459.358
+        },
+        {
+          "word": "!",
+          "spoken": "!",
+          "s": 459.358,
+          "e": 459.525
+        },
+        {
+          "word": "What",
+          "spoken": "What",
+          "s": 459.525,
+          "e": 459.859
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 459.859,
+          "e": 460.026
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 460.026,
+          "e": 460.361
+        },
+        {
+          "word": "cosmic",
+          "spoken": "cosmic",
+          "s": 460.361,
+          "e": 460.862
+        },
+        {
+          "word": "guess?",
+          "spoken": "guess?",
+          "s": 460.862,
+          "e": 461.28
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "text": "Hooray, you got it! It is snowy Enceladus! Those frosty water geysers sprinkle brand-new ice crystals into Saturn's outer ring every single day!",
+      "spoken": "Hooray, you got it! It is snowy Enceladus! Those frosty water geysers sprinkle brand-new ice crystals into Saturn's outer ring every single day!",
+      "s": 461.46,
+      "e": 471.985,
+      "words": [
+        {
+          "word": "Hooray,",
+          "spoken": "Hooray,",
+          "s": 461.46,
+          "e": 462.004
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 462.004,
+          "e": 462.277
+        },
+        {
+          "word": "got",
+          "spoken": "got",
+          "s": 462.277,
+          "e": 462.549
+        },
+        {
+          "word": "it!",
+          "spoken": "it!",
+          "s": 462.549,
+          "e": 462.73
+        },
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 462.73,
+          "e": 462.912
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 462.912,
+          "e": 463.093
+        },
+        {
+          "word": "snowy",
+          "spoken": "snowy",
+          "s": 463.093,
+          "e": 463.547
+        },
+        {
+          "word": "Enceladus!",
+          "spoken": "Enceladus!",
+          "s": 463.547,
+          "e": 464.363
+        },
+        {
+          "word": "Those",
+          "spoken": "Those",
+          "s": 464.363,
+          "e": 464.817
+        },
+        {
+          "word": "frosty",
+          "spoken": "frosty",
+          "s": 464.817,
+          "e": 465.362
+        },
+        {
+          "word": "water",
+          "spoken": "water",
+          "s": 465.362,
+          "e": 465.815
+        },
+        {
+          "word": "geysers",
+          "spoken": "geysers",
+          "s": 465.815,
+          "e": 466.45
+        },
+        {
+          "word": "sprinkle",
+          "spoken": "sprinkle",
+          "s": 466.45,
+          "e": 467.176
+        },
+        {
+          "word": "brand-new",
+          "spoken": "brand-new",
+          "s": 467.176,
+          "e": 467.902
+        },
+        {
+          "word": "ice",
+          "spoken": "ice",
+          "s": 467.902,
+          "e": 468.174
+        },
+        {
+          "word": "crystals",
+          "spoken": "crystals",
+          "s": 468.174,
+          "e": 468.9
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 468.9,
+          "e": 469.263
+        },
+        {
+          "word": "Saturn's",
+          "spoken": "Saturn's",
+          "s": 469.263,
+          "e": 469.898
+        },
+        {
+          "word": "outer",
+          "spoken": "outer",
+          "s": 469.898,
+          "e": 470.352
+        },
+        {
+          "word": "ring",
+          "spoken": "ring",
+          "s": 470.352,
+          "e": 470.715
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 470.715,
+          "e": 471.168
+        },
+        {
+          "word": "single",
+          "spoken": "single",
+          "s": 471.168,
+          "e": 471.713
+        },
+        {
+          "word": "day!",
+          "spoken": "day!",
+          "s": 471.713,
+          "e": 471.985
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "text": "Now here is our trickiest, funniest bonus question, number [three|3]! If we dropped giant Saturn into a cosmic bathtub, would it sink like a rock, or float?",
+      "spoken": "Now here is our trickiest, funniest bonus question, number three! If we dropped giant Saturn into a cosmic bathtub, would it sink like a rock, or float?",
+      "s": 472.165,
+      "e": 483.015,
+      "words": [
+        {
+          "word": "Now",
+          "spoken": "Now",
+          "s": 472.165,
+          "e": 472.428
+        },
+        {
+          "word": "here",
+          "spoken": "here",
+          "s": 472.428,
+          "e": 472.778
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 472.778,
+          "e": 472.953
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 472.953,
+          "e": 473.215
+        },
+        {
+          "word": "trickiest,",
+          "spoken": "trickiest,",
+          "s": 473.215,
+          "e": 474.003
+        },
+        {
+          "word": "funniest",
+          "spoken": "funniest",
+          "s": 474.003,
+          "e": 474.703
+        },
+        {
+          "word": "bonus",
+          "spoken": "bonus",
+          "s": 474.703,
+          "e": 475.14
+        },
+        {
+          "word": "question,",
+          "spoken": "question,",
+          "s": 475.14,
+          "e": 475.84
+        },
+        {
+          "word": "number",
+          "spoken": "number",
+          "s": 475.84,
+          "e": 476.365
+        },
+        {
+          "word": "3",
+          "spoken": "three",
+          "s": 476.365,
+          "e": 476.803
+        },
+        {
+          "word": "!",
+          "spoken": "!",
+          "s": 476.803,
+          "e": 476.978
+        },
+        {
+          "word": "If",
+          "spoken": "If",
+          "s": 476.978,
+          "e": 477.153
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 477.153,
+          "e": 477.328
+        },
+        {
+          "word": "dropped",
+          "spoken": "dropped",
+          "s": 477.328,
+          "e": 477.94
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 477.94,
+          "e": 478.378
+        },
+        {
+          "word": "Saturn",
+          "spoken": "Saturn",
+          "s": 478.378,
+          "e": 478.903
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 478.903,
+          "e": 479.253
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 479.253,
+          "e": 479.428
+        },
+        {
+          "word": "cosmic",
+          "spoken": "cosmic",
+          "s": 479.428,
+          "e": 479.953
+        },
+        {
+          "word": "bathtub,",
+          "spoken": "bathtub,",
+          "s": 479.953,
+          "e": 480.565
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 480.565,
+          "e": 481.003
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 481.003,
+          "e": 481.178
+        },
+        {
+          "word": "sink",
+          "spoken": "sink",
+          "s": 481.178,
+          "e": 481.528
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 481.528,
+          "e": 481.878
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 481.878,
+          "e": 482.053
+        },
+        {
+          "word": "rock,",
+          "spoken": "rock,",
+          "s": 482.053,
+          "e": 482.403
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 482.403,
+          "e": 482.578
+        },
+        {
+          "word": "float?",
+          "spoken": "float?",
+          "s": 482.578,
+          "e": 483.015
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "text": "Take a big breath and wiggle your fingers if you think you know! Count to [three|3] with Sprouty... [one|1]... [two|2]... [three|3]!",
+      "spoken": "Take a big breath and wiggle your fingers if you think you know! Count to three with Sprouty... one... two... three!",
+      "s": 483.195,
+      "e": 490.745,
+      "words": [
+        {
+          "word": "Take",
+          "spoken": "Take",
+          "s": 483.195,
+          "e": 483.523
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 483.523,
+          "e": 483.687
+        },
+        {
+          "word": "big",
+          "spoken": "big",
+          "s": 483.687,
+          "e": 483.934
+        },
+        {
+          "word": "breath",
+          "spoken": "breath",
+          "s": 483.934,
+          "e": 484.426
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 484.426,
+          "e": 484.672
+        },
+        {
+          "word": "wiggle",
+          "spoken": "wiggle",
+          "s": 484.672,
+          "e": 485.165
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 485.165,
+          "e": 485.493
+        },
+        {
+          "word": "fingers",
+          "spoken": "fingers",
+          "s": 485.493,
+          "e": 486.067
+        },
+        {
+          "word": "if",
+          "spoken": "if",
+          "s": 486.067,
+          "e": 486.231
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 486.231,
+          "e": 486.478
+        },
+        {
+          "word": "think",
+          "spoken": "think",
+          "s": 486.478,
+          "e": 486.888
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 486.888,
+          "e": 487.134
+        },
+        {
+          "word": "know!",
+          "spoken": "know!",
+          "s": 487.134,
+          "e": 487.462
+        },
+        {
+          "word": "Count",
+          "spoken": "Count",
+          "s": 487.462,
+          "e": 487.873
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 487.873,
+          "e": 488.037
+        },
+        {
+          "word": "3",
+          "spoken": "three",
+          "s": 488.037,
+          "e": 488.447
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 488.447,
+          "e": 488.775
+        },
+        {
+          "word": "Sprouty...",
+          "spoken": "Sprouty...",
+          "s": 488.775,
+          "e": 489.35
+        },
+        {
+          "word": "1",
+          "spoken": "one",
+          "s": 489.35,
+          "e": 489.596
+        },
+        {
+          "word": "...",
+          "spoken": "...",
+          "s": 489.596,
+          "e": 489.76
+        },
+        {
+          "word": "2",
+          "spoken": "two",
+          "s": 489.76,
+          "e": 490.006
+        },
+        {
+          "word": "...",
+          "spoken": "...",
+          "s": 490.006,
+          "e": 490.171
+        },
+        {
+          "word": "3",
+          "spoken": "three",
+          "s": 490.171,
+          "e": 490.581
+        },
+        {
+          "word": "!",
+          "spoken": "!",
+          "s": 490.581,
+          "e": 490.745
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "text": "Splash, bob, hooray! It would float like a giant golden beach ball! That is the coolest twist: even giant things can be super light inside!",
+      "spoken": "Splash, bob, hooray! It would float like a giant golden beach ball! That is the coolest twist: even giant things can be super light inside!",
+      "s": 490.925,
+      "e": 500.75,
+      "words": [
+        {
+          "word": "Splash,",
+          "spoken": "Splash,",
+          "s": 490.925,
+          "e": 491.461
+        },
+        {
+          "word": "bob,",
+          "spoken": "bob,",
+          "s": 491.461,
+          "e": 491.729
+        },
+        {
+          "word": "hooray!",
+          "spoken": "hooray!",
+          "s": 491.729,
+          "e": 492.265
+        },
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 492.265,
+          "e": 492.443
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 492.443,
+          "e": 492.89
+        },
+        {
+          "word": "float",
+          "spoken": "float",
+          "s": 492.89,
+          "e": 493.337
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 493.337,
+          "e": 493.694
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 493.694,
+          "e": 493.873
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 493.873,
+          "e": 494.319
+        },
+        {
+          "word": "golden",
+          "spoken": "golden",
+          "s": 494.319,
+          "e": 494.855
+        },
+        {
+          "word": "beach",
+          "spoken": "beach",
+          "s": 494.855,
+          "e": 495.302
+        },
+        {
+          "word": "ball!",
+          "spoken": "ball!",
+          "s": 495.302,
+          "e": 495.659
+        },
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 495.659,
+          "e": 496.016
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 496.016,
+          "e": 496.195
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 496.195,
+          "e": 496.463
+        },
+        {
+          "word": "coolest",
+          "spoken": "coolest",
+          "s": 496.463,
+          "e": 497.088
+        },
+        {
+          "word": "twist:",
+          "spoken": "twist:",
+          "s": 497.088,
+          "e": 497.535
+        },
+        {
+          "word": "even",
+          "spoken": "even",
+          "s": 497.535,
+          "e": 497.892
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 497.892,
+          "e": 498.338
+        },
+        {
+          "word": "things",
+          "spoken": "things",
+          "s": 498.338,
+          "e": 498.874
+        },
+        {
+          "word": "can",
+          "spoken": "can",
+          "s": 498.874,
+          "e": 499.142
+        },
+        {
+          "word": "be",
+          "spoken": "be",
+          "s": 499.142,
+          "e": 499.321
+        },
+        {
+          "word": "super",
+          "spoken": "super",
+          "s": 499.321,
+          "e": 499.768
+        },
+        {
+          "word": "light",
+          "spoken": "light",
+          "s": 499.768,
+          "e": 500.214
+        },
+        {
+          "word": "inside!",
+          "spoken": "inside!",
+          "s": 500.214,
+          "e": 500.75
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "text": "Think about that amazing double surprise! Solid-looking rings turn out to be dancing snowballs, and a planet holding [seven hundred|700] Earths is light enough to float!",
+      "spoken": "Think about that amazing double surprise! Solid-looking rings turn out to be dancing snowballs, and a planet holding seven hundred Earths is light enough to float!",
+      "s": 500.93,
+      "e": 511.43,
+      "words": [
+        {
+          "word": "Think",
+          "spoken": "Think",
+          "s": 500.93,
+          "e": 501.319
+        },
+        {
+          "word": "about",
+          "spoken": "about",
+          "s": 501.319,
+          "e": 501.708
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 501.708,
+          "e": 502.019
+        },
+        {
+          "word": "amazing",
+          "spoken": "amazing",
+          "s": 502.019,
+          "e": 502.563
+        },
+        {
+          "word": "double",
+          "spoken": "double",
+          "s": 502.563,
+          "e": 503.03
+        },
+        {
+          "word": "surprise!",
+          "spoken": "surprise!",
+          "s": 503.03,
+          "e": 503.652
+        },
+        {
+          "word": "Solid-looking",
+          "spoken": "Solid-looking",
+          "s": 503.652,
+          "e": 504.586
+        },
+        {
+          "word": "rings",
+          "spoken": "rings",
+          "s": 504.586,
+          "e": 504.974
+        },
+        {
+          "word": "turn",
+          "spoken": "turn",
+          "s": 504.974,
+          "e": 505.286
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 505.286,
+          "e": 505.519
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 505.519,
+          "e": 505.674
+        },
+        {
+          "word": "be",
+          "spoken": "be",
+          "s": 505.674,
+          "e": 505.83
+        },
+        {
+          "word": "dancing",
+          "spoken": "dancing",
+          "s": 505.83,
+          "e": 506.374
+        },
+        {
+          "word": "snowballs,",
+          "spoken": "snowballs,",
+          "s": 506.374,
+          "e": 507.074
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 507.074,
+          "e": 507.308
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 507.308,
+          "e": 507.463
+        },
+        {
+          "word": "planet",
+          "spoken": "planet",
+          "s": 507.463,
+          "e": 507.93
+        },
+        {
+          "word": "holding",
+          "spoken": "holding",
+          "s": 507.93,
+          "e": 508.474
+        },
+        {
+          "word": "700",
+          "spoken": "seven hundred",
+          "s": 508.474,
+          "e": 509.408
+        },
+        {
+          "word": "Earths",
+          "spoken": "Earths",
+          "s": 509.408,
+          "e": 509.874
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 509.874,
+          "e": 510.03
+        },
+        {
+          "word": "light",
+          "spoken": "light",
+          "s": 510.03,
+          "e": 510.419
+        },
+        {
+          "word": "enough",
+          "spoken": "enough",
+          "s": 510.419,
+          "e": 510.886
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 510.886,
+          "e": 511.041
+        },
+        {
+          "word": "float!",
+          "spoken": "float!",
+          "s": 511.041,
+          "e": 511.43
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "text": "You answered all [three|3] questions like a true astronaut! Give yourself a big space high-five, because your curious brain just shone brighter than a star!",
+      "spoken": "You answered all three questions like a true astronaut! Give yourself a big space high-five, because your curious brain just shone brighter than a star!",
+      "s": 511.61,
+      "e": 521.66,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 511.61,
+          "e": 511.847
+        },
+        {
+          "word": "answered",
+          "spoken": "answered",
+          "s": 511.847,
+          "e": 512.48
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 512.48,
+          "e": 512.718
+        },
+        {
+          "word": "3",
+          "spoken": "three",
+          "s": 512.718,
+          "e": 513.114
+        },
+        {
+          "word": "questions",
+          "spoken": "questions",
+          "s": 513.114,
+          "e": 513.826
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 513.826,
+          "e": 514.142
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 514.142,
+          "e": 514.301
+        },
+        {
+          "word": "true",
+          "spoken": "true",
+          "s": 514.301,
+          "e": 514.617
+        },
+        {
+          "word": "astronaut!",
+          "spoken": "astronaut!",
+          "s": 514.617,
+          "e": 515.329
+        },
+        {
+          "word": "Give",
+          "spoken": "Give",
+          "s": 515.329,
+          "e": 515.646
+        },
+        {
+          "word": "yourself",
+          "spoken": "yourself",
+          "s": 515.646,
+          "e": 516.279
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 516.279,
+          "e": 516.437
+        },
+        {
+          "word": "big",
+          "spoken": "big",
+          "s": 516.437,
+          "e": 516.675
+        },
+        {
+          "word": "space",
+          "spoken": "space",
+          "s": 516.675,
+          "e": 517.07
+        },
+        {
+          "word": "high-five,",
+          "spoken": "high-five,",
+          "s": 517.07,
+          "e": 517.703
+        },
+        {
+          "word": "because",
+          "spoken": "because",
+          "s": 517.703,
+          "e": 518.257
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 518.257,
+          "e": 518.574
+        },
+        {
+          "word": "curious",
+          "spoken": "curious",
+          "s": 518.574,
+          "e": 519.128
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 519.128,
+          "e": 519.523
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 519.523,
+          "e": 519.84
+        },
+        {
+          "word": "shone",
+          "spoken": "shone",
+          "s": 519.84,
+          "e": 520.236
+        },
+        {
+          "word": "brighter",
+          "spoken": "brighter",
+          "s": 520.236,
+          "e": 520.869
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 520.869,
+          "e": 521.185
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 521.185,
+          "e": 521.343
+        },
+        {
+          "word": "star!",
+          "spoken": "star!",
+          "s": 521.343,
+          "e": 521.66
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "text": "Great exploring today, little scientist! Remember, just like Saturn's rings, even big mysteries become clear when we look closely with kind, curious eyes and ask gentle questions.",
+      "spoken": "Great exploring today, little scientist! Remember, just like Saturn's rings, even big mysteries become clear when we look closely with kind, curious eyes and ask gentle questions.",
+      "s": 521.84,
+      "e": 534.74,
+      "words": [
+        {
+          "word": "Great",
+          "spoken": "Great",
+          "s": 521.84,
+          "e": 522.282
+        },
+        {
+          "word": "exploring",
+          "spoken": "exploring",
+          "s": 522.282,
+          "e": 523.077
+        },
+        {
+          "word": "today,",
+          "spoken": "today,",
+          "s": 523.077,
+          "e": 523.519
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 523.519,
+          "e": 524.049
+        },
+        {
+          "word": "scientist!",
+          "spoken": "scientist!",
+          "s": 524.049,
+          "e": 524.844
+        },
+        {
+          "word": "Remember,",
+          "spoken": "Remember,",
+          "s": 524.844,
+          "e": 525.551
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 525.551,
+          "e": 525.904
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 525.904,
+          "e": 526.258
+        },
+        {
+          "word": "Saturn's",
+          "spoken": "Saturn's",
+          "s": 526.258,
+          "e": 526.876
+        },
+        {
+          "word": "rings,",
+          "spoken": "rings,",
+          "s": 526.876,
+          "e": 527.318
+        },
+        {
+          "word": "even",
+          "spoken": "even",
+          "s": 527.318,
+          "e": 527.672
+        },
+        {
+          "word": "big",
+          "spoken": "big",
+          "s": 527.672,
+          "e": 527.937
+        },
+        {
+          "word": "mysteries",
+          "spoken": "mysteries",
+          "s": 527.937,
+          "e": 528.732
+        },
+        {
+          "word": "become",
+          "spoken": "become",
+          "s": 528.732,
+          "e": 529.262
+        },
+        {
+          "word": "clear",
+          "spoken": "clear",
+          "s": 529.262,
+          "e": 529.704
+        },
+        {
+          "word": "when",
+          "spoken": "when",
+          "s": 529.704,
+          "e": 530.057
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 530.057,
+          "e": 530.234
+        },
+        {
+          "word": "look",
+          "spoken": "look",
+          "s": 530.234,
+          "e": 530.587
+        },
+        {
+          "word": "closely",
+          "spoken": "closely",
+          "s": 530.587,
+          "e": 531.206
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 531.206,
+          "e": 531.559
+        },
+        {
+          "word": "kind,",
+          "spoken": "kind,",
+          "s": 531.559,
+          "e": 531.913
+        },
+        {
+          "word": "curious",
+          "spoken": "curious",
+          "s": 531.913,
+          "e": 532.531
+        },
+        {
+          "word": "eyes",
+          "spoken": "eyes",
+          "s": 532.531,
+          "e": 532.885
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 532.885,
+          "e": 533.15
+        },
+        {
+          "word": "ask",
+          "spoken": "ask",
+          "s": 533.15,
+          "e": 533.415
+        },
+        {
+          "word": "gentle",
+          "spoken": "gentle",
+          "s": 533.415,
+          "e": 533.945
+        },
+        {
+          "word": "questions.",
+          "spoken": "questions.",
+          "s": 533.945,
+          "e": 534.74
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "text": "Next time on WonderSprout Kids, Sprouty is steering our acorn star-bubble toward a dazzling sky full of shooting stars in the Geminid meteor shower! See you soon, space explorer!",
+      "spoken": "Next time on WonderSprout Kids, Sprouty is steering our acorn star-bubble toward a dazzling sky full of shooting stars in the Geminid meteor shower! See you soon, space explorer!",
+      "s": 534.82,
+      "e": 547.47,
+      "words": [
+        {
+          "word": "Next",
+          "spoken": "Next",
+          "s": 534.82,
+          "e": 535.167
+        },
+        {
+          "word": "time",
+          "spoken": "time",
+          "s": 535.167,
+          "e": 535.513
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 535.513,
+          "e": 535.686
+        },
+        {
+          "word": "WonderSprout",
+          "spoken": "WonderSprout",
+          "s": 535.686,
+          "e": 536.726
+        },
+        {
+          "word": "Kids,",
+          "spoken": "Kids,",
+          "s": 536.726,
+          "e": 537.073
+        },
+        {
+          "word": "Sprouty",
+          "spoken": "Sprouty",
+          "s": 537.073,
+          "e": 537.679
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 537.679,
+          "e": 537.853
+        },
+        {
+          "word": "steering",
+          "spoken": "steering",
+          "s": 537.853,
+          "e": 538.546
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 538.546,
+          "e": 538.806
+        },
+        {
+          "word": "acorn",
+          "spoken": "acorn",
+          "s": 538.806,
+          "e": 539.239
+        },
+        {
+          "word": "star-bubble",
+          "spoken": "star-bubble",
+          "s": 539.239,
+          "e": 540.105
+        },
+        {
+          "word": "toward",
+          "spoken": "toward",
+          "s": 540.105,
+          "e": 540.625
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 540.625,
+          "e": 540.798
+        },
+        {
+          "word": "dazzling",
+          "spoken": "dazzling",
+          "s": 540.798,
+          "e": 541.492
+        },
+        {
+          "word": "sky",
+          "spoken": "sky",
+          "s": 541.492,
+          "e": 541.752
+        },
+        {
+          "word": "full",
+          "spoken": "full",
+          "s": 541.752,
+          "e": 542.098
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 542.098,
+          "e": 542.271
+        },
+        {
+          "word": "shooting",
+          "spoken": "shooting",
+          "s": 542.271,
+          "e": 542.965
+        },
+        {
+          "word": "stars",
+          "spoken": "stars",
+          "s": 542.965,
+          "e": 543.398
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 543.398,
+          "e": 543.571
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 543.571,
+          "e": 543.831
+        },
+        {
+          "word": "Geminid",
+          "spoken": "Geminid",
+          "s": 543.831,
+          "e": 544.437
+        },
+        {
+          "word": "meteor",
+          "spoken": "meteor",
+          "s": 544.437,
+          "e": 544.957
+        },
+        {
+          "word": "shower!",
+          "spoken": "shower!",
+          "s": 544.957,
+          "e": 545.477
+        },
+        {
+          "word": "See",
+          "spoken": "See",
+          "s": 545.477,
+          "e": 545.737
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 545.737,
+          "e": 545.997
+        },
+        {
+          "word": "soon,",
+          "spoken": "soon,",
+          "s": 545.997,
+          "e": 546.344
+        },
+        {
+          "word": "space",
+          "spoken": "space",
+          "s": 546.344,
+          "e": 546.777
+        },
+        {
+          "word": "explorer!",
+          "spoken": "explorer!",
+          "s": 546.777,
+          "e": 547.47
+        }
+      ]
+    }
+  ]
+}

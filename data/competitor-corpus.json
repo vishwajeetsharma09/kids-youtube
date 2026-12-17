@@ -1,0 +1,769 @@
+{
+ "updatedAt": "2026-12-16T12:04:21.671Z",
+ "scannedShortsCount": 612,
+ "channelsCount": 146,
+ "topShorts": [
+  {
+   "title": "All About Bees for Kids: Bee Facts and Information for Children - FreeSchool",
+   "url": "https://www.youtube.com/watch?v=v6tUWk7vC6g",
+   "channel": "@FreeSchool",
+   "viewsText": "1.5M",
+   "publishedText": "3 years ago",
+   "durationText": "10:50",
+   "durationSeconds": 650,
+   "recent": false,
+   "views": 1500000,
+   "channelNormal": 68000,
+   "multiple": 22.1
+  },
+  {
+   "title": "Are vampires real?",
+   "url": "https://www.youtube.com/watch?v=rI27ucJ6y4g",
+   "channel": "@MysterySci",
+   "viewsText": "2M",
+   "publishedText": "1 year ago",
+   "durationText": "7:38",
+   "durationSeconds": 458,
+   "recent": false,
+   "views": 2000000,
+   "channelNormal": 159000,
+   "multiple": 12.6
+  },
+  {
+   "title": "All About Lizards for Kids - Facts About Lizards for Children: FreeSchool",
+   "url": "https://www.youtube.com/watch?v=xzGBQgdBEbM",
+   "channel": "@FreeSchool",
+   "viewsText": "858K",
+   "publishedText": "3 years ago",
+   "durationText": "10:14",
+   "durationSeconds": 614,
+   "recent": false,
+   "views": 858000,
+   "channelNormal": 68000,
+   "multiple": 12.6
+  },
+  {
+   "title": "The Closest Thing We Have to Alien Technology",
+   "url": "https://www.youtube.com/watch?v=MiUHjLxm3V0",
+   "channel": "@Veritasium",
+   "viewsText": "72M",
+   "publishedText": "11 months ago",
+   "durationText": "55:00",
+   "durationSeconds": 3300,
+   "recent": false,
+   "views": 72000000,
+   "channelNormal": 9900000,
+   "multiple": 7.3
+  },
+  {
+   "title": "What if these Deadliest Insect Bites You? 🐜🕷️ 🐛 Centipede, Bullet Ant, Cockroach, Bed Bug & Others",
+   "url": "https://www.youtube.com/watch?v=AEx6-kPFygI",
+   "channel": "@Peekaboo_Kidz",
+   "viewsText": "1.5M",
+   "publishedText": "2 months ago",
+   "durationText": "56:01",
+   "durationSeconds": 3361,
+   "recent": false,
+   "views": 1500000,
+   "channelNormal": 207000,
+   "multiple": 7.2
+  },
+  {
+   "title": "Countries of the World Song! | KLT",
+   "url": "https://www.youtube.com/watch?v=K14xMmgSihU",
+   "channel": "@KLT",
+   "viewsText": "1.8M",
+   "publishedText": "9 months ago",
+   "durationText": "21:55",
+   "durationSeconds": 1315,
+   "recent": false,
+   "views": 1800000,
+   "channelNormal": 293000,
+   "multiple": 6.1
+  },
+  {
+   "title": "Baby Animals Down Under Full Episode | Koalas, Bats, and More Forest Babies! | Nat Geo Kids",
+   "url": "https://www.youtube.com/watch?v=nKni5xQ0DFw",
+   "channel": "@NatGeoKids",
+   "viewsText": "157K",
+   "publishedText": "1 month ago",
+   "durationText": "44:13",
+   "durationSeconds": 2653,
+   "recent": false,
+   "views": 157000,
+   "channelNormal": 22000,
+   "multiple": 7.1
+  },
+  {
+   "title": "How HIV Started a Century Before Anyone Noticed",
+   "url": "https://www.youtube.com/watch?v=61bgzr1LE8A",
+   "channel": "@besmart",
+   "viewsText": "4.9M",
+   "publishedText": "4 months ago",
+   "durationText": "28:10",
+   "durationSeconds": 1690,
+   "recent": false,
+   "views": 4900000,
+   "channelNormal": 1000000,
+   "multiple": 4.9
+  },
+  {
+   "title": "ROBOFORMING: The Future of Metalworking? (I Had NO IDEA This Was Possible) - Smarter Every Day 290",
+   "url": "https://www.youtube.com/watch?v=dCXu8Ju_fdY",
+   "channel": "@SmarterEveryDay",
+   "viewsText": "8.3M",
+   "publishedText": "3 years ago",
+   "durationText": "29:47",
+   "durationSeconds": 1787,
+   "recent": false,
+   "views": 8300000,
+   "channelNormal": 1900000,
+   "multiple": 4.4
+  },
+  {
+   "title": "'Too Much Glue' read by Nicole Byer",
+   "url": "https://www.youtube.com/watch?v=5ISKUMy1980",
+   "channel": "@StorylineOnline",
+   "viewsText": "5.9M",
+   "publishedText": "1 year ago",
+   "durationText": "7:51",
+   "durationSeconds": 471,
+   "recent": false,
+   "views": 5900000,
+   "channelNormal": 1400000,
+   "multiple": 4.2
+  },
+  {
+   "title": "All About Sea Lions for Kids: Sea Lion Facts and Information for Children - FreeSchool",
+   "url": "https://www.youtube.com/watch?v=jZlral-M38w",
+   "channel": "@FreeSchool",
+   "viewsText": "349K",
+   "publishedText": "3 years ago",
+   "durationText": "8:12",
+   "durationSeconds": 492,
+   "recent": false,
+   "views": 349000,
+   "channelNormal": 68000,
+   "multiple": 5.1
+  },
+  {
+   "title": "Mark Rober vs Dude Perfect- Ultimate Robot Battle",
+   "url": "https://www.youtube.com/watch?v=P4gNS0Iiu0Q",
+   "channel": "@MarkRober",
+   "viewsText": "142M",
+   "publishedText": "2 years ago",
+   "durationText": "19:00",
+   "durationSeconds": 1140,
+   "recent": false,
+   "views": 142000000,
+   "channelNormal": 43000000,
+   "multiple": 3.3
+  },
+  {
+   "title": "Refueling a NUCLEAR REACTOR - Smarter Every Day 311",
+   "url": "https://www.youtube.com/watch?v=v0afQ6w3Bjw",
+   "channel": "@SmarterEveryDay",
+   "viewsText": "7.5M",
+   "publishedText": "1 year ago",
+   "durationText": "1:46:08",
+   "durationSeconds": 6368,
+   "recent": false,
+   "views": 7500000,
+   "channelNormal": 1900000,
+   "multiple": 3.9
+  },
+  {
+   "title": "Magical Princess Yoga 👑 | 40 Minute Kids Yoga Adventure | Cosmic Kids",
+   "url": "https://www.youtube.com/watch?v=jik718RMrTs",
+   "channel": "@CosmicKidsYoga",
+   "viewsText": "260K",
+   "publishedText": "3 months ago",
+   "durationText": "40:42",
+   "durationSeconds": 2442,
+   "recent": false,
+   "views": 260000,
+   "channelNormal": 53000,
+   "multiple": 4.9
+  },
+  {
+   "title": "AI Just Crossed the Terrifying Line - Now What?",
+   "url": "https://www.youtube.com/watch?v=ujkD4SxPKOI",
+   "channel": "@kurzgesagt",
+   "viewsText": "25M",
+   "publishedText": "2 months ago",
+   "durationText": "21:44",
+   "durationSeconds": 1304,
+   "recent": false,
+   "views": 25000000,
+   "channelNormal": 7100000,
+   "multiple": 3.5
+  },
+  {
+   "title": "Octopus vs Underwater Maze",
+   "url": "https://www.youtube.com/watch?v=7__r4FVj-EI",
+   "channel": "@MarkRober",
+   "viewsText": "119M",
+   "publishedText": "3 years ago",
+   "durationText": "17:13",
+   "durationSeconds": 1033,
+   "recent": false,
+   "views": 119000000,
+   "channelNormal": 43000000,
+   "multiple": 2.8
+  },
+  {
+   "title": "I Accidentally Photographed Something Unknown During the Eclipse - Smarter Every Day 298",
+   "url": "https://www.youtube.com/watch?v=bQF51mqzrY4",
+   "channel": "@SmarterEveryDay",
+   "viewsText": "6.2M",
+   "publishedText": "2 years ago",
+   "durationText": "23:41",
+   "durationSeconds": 1421,
+   "recent": false,
+   "views": 6200000,
+   "channelNormal": 1900000,
+   "multiple": 3.3
+  },
+  {
+   "title": "'So Much Slime' read by June Squibb",
+   "url": "https://www.youtube.com/watch?v=S9IZCjfZxH0",
+   "channel": "@StorylineOnline",
+   "viewsText": "4.6M",
+   "publishedText": "2 years ago",
+   "durationText": "9:01",
+   "durationSeconds": 541,
+   "recent": false,
+   "views": 4600000,
+   "channelNormal": 1400000,
+   "multiple": 3.3
+  },
+  {
+   "title": "This Woman Cured Her Cancer with an Insane Method",
+   "url": "https://www.youtube.com/watch?v=0NY2gAftzJE",
+   "channel": "@kurzgesagt",
+   "viewsText": "21M",
+   "publishedText": "3 months ago",
+   "durationText": "15:14",
+   "durationSeconds": 914,
+   "recent": false,
+   "views": 21000000,
+   "channelNormal": 7100000,
+   "multiple": 3
+  },
+  {
+   "title": "Learn All 50 States of the U.S. | U.S. Geography for Kids",
+   "url": "https://www.youtube.com/watch?v=BvEIcjONyRU",
+   "channel": "@HomeschoolPop",
+   "viewsText": "148K",
+   "publishedText": "3 months ago",
+   "durationText": "46:26",
+   "durationSeconds": 2786,
+   "recent": false,
+   "views": 148000,
+   "channelNormal": 35000,
+   "multiple": 4.2
+  },
+  {
+   "title": "The Yuckiest Animals | SciShow Kids Compilation",
+   "url": "https://www.youtube.com/watch?v=4VinwOQkHGg",
+   "channel": "@SciShowKids",
+   "viewsText": "896K",
+   "publishedText": "1 year ago",
+   "durationText": "26:34",
+   "durationSeconds": 1594,
+   "recent": false,
+   "views": 896000,
+   "channelNormal": 256000,
+   "multiple": 3.5
+  },
+  {
+   "title": "Super Duper Counting Games with the Numberblocks | Learn to Count for Kids | Numberblocks",
+   "url": "https://www.youtube.com/watch?v=i8HP2Btj7kk",
+   "channel": "@Numberblocks",
+   "viewsText": "2.2M",
+   "publishedText": "1 month ago",
+   "durationText": "53:42",
+   "durationSeconds": 3222,
+   "recent": false,
+   "views": 2200000,
+   "channelNormal": 677000,
+   "multiple": 3.2
+  },
+  {
+   "title": "The Grinch Yoga Adventure | Christmas Yoga for Kids! | Cosmic Kids",
+   "url": "https://www.youtube.com/watch?v=nAxB65X4mnI",
+   "channel": "@CosmicKidsYoga",
+   "viewsText": "203K",
+   "publishedText": "3 weeks ago",
+   "durationText": "12:21",
+   "durationSeconds": 741,
+   "recent": false,
+   "views": 203000,
+   "channelNormal": 53000,
+   "multiple": 3.8
+  },
+  {
+   "title": "Meet The Big and Scary Carnotaurus | Carter Special | Dinolings Official",
+   "url": "https://www.youtube.com/watch?v=abXv0Ty6CCI",
+   "channel": "@PinkfongDinosaurs",
+   "viewsText": "3.6M",
+   "publishedText": "4 months ago",
+   "durationText": "7:01",
+   "durationSeconds": 421,
+   "recent": false,
+   "views": 3600000,
+   "channelNormal": 1200000,
+   "multiple": 3
+  },
+  {
+   "title": "Acid vs Lava- Testing Liquids That Melt Everything",
+   "url": "https://www.youtube.com/watch?v=JdFRjsEZrmU",
+   "channel": "@MarkRober",
+   "viewsText": "102M",
+   "publishedText": "3 years ago",
+   "durationText": "20:37",
+   "durationSeconds": 1237,
+   "recent": false,
+   "views": 102000000,
+   "channelNormal": 43000000,
+   "multiple": 2.4
+  },
+  {
+   "title": "Rapunzel Yoga Adventure for Kids | Princess Fairy Tale Yoga | Cosmic Kids",
+   "url": "https://www.youtube.com/watch?v=dtvMSRP651c",
+   "channel": "@CosmicKidsYoga",
+   "viewsText": "190K",
+   "publishedText": "5 months ago",
+   "durationText": "19:11",
+   "durationSeconds": 1151,
+   "recent": false,
+   "views": 190000,
+   "channelNormal": 53000,
+   "multiple": 3.6
+  },
+  {
+   "title": "Sleeping Beauty Yoga Adventure for Kids | Cosmic Kids Fairy Tale Yoga",
+   "url": "https://www.youtube.com/watch?v=KNRSNb7doCw",
+   "channel": "@CosmicKidsYoga",
+   "viewsText": "189K",
+   "publishedText": "5 months ago",
+   "durationText": "24:16",
+   "durationSeconds": 1456,
+   "recent": false,
+   "views": 189000,
+   "channelNormal": 53000,
+   "multiple": 3.6
+  },
+  {
+   "title": "Let's Learn the Times Tables! - Multiplication Made Easy | Learn to Count for Kids | Numberblocks",
+   "url": "https://www.youtube.com/watch?v=dPOUvBwPt2k",
+   "channel": "@Numberblocks",
+   "viewsText": "2M",
+   "publishedText": "3 weeks ago",
+   "durationText": "1:02:51",
+   "durationSeconds": 3771,
+   "recent": false,
+   "views": 2000000,
+   "channelNormal": 677000,
+   "multiple": 3
+  },
+  {
+   "title": "You can see quantum mechanics with your own eyes. Let me show you",
+   "url": "https://www.youtube.com/watch?v=KfODG5REyss",
+   "channel": "@Veritasium",
+   "viewsText": "25M",
+   "publishedText": "1 month ago",
+   "durationText": "1:05:56",
+   "durationSeconds": 3956,
+   "recent": false,
+   "views": 25000000,
+   "channelNormal": 9900000,
+   "multiple": 2.5
+  },
+  {
+   "title": "Super Mario Yoga 🍄  | Yoga for Kids | Cosmic Kids Yoga Adventure",
+   "url": "https://www.youtube.com/watch?v=gXg4nq_C0vU",
+   "channel": "@CosmicKidsYoga",
+   "viewsText": "186K",
+   "publishedText": "4 months ago",
+   "durationText": "17:29",
+   "durationSeconds": 1049,
+   "recent": false,
+   "views": 186000,
+   "channelNormal": 53000,
+   "multiple": 3.5
+  },
+  {
+   "title": "A Giant Crack Opened in Africa - 37 Miles in Just 10 Days!",
+   "url": "https://www.youtube.com/watch?v=z9gyTmgQ4EA",
+   "channel": "@BRIGHTSIDEOFFICIAL",
+   "viewsText": "82K",
+   "publishedText": "3 days ago",
+   "durationText": "54:26",
+   "durationSeconds": 3266,
+   "recent": true,
+   "views": 82000,
+   "channelNormal": 22000,
+   "multiple": 3.7
+  },
+  {
+   "title": "1,000 Years of Stress Beneath California — What Happens Next?",
+   "url": "https://www.youtube.com/watch?v=hX10lAZ7Mmw",
+   "channel": "@BRIGHTSIDEOFFICIAL",
+   "viewsText": "82K",
+   "publishedText": "8 days ago",
+   "durationText": "1:31:23",
+   "durationSeconds": 5483,
+   "recent": true,
+   "views": 82000,
+   "channelNormal": 22000,
+   "multiple": 3.7
+  },
+  {
+   "title": "My Rock, Paper, Scissors Robot Never Loses (+9 Other Inventions)",
+   "url": "https://www.youtube.com/watch?v=Twn_4AW0M6U",
+   "channel": "@MarkRober",
+   "viewsText": "96M",
+   "publishedText": "2 years ago",
+   "durationText": "19:17",
+   "durationSeconds": 1157,
+   "recent": false,
+   "views": 96000000,
+   "channelNormal": 43000000,
+   "multiple": 2.2
+  },
+  {
+   "title": "I Was SCARED To Say This To NASA... (But I said it anyway) - Smarter Every Day 293",
+   "url": "https://www.youtube.com/watch?v=OoJsPvmFixU",
+   "channel": "@SmarterEveryDay",
+   "viewsText": "5M",
+   "publishedText": "3 years ago",
+   "durationText": "1:05:20",
+   "durationSeconds": 3920,
+   "recent": false,
+   "views": 5000000,
+   "channelNormal": 1900000,
+   "multiple": 2.6
+  },
+  {
+   "title": "Why Everyone Suddenly Has Autism (It’s Not What You Think)",
+   "url": "https://www.youtube.com/watch?v=E-yaxqDsfgY",
+   "channel": "@besmart",
+   "viewsText": "2.6M",
+   "publishedText": "1 year ago",
+   "durationText": "36:48",
+   "durationSeconds": 2208,
+   "recent": false,
+   "views": 2600000,
+   "channelNormal": 1000000,
+   "multiple": 2.6
+  },
+  {
+   "title": "Exploring the Lost City of Petra - Petra, Jordan for Kids: FreeSchool",
+   "url": "https://www.youtube.com/watch?v=hslTalJr1JQ",
+   "channel": "@FreeSchool",
+   "viewsText": "210K",
+   "publishedText": "3 years ago",
+   "durationText": "8:37",
+   "durationSeconds": 517,
+   "recent": false,
+   "views": 210000,
+   "channelNormal": 68000,
+   "multiple": 3.1
+  },
+  {
+   "title": "The Insane Real Engineering of the Nazi Enigma Machine",
+   "url": "https://www.youtube.com/watch?v=JsBZOcqZerk",
+   "channel": "@Veritasium",
+   "viewsText": "22M",
+   "publishedText": "2 months ago",
+   "durationText": "47:42",
+   "durationSeconds": 2862,
+   "recent": false,
+   "views": 22000000,
+   "channelNormal": 9900000,
+   "multiple": 2.2
+  },
+  {
+   "title": "I Tried To Make Something In America (The Smarter Scrubber Experiment) - Smarter Every Day 308",
+   "url": "https://www.youtube.com/watch?v=3ZTGwcHQfLY",
+   "channel": "@SmarterEveryDay",
+   "viewsText": "4.5M",
+   "publishedText": "1 year ago",
+   "durationText": "48:53",
+   "durationSeconds": 2933,
+   "recent": false,
+   "views": 4500000,
+   "channelNormal": 1900000,
+   "multiple": 2.4
+  },
+  {
+   "title": "America Isn't Ready For What's Coming This Winter",
+   "url": "https://www.youtube.com/watch?v=R0plAULrHWk",
+   "channel": "@BRIGHTSIDEOFFICIAL",
+   "viewsText": "69K",
+   "publishedText": "6 days ago",
+   "durationText": "1:26:50",
+   "durationSeconds": 5210,
+   "recent": true,
+   "views": 69000,
+   "channelNormal": 22000,
+   "multiple": 3.1
+  },
+  {
+   "title": "'The Three Little Pigs and the Somewhat Bad Wolf' read by Kaia Gerber",
+   "url": "https://www.youtube.com/watch?v=bY4FWXqxTlc",
+   "channel": "@StorylineOnline",
+   "viewsText": "3.2M",
+   "publishedText": "2 years ago",
+   "durationText": "8:40",
+   "durationSeconds": 520,
+   "recent": false,
+   "views": 3200000,
+   "channelNormal": 1400000,
+   "multiple": 2.3
+  }
+ ],
+ "discoveredChannels": [
+  {
+   "handle": "@KidsRomaShow",
+   "sampleTitle": "Inside Your Body! Learn Healthy Habits",
+   "sampleViews": 73000000,
+   "query": "human body for kids full episode"
+  },
+  {
+   "handle": "@Netflix",
+   "sampleTitle": "Our Planet | Coastal Seas | FULL EPISODE | Netflix",
+   "sampleViews": 46000000,
+   "query": "ocean animals for kids documentary"
+  },
+  {
+   "handle": "@tudortotz",
+   "sampleTitle": "Discover Dinosaurs | Diorama Kid's Craft with an Erupting Paper Mache Volcano!",
+   "sampleViews": 40000000,
+   "query": "dinosaurs for kids 10 minutes educational"
+  },
+  {
+   "handle": "@Howdytoons",
+   "sampleTitle": "Top 10 Dino Songs - Dinosaur Songs for Kids from Dinostory by Howdytoons",
+   "sampleViews": 34000000,
+   "query": "dinosaurs for kids 10 minutes educational"
+  },
+  {
+   "handle": "@RealWild",
+   "sampleTitle": "Steve Irwin Meets The World's Most Venomous Snakes | Real Wild",
+   "sampleViews": 29000000,
+   "query": "animals for kids documentary learning"
+  },
+  {
+   "handle": "@UltraKidsZone",
+   "sampleTitle": "Magic Bell - जादुई घंटी – Animation Moral Stories For Kids In Hindi",
+   "sampleViews": 26000000,
+   "query": "bedtime moral story for kids animated"
+  },
+  {
+   "handle": "@VaniMani_Kids",
+   "sampleTitle": "Catching Bugs at Home: Amazing Insect Facts & Sounds for Kids",
+   "sampleViews": 26000000,
+   "query": "insects and bugs for kids educational"
+  },
+  {
+   "handle": "@ScenicScenes",
+   "sampleTitle": "Amazing Scene of Wild Animals In 4K - Scenic Relaxation Film",
+   "sampleViews": 23000000,
+   "query": "animals for kids documentary learning"
+  },
+  {
+   "handle": "@Peekaboo_Kidz",
+   "sampleTitle": "How Do Your Body Parts Work? | Non Stop Episodes | The Dr. Binocs Show | PEEKABOO KIDZ",
+   "sampleViews": 22000000,
+   "query": "human body for kids full episode"
+  },
+  {
+   "handle": "@SpeedieDiDi",
+   "sampleTitle": "Dinosaurs for Kids | Learn Dinosaur Names with Dinosaur Toys and Dinosaur Cartoon | Speedie DiDi",
+   "sampleViews": 19000000,
+   "query": "dinosaurs for kids 10 minutes educational"
+  },
+  {
+   "handle": "@NetflixJr",
+   "sampleTitle": "\"Body Parts\" - StoryBots Super Songs Episode 2 | Netflix Jr",
+   "sampleViews": 18000000,
+   "query": "human body for kids full episode"
+  },
+  {
+   "handle": "@BRIGHTSIDEOFFICIAL",
+   "sampleTitle": "A Journey Inside Your Body",
+   "sampleViews": 18000000,
+   "query": "human body science for kids full episode"
+  },
+  {
+   "handle": "@LearnBright",
+   "sampleTitle": "Dinosaurs for Kids | Learn about Dinosaur History, Fossils, Dinosaur Extinction and more!",
+   "sampleViews": 17000000,
+   "query": "dinosaurs for kids 10 minutes educational"
+  },
+  {
+   "handle": "@DINO-MITE",
+   "sampleTitle": "ALL 90 DINOSAURS IN THE JUNGLE | SHOWCASE | JURASSIC WORLD | JURASSIC PARK",
+   "sampleViews": 14000000,
+   "query": "dinosaurs for kids 10 minutes educational"
+  },
+  {
+   "handle": "@TerraGreen1",
+   "sampleTitle": "The Craziest Insect Videos On The Internet!",
+   "sampleViews": 12000000,
+   "query": "insects and bugs for kids educational"
+  },
+  {
+   "handle": "@kiddopedia",
+   "sampleTitle": "INSECTS FOR KIDS Learning – Insect Names and Sounds for Children, Toddlers, Kindergarten & Preschool",
+   "sampleViews": 12000000,
+   "query": "insects and bugs for kids educational"
+  },
+  {
+   "handle": "@LearningToolkit",
+   "sampleTitle": "Learn about DINOSAURS! | Fun & Educational Compilation | Dinosaur Facts",
+   "sampleViews": 11000000,
+   "query": "dinosaurs for kids 10 minutes educational"
+  },
+  {
+   "handle": "@BlippiPlaytime",
+   "sampleTitle": "Blippi Learns about Human Anatomy | Blippi Full Episodes | Educational Videos for Kids | Blippi Toys",
+   "sampleViews": 9900000,
+   "query": "human body for kids full episode"
+  },
+  {
+   "handle": "@KidsDianaShow",
+   "sampleTitle": "Human Body & More Fun Science Stories for Kids",
+   "sampleViews": 9400000,
+   "query": "human body for kids full episode"
+  },
+  {
+   "handle": "@klt",
+   "sampleTitle": "Organs of the Human Body Songs  | Anatomy Education Songs",
+   "sampleViews": 8700000,
+   "query": "human body for kids full episode"
+  },
+  {
+   "handle": "@Underworld5s",
+   "sampleTitle": "5 Stunning Volcano Eruptions Caught On Camera",
+   "sampleViews": 8300000,
+   "query": "how volcanoes work for kids science"
+  },
+  {
+   "handle": "@LittleFoxKids",
+   "sampleTitle": "Dinosaurs Songs 19 min | Ten Little Dinosaurs + More | Tyrannosaurus, Stegosaurus | Songs for Kids",
+   "sampleViews": 8200000,
+   "query": "dinosaurs for kids 10 minutes educational"
+  },
+  {
+   "handle": "@VladandNiki",
+   "sampleTitle": "Kids catching GIANT bugs at Home and learn facts about Insects!",
+   "sampleViews": 8200000,
+   "query": "insects and bugs for kids educational"
+  },
+  {
+   "handle": "@PinkfongDinosaurs",
+   "sampleTitle": "📚 Dinosaur Encyclopedia | Learn About Different Dinosaurs | Pinkfong for Kids",
+   "sampleViews": 7900000,
+   "query": "dinosaurs for kids 10 minutes educational"
+  },
+  {
+   "handle": "@travpedia",
+   "sampleTitle": "UNREAL AMAZON – Nature’s Most Dangerous Paradise (Full Documentary)",
+   "sampleViews": 7900000,
+   "query": "animals for kids documentary learning"
+  },
+  {
+   "handle": "@CheetahbooNurseryRhymes",
+   "sampleTitle": "Let's learn various dinosaurs with songs❗ 🦖 | T-rex | Nursery rhymes | Kids song | #Cheetahboo",
+   "sampleViews": 7700000,
+   "query": "dinosaurs for kids 10 minutes educational"
+  },
+  {
+   "handle": "@WizzExplore",
+   "sampleTitle": "Planet Cosmo | Every Planet in Our Solar System Explored | Full Episodes | Wizz Explore",
+   "sampleViews": 6900000,
+   "query": "solar system planets for kids adventure"
+  },
+  {
+   "handle": "@space-and-science",
+   "sampleTitle": "The Depths of the North Sea: Life in the Cold Abyss | Secrets of the Seas Ep. 1 | 4K UHD Documentary",
+   "sampleViews": 6700000,
+   "query": "ocean animals for kids documentary"
+  },
+  {
+   "handle": "@rocknlearn",
+   "sampleTitle": "Earth Science for Kids - Solar System, Weather, Fossils, Volcanoes & More - Rock 'N Learn",
+   "sampleViews": 6100000,
+   "query": "solar system planets for kids adventure"
+  },
+  {
+   "handle": "@Blippi",
+   "sampleTitle": "Science Experiments for Kids With Meekah | Educational Videos for Kids | Blippi and Meekah",
+   "sampleViews": 5600000,
+   "query": "science for kids full episode compilation"
+  },
+  {
+   "handle": "@SuperSimplePlay",
+   "sampleTitle": "Amazing Bugs! | Caitie's Classroom | Education for kids",
+   "sampleViews": 5300000,
+   "query": "insects and bugs for kids educational"
+  },
+  {
+   "handle": "@wonderscapeeducation451",
+   "sampleTitle": "My Fantastic Field Trip to the Planets - (FULL MOVIE)",
+   "sampleViews": 5100000,
+   "query": "solar system planets for kids adventure"
+  },
+  {
+   "handle": "@JugnuKidsVideos",
+   "sampleTitle": "Universe - Planets, solar system - uranus | preschool education Learning for kids  - Jugnu Kids",
+   "sampleViews": 4700000,
+   "query": "solar system planets for kids adventure"
+  },
+  {
+   "handle": "@kidshut",
+   "sampleTitle": "Moral Stories for Kids | English Stories | Tia & Tofu Storytelling | Kids Videos",
+   "sampleViews": 3900000,
+   "query": "bedtime moral story for kids animated"
+  },
+  {
+   "handle": "@FreeDocumentaryNature",
+   "sampleTitle": "Wildlife - The Fascinating World of Wild Animals | Full Series | Free Documentary Nature",
+   "sampleViews": 3700000,
+   "query": "animals for kids documentary learning"
+  },
+  {
+   "handle": "@BlippiWonders",
+   "sampleTitle": "Blippi's Cool Science Experiments! | Learn Science For Kids | Educational Videos for Toddlers",
+   "sampleViews": 3500000,
+   "query": "science for kids full episode compilation"
+  },
+  {
+   "handle": "@ExploreNatureToday",
+   "sampleTitle": "The Most Unbelievable Wonders of The Amazon Rainforest (Full Documentary)",
+   "sampleViews": 3400000,
+   "query": "animals for kids documentary learning"
+  },
+  {
+   "handle": "@Meow_world101",
+   "sampleTitle": "Learn about Dinosaurs with funny story T-rex Plesiosaurus | Jurassic World Evolution 2",
+   "sampleViews": 3200000,
+   "query": "dinosaurs for kids 10 minutes educational"
+  },
+  {
+   "handle": "@BoxofficeTVKidsUS",
+   "sampleTitle": "ALL the Best DINOSAURS from Paw Patrol: The Dino Movie 🌀 4K",
+   "sampleViews": 3100000,
+   "query": "dinosaurs for kids 10 minutes educational"
+  },
+  {
+   "handle": "@FairyPenforKids",
+   "sampleTitle": "Meet marine animals-Learn Sea animals names and build a huge ocean diorama for preschool",
+   "sampleViews": 3000000,
+   "query": "ocean creatures wonder for kids"
+  }
+ ]
+}

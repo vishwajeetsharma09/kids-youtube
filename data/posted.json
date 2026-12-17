@@ -11,15 +11,63 @@
   "immediate": false,
   "pinnedComment": "Build a cozy blanket fort tonight and pretend it's your own snow cave! What did you like learning most?",
   "stats": {
-   "views": 3,
+   "views": 6,
    "shares": 0,
    "likes": 1,
    "comments": 0,
    "subscribersGained": 0,
    "averageViewPercentage": 0,
    "source": "youtube-api",
-   "syncedAt": "2026-12-14T17:29:21.388Z"
+   "syncedAt": "2026-12-16T11:59:51.260Z"
   },
-  "multiple": 3
+  "multiple": 6
+ },
+ {
+  "episode": "e04",
+  "title": "Why Can Giant Saturn Float on Water? 🚀 Space for Kids",
+  "topic": "Journey Through the Solar System: Inside Saturn's Rings!",
+  "hook": "How can a giant golden planet float like a beach ball? Let's unlock Saturn's amazing secrets!",
+  "hookType": "Mystery",
+  "style": "space-wonder",
+  "postAt": "2026-12-17T03:30:00.000Z",
+  "immediate": false,
+  "pinnedComment": "Try a sink-or-float bath game tonight! Which toys float like Saturn and which ones sink? 🪐",
+  "youtubeId": "BD0DVr8tapY"
+ },
+ {
+  "episode": "e05",
+  "title": "Journey Inside a Volcano! 🌋 Science for Kids",
+  "topic": "Inside a Giant Volcano: Where Does Glowing Lava Come From?",
+  "hook": "A brave little sprout buckled his glowing crystal helmet — let's dive inside a volcano's five amazing chapters!",
+  "hookType": "Wonder",
+  "style": "adventure-chapters",
+  "postAt": "2026-12-17T10:30:00.000Z",
+  "immediate": false,
+  "pinnedComment": "Ask your little explorer: What's the difference between magma and lava? Try a fizzy soda-bottle demo!",
+  "youtubeId": "dz7rep3-MhA"
+ },
+ {
+  "episode": "e06",
+  "title": "5 Amazing Ocean Superpowers! 🌊 Sea Animals for Kids",
+  "topic": "Ocean Animals for Kids: 5 Giant Sea Creatures & Superpowers! | Full Episode 🐳✨",
+  "hook": "SPLASH! A giant blue whale tail slapped the sea! Which ocean friend glows in the dark?",
+  "hookType": "Mystery",
+  "style": "storybook-day",
+  "youtubeId": "dC8nT54r9V8",
+  "postAt": "2026-12-18T03:30:00.000Z",
+  "immediate": false,
+  "pinnedComment": "Which ocean superpower was your favorite—the singing whale, sneaky octopus, or glowing fish? 🌊"
+ },
+ {
+  "episode": "e07",
+  "title": "5 Rainbow Kitchen Science Experiments for Kids! 🌈",
+  "topic": "Science Experiments for Kids: 5 Amazing Kitchen Tricks! | Full Episode 🧪✨",
+  "hook": "Look at this giant rainbow foam volcano bursting in our kitchen — let's unlock five science secrets!",
+  "hookType": "Wonder",
+  "style": "storybook-day",
+  "youtubeId": "QnUSS-1C268",
+  "postAt": "2026-12-18T10:30:00.000Z",
+  "immediate": false,
+  "pinnedComment": "Which kitchen experiment would you try first with your little scientist—the rainbow volcano or magic milk? 🌈🧪"
  }
 ]

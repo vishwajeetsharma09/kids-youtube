@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-14T17:29:21.397Z",
+ "updatedAt": "2026-12-16T11:59:51.266Z",
  "checkAfterDays": 3,
- "totalPosted": 1,
+ "totalPosted": 3,
  "checkedCount": 0,
  "liveSyncedCount": 1,
  "lastReport": null,
@@ -10,9 +10,9 @@
   {
    "episode": "e02",
    "title": "Inside a Polar Bear's Snow Cave! ❄️ Science for Kids",
-   "views": 3,
+   "views": 6,
    "likes": 1,
-   "multiple": 3,
+   "multiple": 6,
    "result": "tracking"
   }
  ]

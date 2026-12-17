@@ -1,0 +1,22 @@
+[
+ {
+  "lesson": "Anchor 7+ min episodes on high-volume evergreen topics (Dinosaurs, Hands-On Science Experiments, Mega-Animals) framed as multi-item countdowns or compilations (\"4 Experiments\", \"10 Dinosaurs\") rather than single-fact micro-topics.",
+  "from": "corpus-train",
+  "date": "2026-12-16"
+ },
+ {
+  "lesson": "Open the first 15 seconds with an immediate visual spectacle or kid-safe mystery challenge, then reset attention every 90–120 seconds across 5 distinct, high-energy chapters led by a recurring host character.",
+  "from": "corpus-train",
+  "date": "2026-12-16"
+ },
+ {
+  "lesson": "Package every 7+ min episode as a broad-search compilation, \"Full Episode,\" or \"What If / Versus\" challenge (\"All About...\", \"5 Wildest...\") with a 2-element high-contrast thumbnail: 1 expressive mascot plus 1 giant creature or reaction prop.",
+  "from": "corpus-train",
+  "date": "2026-12-16"
+ },
+ {
+  "lesson": "Drive YouTube Kids autoplay binges by grouping episodes into numbered series, switching visuals and sound effects every 3–5 seconds, and ending each video with a cliffhanger preview of the next chapter.",
+  "from": "corpus-train",
+  "date": "2026-12-16"
+ }
+]

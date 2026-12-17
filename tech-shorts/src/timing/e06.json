@@ -1,0 +1,8342 @@
+{
+  "episode": "e06",
+  "voice": "af_heart",
+  "sampleRate": 24000,
+  "duration": 535.12,
+  "lines": [
+    {
+      "index": 0,
+      "text": "SPLASH! A giant blue whale tail slapped the sea! Which ocean friend glows in the dark?",
+      "spoken": "SPLASH! A giant blue whale tail slapped the sea! Which ocean friend glows in the dark?",
+      "s": 0,
+      "e": 6,
+      "words": [
+        {
+          "word": "SPLASH!",
+          "spoken": "SPLASH!",
+          "s": 0,
+          "e": 0.522
+        },
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 0.522,
+          "e": 0.696
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 0.696,
+          "e": 1.13
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 1.13,
+          "e": 1.478
+        },
+        {
+          "word": "whale",
+          "spoken": "whale",
+          "s": 1.478,
+          "e": 1.913
+        },
+        {
+          "word": "tail",
+          "spoken": "tail",
+          "s": 1.913,
+          "e": 2.261
+        },
+        {
+          "word": "slapped",
+          "spoken": "slapped",
+          "s": 2.261,
+          "e": 2.87
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 2.87,
+          "e": 3.13
+        },
+        {
+          "word": "sea!",
+          "spoken": "sea!",
+          "s": 3.13,
+          "e": 3.391
+        },
+        {
+          "word": "Which",
+          "spoken": "Which",
+          "s": 3.391,
+          "e": 3.826
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 3.826,
+          "e": 4.261
+        },
+        {
+          "word": "friend",
+          "spoken": "friend",
+          "s": 4.261,
+          "e": 4.783
+        },
+        {
+          "word": "glows",
+          "spoken": "glows",
+          "s": 4.783,
+          "e": 5.217
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 5.217,
+          "e": 5.391
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 5.391,
+          "e": 5.652
+        },
+        {
+          "word": "dark?",
+          "spoken": "dark?",
+          "s": 5.652,
+          "e": 6
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Welcome aboard, little explorers! I am Sprouty, and I just put on my shiny diving goggles to hop inside our bubble-powered yellow submarine for a big ocean quest.",
+      "spoken": "Welcome aboard, little explorers! I am Sprouty, and I just put on my shiny diving goggles to hop inside our bubble-powered yellow submarine for a big ocean quest.",
+      "s": 6.18,
+      "e": 17.955,
+      "words": [
+        {
+          "word": "Welcome",
+          "spoken": "Welcome",
+          "s": 6.18,
+          "e": 6.8
+        },
+        {
+          "word": "aboard,",
+          "spoken": "aboard,",
+          "s": 6.8,
+          "e": 7.331
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 7.331,
+          "e": 7.862
+        },
+        {
+          "word": "explorers!",
+          "spoken": "explorers!",
+          "s": 7.862,
+          "e": 8.659
+        },
+        {
+          "word": "I",
+          "spoken": "I",
+          "s": 8.659,
+          "e": 8.836
+        },
+        {
+          "word": "am",
+          "spoken": "am",
+          "s": 8.836,
+          "e": 9.013
+        },
+        {
+          "word": "Sprouty,",
+          "spoken": "Sprouty,",
+          "s": 9.013,
+          "e": 9.633
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 9.633,
+          "e": 9.898
+        },
+        {
+          "word": "I",
+          "spoken": "I",
+          "s": 9.898,
+          "e": 10.075
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 10.075,
+          "e": 10.43
+        },
+        {
+          "word": "put",
+          "spoken": "put",
+          "s": 10.43,
+          "e": 10.695
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 10.695,
+          "e": 10.872
+        },
+        {
+          "word": "my",
+          "spoken": "my",
+          "s": 10.872,
+          "e": 11.049
+        },
+        {
+          "word": "shiny",
+          "spoken": "shiny",
+          "s": 11.049,
+          "e": 11.492
+        },
+        {
+          "word": "diving",
+          "spoken": "diving",
+          "s": 11.492,
+          "e": 12.023
+        },
+        {
+          "word": "goggles",
+          "spoken": "goggles",
+          "s": 12.023,
+          "e": 12.643
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 12.643,
+          "e": 12.82
+        },
+        {
+          "word": "hop",
+          "spoken": "hop",
+          "s": 12.82,
+          "e": 13.086
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 13.086,
+          "e": 13.617
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 13.617,
+          "e": 13.882
+        },
+        {
+          "word": "bubble-powered",
+          "spoken": "bubble-powered",
+          "s": 13.882,
+          "e": 15.033
+        },
+        {
+          "word": "yellow",
+          "spoken": "yellow",
+          "s": 15.033,
+          "e": 15.565
+        },
+        {
+          "word": "submarine",
+          "spoken": "submarine",
+          "s": 15.565,
+          "e": 16.361
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 16.361,
+          "e": 16.627
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 16.627,
+          "e": 16.804
+        },
+        {
+          "word": "big",
+          "spoken": "big",
+          "s": 16.804,
+          "e": 17.07
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 17.07,
+          "e": 17.512
+        },
+        {
+          "word": "quest.",
+          "spoken": "quest.",
+          "s": 17.512,
+          "e": 17.955
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Today we are counting down five awesome sea creatures with real-life superpowers, zooming from the bright sunlit waves all the way down to the sparkly deep sea.",
+      "spoken": "Today we are counting down five awesome sea creatures with real-life superpowers, zooming from the bright sunlit waves all the way down to the sparkly deep sea.",
+      "s": 18.035,
+      "e": 28.935,
+      "words": [
+        {
+          "word": "Today",
+          "spoken": "Today",
+          "s": 18.035,
+          "e": 18.451
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 18.451,
+          "e": 18.617
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 18.617,
+          "e": 18.867
+        },
+        {
+          "word": "counting",
+          "spoken": "counting",
+          "s": 18.867,
+          "e": 19.533
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 19.533,
+          "e": 19.866
+        },
+        {
+          "word": "five",
+          "spoken": "five",
+          "s": 19.866,
+          "e": 20.198
+        },
+        {
+          "word": "awesome",
+          "spoken": "awesome",
+          "s": 20.198,
+          "e": 20.781
+        },
+        {
+          "word": "sea",
+          "spoken": "sea",
+          "s": 20.781,
+          "e": 21.03
+        },
+        {
+          "word": "creatures",
+          "spoken": "creatures",
+          "s": 21.03,
+          "e": 21.779
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 21.779,
+          "e": 22.112
+        },
+        {
+          "word": "real-life",
+          "spoken": "real-life",
+          "s": 22.112,
+          "e": 22.778
+        },
+        {
+          "word": "superpowers,",
+          "spoken": "superpowers,",
+          "s": 22.778,
+          "e": 23.693
+        },
+        {
+          "word": "zooming",
+          "spoken": "zooming",
+          "s": 23.693,
+          "e": 24.275
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 24.275,
+          "e": 24.608
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 24.608,
+          "e": 24.858
+        },
+        {
+          "word": "bright",
+          "spoken": "bright",
+          "s": 24.858,
+          "e": 25.357
+        },
+        {
+          "word": "sunlit",
+          "spoken": "sunlit",
+          "s": 25.357,
+          "e": 25.856
+        },
+        {
+          "word": "waves",
+          "spoken": "waves",
+          "s": 25.856,
+          "e": 26.272
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 26.272,
+          "e": 26.522
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 26.522,
+          "e": 26.772
+        },
+        {
+          "word": "way",
+          "spoken": "way",
+          "s": 26.772,
+          "e": 27.021
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 27.021,
+          "e": 27.354
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 27.354,
+          "e": 27.52
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 27.52,
+          "e": 27.77
+        },
+        {
+          "word": "sparkly",
+          "spoken": "sparkly",
+          "s": 27.77,
+          "e": 28.353
+        },
+        {
+          "word": "deep",
+          "spoken": "deep",
+          "s": 28.353,
+          "e": 28.685
+        },
+        {
+          "word": "sea.",
+          "spoken": "sea.",
+          "s": 28.685,
+          "e": 28.935
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Hold onto your captain hat because our bubble submarine just went BLOOP, BLOOP, WHOOSH, diving straight into a glowing storybook ocean full of friendly underwater surprises!",
+      "spoken": "Hold onto your captain hat because our bubble submarine just went BLOOP, BLOOP, WHOOSH, diving straight into a glowing storybook ocean full of friendly underwater surprises!",
+      "s": 29.015,
+      "e": 40.69,
+      "words": [
+        {
+          "word": "Hold",
+          "spoken": "Hold",
+          "s": 29.015,
+          "e": 29.337
+        },
+        {
+          "word": "onto",
+          "spoken": "onto",
+          "s": 29.337,
+          "e": 29.659
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 29.659,
+          "e": 29.981
+        },
+        {
+          "word": "captain",
+          "spoken": "captain",
+          "s": 29.981,
+          "e": 30.545
+        },
+        {
+          "word": "hat",
+          "spoken": "hat",
+          "s": 30.545,
+          "e": 30.786
+        },
+        {
+          "word": "because",
+          "spoken": "because",
+          "s": 30.786,
+          "e": 31.35
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 31.35,
+          "e": 31.592
+        },
+        {
+          "word": "bubble",
+          "spoken": "bubble",
+          "s": 31.592,
+          "e": 32.075
+        },
+        {
+          "word": "submarine",
+          "spoken": "submarine",
+          "s": 32.075,
+          "e": 32.799
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 32.799,
+          "e": 33.121
+        },
+        {
+          "word": "went",
+          "spoken": "went",
+          "s": 33.121,
+          "e": 33.443
+        },
+        {
+          "word": "BLOOP,",
+          "spoken": "BLOOP,",
+          "s": 33.443,
+          "e": 33.846
+        },
+        {
+          "word": "BLOOP,",
+          "spoken": "BLOOP,",
+          "s": 33.846,
+          "e": 34.249
+        },
+        {
+          "word": "WHOOSH,",
+          "spoken": "WHOOSH,",
+          "s": 34.249,
+          "e": 34.732
+        },
+        {
+          "word": "diving",
+          "spoken": "diving",
+          "s": 34.732,
+          "e": 35.215
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 35.215,
+          "e": 35.859
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 35.859,
+          "e": 36.181
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 36.181,
+          "e": 36.342
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 36.342,
+          "e": 36.906
+        },
+        {
+          "word": "storybook",
+          "spoken": "storybook",
+          "s": 36.906,
+          "e": 37.63
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 37.63,
+          "e": 38.033
+        },
+        {
+          "word": "full",
+          "spoken": "full",
+          "s": 38.033,
+          "e": 38.355
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 38.355,
+          "e": 38.516
+        },
+        {
+          "word": "friendly",
+          "spoken": "friendly",
+          "s": 38.516,
+          "e": 39.16
+        },
+        {
+          "word": "underwater",
+          "spoken": "underwater",
+          "s": 39.16,
+          "e": 39.965
+        },
+        {
+          "word": "surprises!",
+          "spoken": "surprises!",
+          "s": 39.965,
+          "e": 40.69
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "First, we will hear a giant whale song, then meet a three-hearted color-changing trickster, a cozy floating napper, and finally a secret midnight underwater firework parade!",
+      "spoken": "First, we will hear a giant whale song, then meet a three-hearted color-changing trickster, a cozy floating napper, and finally a secret midnight underwater firework parade!",
+      "s": 40.87,
+      "e": 53.17,
+      "words": [
+        {
+          "word": "First,",
+          "spoken": "First,",
+          "s": 40.87,
+          "e": 41.294
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 41.294,
+          "e": 41.464
+        },
+        {
+          "word": "will",
+          "spoken": "will",
+          "s": 41.464,
+          "e": 41.803
+        },
+        {
+          "word": "hear",
+          "spoken": "hear",
+          "s": 41.803,
+          "e": 42.142
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 42.142,
+          "e": 42.312
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 42.312,
+          "e": 42.736
+        },
+        {
+          "word": "whale",
+          "spoken": "whale",
+          "s": 42.736,
+          "e": 43.16
+        },
+        {
+          "word": "song,",
+          "spoken": "song,",
+          "s": 43.16,
+          "e": 43.5
+        },
+        {
+          "word": "then",
+          "spoken": "then",
+          "s": 43.5,
+          "e": 43.839
+        },
+        {
+          "word": "meet",
+          "spoken": "meet",
+          "s": 43.839,
+          "e": 44.178
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 44.178,
+          "e": 44.348
+        },
+        {
+          "word": "three-hearted",
+          "spoken": "three-hearted",
+          "s": 44.348,
+          "e": 45.366
+        },
+        {
+          "word": "color-changing",
+          "spoken": "color-changing",
+          "s": 45.366,
+          "e": 46.469
+        },
+        {
+          "word": "trickster,",
+          "spoken": "trickster,",
+          "s": 46.469,
+          "e": 47.232
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 47.232,
+          "e": 47.402
+        },
+        {
+          "word": "cozy",
+          "spoken": "cozy",
+          "s": 47.402,
+          "e": 47.741
+        },
+        {
+          "word": "floating",
+          "spoken": "floating",
+          "s": 47.741,
+          "e": 48.42
+        },
+        {
+          "word": "napper,",
+          "spoken": "napper,",
+          "s": 48.42,
+          "e": 48.929
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 48.929,
+          "e": 49.183
+        },
+        {
+          "word": "finally",
+          "spoken": "finally",
+          "s": 49.183,
+          "e": 49.777
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 49.777,
+          "e": 49.947
+        },
+        {
+          "word": "secret",
+          "spoken": "secret",
+          "s": 49.947,
+          "e": 50.456
+        },
+        {
+          "word": "midnight",
+          "spoken": "midnight",
+          "s": 50.456,
+          "e": 51.134
+        },
+        {
+          "word": "underwater",
+          "spoken": "underwater",
+          "s": 51.134,
+          "e": 51.982
+        },
+        {
+          "word": "firework",
+          "spoken": "firework",
+          "s": 51.982,
+          "e": 52.661
+        },
+        {
+          "word": "parade!",
+          "spoken": "parade!",
+          "s": 52.661,
+          "e": 53.17
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Are your explorer eyes wide open and your listening ears turned all the way up? Let us dive down together and discover ocean superpower number one!",
+      "spoken": "Are your explorer eyes wide open and your listening ears turned all the way up? Let us dive down together and discover ocean superpower number one!",
+      "s": 53.35,
+      "e": 63.425,
+      "words": [
+        {
+          "word": "Are",
+          "spoken": "Are",
+          "s": 53.35,
+          "e": 53.602
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 53.602,
+          "e": 53.938
+        },
+        {
+          "word": "explorer",
+          "spoken": "explorer",
+          "s": 53.938,
+          "e": 54.609
+        },
+        {
+          "word": "eyes",
+          "spoken": "eyes",
+          "s": 54.609,
+          "e": 54.945
+        },
+        {
+          "word": "wide",
+          "spoken": "wide",
+          "s": 54.945,
+          "e": 55.281
+        },
+        {
+          "word": "open",
+          "spoken": "open",
+          "s": 55.281,
+          "e": 55.617
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 55.617,
+          "e": 55.869
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 55.869,
+          "e": 56.205
+        },
+        {
+          "word": "listening",
+          "spoken": "listening",
+          "s": 56.205,
+          "e": 56.96
+        },
+        {
+          "word": "ears",
+          "spoken": "ears",
+          "s": 56.96,
+          "e": 57.296
+        },
+        {
+          "word": "turned",
+          "spoken": "turned",
+          "s": 57.296,
+          "e": 57.8
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 57.8,
+          "e": 58.052
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 58.052,
+          "e": 58.304
+        },
+        {
+          "word": "way",
+          "spoken": "way",
+          "s": 58.304,
+          "e": 58.555
+        },
+        {
+          "word": "up?",
+          "spoken": "up?",
+          "s": 58.555,
+          "e": 58.723
+        },
+        {
+          "word": "Let",
+          "spoken": "Let",
+          "s": 58.723,
+          "e": 58.975
+        },
+        {
+          "word": "us",
+          "spoken": "us",
+          "s": 58.975,
+          "e": 59.143
+        },
+        {
+          "word": "dive",
+          "spoken": "dive",
+          "s": 59.143,
+          "e": 59.479
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 59.479,
+          "e": 59.815
+        },
+        {
+          "word": "together",
+          "spoken": "together",
+          "s": 59.815,
+          "e": 60.486
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 60.486,
+          "e": 60.738
+        },
+        {
+          "word": "discover",
+          "spoken": "discover",
+          "s": 60.738,
+          "e": 61.41
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 61.41,
+          "e": 61.83
+        },
+        {
+          "word": "superpower",
+          "spoken": "superpower",
+          "s": 61.83,
+          "e": 62.669
+        },
+        {
+          "word": "number",
+          "spoken": "number",
+          "s": 62.669,
+          "e": 63.173
+        },
+        {
+          "word": "one!",
+          "spoken": "one!",
+          "s": 63.173,
+          "e": 63.425
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Whoa, look right outside our round submarine window! Something enormous is gliding through the turquoise water, and it is longer than [three|3] yellow school buses parked nose to tail!",
+      "spoken": "Whoa, look right outside our round submarine window! Something enormous is gliding through the turquoise water, and it is longer than three yellow school buses parked nose to tail!",
+      "s": 63.605,
+      "e": 75.18,
+      "words": [
+        {
+          "word": "Whoa,",
+          "spoken": "Whoa,",
+          "s": 63.605,
+          "e": 63.918
+        },
+        {
+          "word": "look",
+          "spoken": "look",
+          "s": 63.918,
+          "e": 64.231
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 64.231,
+          "e": 64.622
+        },
+        {
+          "word": "outside",
+          "spoken": "outside",
+          "s": 64.622,
+          "e": 65.169
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 65.169,
+          "e": 65.404
+        },
+        {
+          "word": "round",
+          "spoken": "round",
+          "s": 65.404,
+          "e": 65.795
+        },
+        {
+          "word": "submarine",
+          "spoken": "submarine",
+          "s": 65.795,
+          "e": 66.499
+        },
+        {
+          "word": "window!",
+          "spoken": "window!",
+          "s": 66.499,
+          "e": 66.968
+        },
+        {
+          "word": "Something",
+          "spoken": "Something",
+          "s": 66.968,
+          "e": 67.672
+        },
+        {
+          "word": "enormous",
+          "spoken": "enormous",
+          "s": 67.672,
+          "e": 68.298
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 68.298,
+          "e": 68.454
+        },
+        {
+          "word": "gliding",
+          "spoken": "gliding",
+          "s": 68.454,
+          "e": 69.001
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 69.001,
+          "e": 69.549
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 69.549,
+          "e": 69.784
+        },
+        {
+          "word": "turquoise",
+          "spoken": "turquoise",
+          "s": 69.784,
+          "e": 70.487
+        },
+        {
+          "word": "water,",
+          "spoken": "water,",
+          "s": 70.487,
+          "e": 70.878
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 70.878,
+          "e": 71.113
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 71.113,
+          "e": 71.27
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 71.27,
+          "e": 71.426
+        },
+        {
+          "word": "longer",
+          "spoken": "longer",
+          "s": 71.426,
+          "e": 71.895
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 71.895,
+          "e": 72.208
+        },
+        {
+          "word": "3",
+          "spoken": "three",
+          "s": 72.208,
+          "e": 72.599
+        },
+        {
+          "word": "yellow",
+          "spoken": "yellow",
+          "s": 72.599,
+          "e": 73.068
+        },
+        {
+          "word": "school",
+          "spoken": "school",
+          "s": 73.068,
+          "e": 73.538
+        },
+        {
+          "word": "buses",
+          "spoken": "buses",
+          "s": 73.538,
+          "e": 73.929
+        },
+        {
+          "word": "parked",
+          "spoken": "parked",
+          "s": 73.929,
+          "e": 74.398
+        },
+        {
+          "word": "nose",
+          "spoken": "nose",
+          "s": 74.398,
+          "e": 74.711
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 74.711,
+          "e": 74.867
+        },
+        {
+          "word": "tail!",
+          "spoken": "tail!",
+          "s": 74.867,
+          "e": 75.18
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "That gentle giant is a blue whale, the biggest animal ever known to live on planet Earth, even bigger than the largest dinosaurs that ever walked!",
+      "spoken": "That gentle giant is a blue whale, the biggest animal ever known to live on planet Earth, even bigger than the largest dinosaurs that ever walked!",
+      "s": 75.36,
+      "e": 85.16,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 75.36,
+          "e": 75.689
+        },
+        {
+          "word": "gentle",
+          "spoken": "gentle",
+          "s": 75.689,
+          "e": 76.184
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 76.184,
+          "e": 76.595
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 76.595,
+          "e": 76.76
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 76.76,
+          "e": 76.925
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 76.925,
+          "e": 77.254
+        },
+        {
+          "word": "whale,",
+          "spoken": "whale,",
+          "s": 77.254,
+          "e": 77.666
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 77.666,
+          "e": 77.913
+        },
+        {
+          "word": "biggest",
+          "spoken": "biggest",
+          "s": 77.913,
+          "e": 78.489
+        },
+        {
+          "word": "animal",
+          "spoken": "animal",
+          "s": 78.489,
+          "e": 78.984
+        },
+        {
+          "word": "ever",
+          "spoken": "ever",
+          "s": 78.984,
+          "e": 79.313
+        },
+        {
+          "word": "known",
+          "spoken": "known",
+          "s": 79.313,
+          "e": 79.725
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 79.725,
+          "e": 79.889
+        },
+        {
+          "word": "live",
+          "spoken": "live",
+          "s": 79.889,
+          "e": 80.219
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 80.219,
+          "e": 80.384
+        },
+        {
+          "word": "planet",
+          "spoken": "planet",
+          "s": 80.384,
+          "e": 80.878
+        },
+        {
+          "word": "Earth,",
+          "spoken": "Earth,",
+          "s": 80.878,
+          "e": 81.289
+        },
+        {
+          "word": "even",
+          "spoken": "even",
+          "s": 81.289,
+          "e": 81.619
+        },
+        {
+          "word": "bigger",
+          "spoken": "bigger",
+          "s": 81.619,
+          "e": 82.113
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 82.113,
+          "e": 82.442
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 82.442,
+          "e": 82.689
+        },
+        {
+          "word": "largest",
+          "spoken": "largest",
+          "s": 82.689,
+          "e": 83.266
+        },
+        {
+          "word": "dinosaurs",
+          "spoken": "dinosaurs",
+          "s": 83.266,
+          "e": 84.007
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 84.007,
+          "e": 84.336
+        },
+        {
+          "word": "ever",
+          "spoken": "ever",
+          "s": 84.336,
+          "e": 84.666
+        },
+        {
+          "word": "walked!",
+          "spoken": "walked!",
+          "s": 84.666,
+          "e": 85.16
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Get ready for a silly-sounding fact that will make your jaw drop: a blue whale's squishy pink tongue all by itself weighs as much as a whole elephant!",
+      "spoken": "Get ready for a silly-sounding fact that will make your jaw drop: a blue whale's squishy pink tongue all by itself weighs as much as a whole elephant!",
+      "s": 85.34,
+      "e": 95.44,
+      "words": [
+        {
+          "word": "Get",
+          "spoken": "Get",
+          "s": 85.34,
+          "e": 85.588
+        },
+        {
+          "word": "ready",
+          "spoken": "ready",
+          "s": 85.588,
+          "e": 86.002
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 86.002,
+          "e": 86.251
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 86.251,
+          "e": 86.416
+        },
+        {
+          "word": "silly-sounding",
+          "spoken": "silly-sounding",
+          "s": 86.416,
+          "e": 87.492
+        },
+        {
+          "word": "fact",
+          "spoken": "fact",
+          "s": 87.492,
+          "e": 87.824
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 87.824,
+          "e": 88.155
+        },
+        {
+          "word": "will",
+          "spoken": "will",
+          "s": 88.155,
+          "e": 88.486
+        },
+        {
+          "word": "make",
+          "spoken": "make",
+          "s": 88.486,
+          "e": 88.817
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 88.817,
+          "e": 89.148
+        },
+        {
+          "word": "jaw",
+          "spoken": "jaw",
+          "s": 89.148,
+          "e": 89.397
+        },
+        {
+          "word": "drop:",
+          "spoken": "drop:",
+          "s": 89.397,
+          "e": 89.728
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 89.728,
+          "e": 89.893
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 89.893,
+          "e": 90.224
+        },
+        {
+          "word": "whale's",
+          "spoken": "whale's",
+          "s": 90.224,
+          "e": 90.721
+        },
+        {
+          "word": "squishy",
+          "spoken": "squishy",
+          "s": 90.721,
+          "e": 91.301
+        },
+        {
+          "word": "pink",
+          "spoken": "pink",
+          "s": 91.301,
+          "e": 91.632
+        },
+        {
+          "word": "tongue",
+          "spoken": "tongue",
+          "s": 91.632,
+          "e": 92.129
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 92.129,
+          "e": 92.377
+        },
+        {
+          "word": "by",
+          "spoken": "by",
+          "s": 92.377,
+          "e": 92.542
+        },
+        {
+          "word": "itself",
+          "spoken": "itself",
+          "s": 92.542,
+          "e": 93.039
+        },
+        {
+          "word": "weighs",
+          "spoken": "weighs",
+          "s": 93.039,
+          "e": 93.536
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 93.536,
+          "e": 93.701
+        },
+        {
+          "word": "much",
+          "spoken": "much",
+          "s": 93.701,
+          "e": 94.033
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 94.033,
+          "e": 94.198
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 94.198,
+          "e": 94.364
+        },
+        {
+          "word": "whole",
+          "spoken": "whole",
+          "s": 94.364,
+          "e": 94.778
+        },
+        {
+          "word": "elephant!",
+          "spoken": "elephant!",
+          "s": 94.778,
+          "e": 95.44
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Wait, listen closely with me! THUMP-THUMP... THUMP-THUMP! That deep, steady rumble is the blue whale's giant heart, which is as big as a cozy little family car.",
+      "spoken": "Wait, listen closely with me! THUMP-THUMP... THUMP-THUMP! That deep, steady rumble is the blue whale's giant heart, which is as big as a cozy little family car.",
+      "s": 95.62,
+      "e": 106.72,
+      "words": [
+        {
+          "word": "Wait,",
+          "spoken": "Wait,",
+          "s": 95.62,
+          "e": 95.981
+        },
+        {
+          "word": "listen",
+          "spoken": "listen",
+          "s": 95.981,
+          "e": 96.522
+        },
+        {
+          "word": "closely",
+          "spoken": "closely",
+          "s": 96.522,
+          "e": 97.154
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 97.154,
+          "e": 97.515
+        },
+        {
+          "word": "me!",
+          "spoken": "me!",
+          "s": 97.515,
+          "e": 97.696
+        },
+        {
+          "word": "THUMP-THUMP...",
+          "spoken": "THUMP-THUMP...",
+          "s": 97.696,
+          "e": 98.598
+        },
+        {
+          "word": "THUMP-THUMP!",
+          "spoken": "THUMP-THUMP!",
+          "s": 98.598,
+          "e": 99.5
+        },
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 99.5,
+          "e": 99.861
+        },
+        {
+          "word": "deep,",
+          "spoken": "deep,",
+          "s": 99.861,
+          "e": 100.222
+        },
+        {
+          "word": "steady",
+          "spoken": "steady",
+          "s": 100.222,
+          "e": 100.764
+        },
+        {
+          "word": "rumble",
+          "spoken": "rumble",
+          "s": 100.764,
+          "e": 101.305
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 101.305,
+          "e": 101.486
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 101.486,
+          "e": 101.757
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 101.757,
+          "e": 102.118
+        },
+        {
+          "word": "whale's",
+          "spoken": "whale's",
+          "s": 102.118,
+          "e": 102.659
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 102.659,
+          "e": 103.11
+        },
+        {
+          "word": "heart,",
+          "spoken": "heart,",
+          "s": 103.11,
+          "e": 103.561
+        },
+        {
+          "word": "which",
+          "spoken": "which",
+          "s": 103.561,
+          "e": 104.013
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 104.013,
+          "e": 104.193
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 104.193,
+          "e": 104.374
+        },
+        {
+          "word": "big",
+          "spoken": "big",
+          "s": 104.374,
+          "e": 104.644
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 104.644,
+          "e": 104.825
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 104.825,
+          "e": 105.005
+        },
+        {
+          "word": "cozy",
+          "spoken": "cozy",
+          "s": 105.005,
+          "e": 105.366
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 105.366,
+          "e": 105.908
+        },
+        {
+          "word": "family",
+          "spoken": "family",
+          "s": 105.908,
+          "e": 106.449
+        },
+        {
+          "word": "car.",
+          "spoken": "car.",
+          "s": 106.449,
+          "e": 106.72
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "When a blue whale dives deep to find tasty little shrimp called krill, its huge heart slows way down to save energy, beating only a few times each minute.",
+      "spoken": "When a blue whale dives deep to find tasty little shrimp called krill, its huge heart slows way down to save energy, beating only a few times each minute.",
+      "s": 106.8,
+      "e": 117.375,
+      "words": [
+        {
+          "word": "When",
+          "spoken": "When",
+          "s": 106.8,
+          "e": 107.138
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 107.138,
+          "e": 107.308
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 107.308,
+          "e": 107.646
+        },
+        {
+          "word": "whale",
+          "spoken": "whale",
+          "s": 107.646,
+          "e": 108.069
+        },
+        {
+          "word": "dives",
+          "spoken": "dives",
+          "s": 108.069,
+          "e": 108.492
+        },
+        {
+          "word": "deep",
+          "spoken": "deep",
+          "s": 108.492,
+          "e": 108.83
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 108.83,
+          "e": 109
+        },
+        {
+          "word": "find",
+          "spoken": "find",
+          "s": 109,
+          "e": 109.338
+        },
+        {
+          "word": "tasty",
+          "spoken": "tasty",
+          "s": 109.338,
+          "e": 109.761
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 109.761,
+          "e": 110.269
+        },
+        {
+          "word": "shrimp",
+          "spoken": "shrimp",
+          "s": 110.269,
+          "e": 110.776
+        },
+        {
+          "word": "called",
+          "spoken": "called",
+          "s": 110.776,
+          "e": 111.284
+        },
+        {
+          "word": "krill,",
+          "spoken": "krill,",
+          "s": 111.284,
+          "e": 111.707
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 111.707,
+          "e": 111.961
+        },
+        {
+          "word": "huge",
+          "spoken": "huge",
+          "s": 111.961,
+          "e": 112.299
+        },
+        {
+          "word": "heart",
+          "spoken": "heart",
+          "s": 112.299,
+          "e": 112.722
+        },
+        {
+          "word": "slows",
+          "spoken": "slows",
+          "s": 112.722,
+          "e": 113.145
+        },
+        {
+          "word": "way",
+          "spoken": "way",
+          "s": 113.145,
+          "e": 113.399
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 113.399,
+          "e": 113.737
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 113.737,
+          "e": 113.906
+        },
+        {
+          "word": "save",
+          "spoken": "save",
+          "s": 113.906,
+          "e": 114.245
+        },
+        {
+          "word": "energy,",
+          "spoken": "energy,",
+          "s": 114.245,
+          "e": 114.752
+        },
+        {
+          "word": "beating",
+          "spoken": "beating",
+          "s": 114.752,
+          "e": 115.345
+        },
+        {
+          "word": "only",
+          "spoken": "only",
+          "s": 115.345,
+          "e": 115.683
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 115.683,
+          "e": 115.852
+        },
+        {
+          "word": "few",
+          "spoken": "few",
+          "s": 115.852,
+          "e": 116.106
+        },
+        {
+          "word": "times",
+          "spoken": "times",
+          "s": 116.106,
+          "e": 116.529
+        },
+        {
+          "word": "each",
+          "spoken": "each",
+          "s": 116.529,
+          "e": 116.867
+        },
+        {
+          "word": "minute.",
+          "spoken": "minute.",
+          "s": 116.867,
+          "e": 117.375
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "And here is superpower number one: blue whales sing deep, echoing underwater songs that travel for hundreds of miles across the ocean to say hello to their friends!",
+      "spoken": "And here is superpower number one: blue whales sing deep, echoing underwater songs that travel for hundreds of miles across the ocean to say hello to their friends!",
+      "s": 117.455,
+      "e": 128.78,
+      "words": [
+        {
+          "word": "And",
+          "spoken": "And",
+          "s": 117.455,
+          "e": 117.709
+        },
+        {
+          "word": "here",
+          "spoken": "here",
+          "s": 117.709,
+          "e": 118.047
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 118.047,
+          "e": 118.216
+        },
+        {
+          "word": "superpower",
+          "spoken": "superpower",
+          "s": 118.216,
+          "e": 119.061
+        },
+        {
+          "word": "number",
+          "spoken": "number",
+          "s": 119.061,
+          "e": 119.568
+        },
+        {
+          "word": "one:",
+          "spoken": "one:",
+          "s": 119.568,
+          "e": 119.821
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 119.821,
+          "e": 120.159
+        },
+        {
+          "word": "whales",
+          "spoken": "whales",
+          "s": 120.159,
+          "e": 120.667
+        },
+        {
+          "word": "sing",
+          "spoken": "sing",
+          "s": 120.667,
+          "e": 121.005
+        },
+        {
+          "word": "deep,",
+          "spoken": "deep,",
+          "s": 121.005,
+          "e": 121.343
+        },
+        {
+          "word": "echoing",
+          "spoken": "echoing",
+          "s": 121.343,
+          "e": 121.934
+        },
+        {
+          "word": "underwater",
+          "spoken": "underwater",
+          "s": 121.934,
+          "e": 122.779
+        },
+        {
+          "word": "songs",
+          "spoken": "songs",
+          "s": 122.779,
+          "e": 123.202
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 123.202,
+          "e": 123.54
+        },
+        {
+          "word": "travel",
+          "spoken": "travel",
+          "s": 123.54,
+          "e": 124.047
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 124.047,
+          "e": 124.301
+        },
+        {
+          "word": "hundreds",
+          "spoken": "hundreds",
+          "s": 124.301,
+          "e": 124.977
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 124.977,
+          "e": 125.146
+        },
+        {
+          "word": "miles",
+          "spoken": "miles",
+          "s": 125.146,
+          "e": 125.568
+        },
+        {
+          "word": "across",
+          "spoken": "across",
+          "s": 125.568,
+          "e": 126.076
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 126.076,
+          "e": 126.329
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 126.329,
+          "e": 126.752
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 126.752,
+          "e": 126.921
+        },
+        {
+          "word": "say",
+          "spoken": "say",
+          "s": 126.921,
+          "e": 127.174
+        },
+        {
+          "word": "hello",
+          "spoken": "hello",
+          "s": 127.174,
+          "e": 127.597
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 127.597,
+          "e": 127.766
+        },
+        {
+          "word": "their",
+          "spoken": "their",
+          "s": 127.766,
+          "e": 128.188
+        },
+        {
+          "word": "friends!",
+          "spoken": "friends!",
+          "s": 128.188,
+          "e": 128.78
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "WOOOOO-OOOOOH! Goodbye, gentle blue whale! Let us steer our bubble submarine toward that colorful coral reef garden for ocean superpower number two—if we can even spot it!",
+      "spoken": "WOOOOO-OOOOOH! Goodbye, gentle blue whale! Let us steer our bubble submarine toward that colorful coral reef garden for ocean superpower number two—if we can even spot it!",
+      "s": 128.96,
+      "e": 140.76,
+      "words": [
+        {
+          "word": "WOOOOO-OOOOOH!",
+          "spoken": "WOOOOO-OOOOOH!",
+          "s": 128.96,
+          "e": 129.979
+        },
+        {
+          "word": "Goodbye,",
+          "spoken": "Goodbye,",
+          "s": 129.979,
+          "e": 130.573
+        },
+        {
+          "word": "gentle",
+          "spoken": "gentle",
+          "s": 130.573,
+          "e": 131.082
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 131.082,
+          "e": 131.422
+        },
+        {
+          "word": "whale!",
+          "spoken": "whale!",
+          "s": 131.422,
+          "e": 131.846
+        },
+        {
+          "word": "Let",
+          "spoken": "Let",
+          "s": 131.846,
+          "e": 132.101
+        },
+        {
+          "word": "us",
+          "spoken": "us",
+          "s": 132.101,
+          "e": 132.271
+        },
+        {
+          "word": "steer",
+          "spoken": "steer",
+          "s": 132.271,
+          "e": 132.695
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 132.695,
+          "e": 132.95
+        },
+        {
+          "word": "bubble",
+          "spoken": "bubble",
+          "s": 132.95,
+          "e": 133.459
+        },
+        {
+          "word": "submarine",
+          "spoken": "submarine",
+          "s": 133.459,
+          "e": 134.223
+        },
+        {
+          "word": "toward",
+          "spoken": "toward",
+          "s": 134.223,
+          "e": 134.733
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 134.733,
+          "e": 135.072
+        },
+        {
+          "word": "colorful",
+          "spoken": "colorful",
+          "s": 135.072,
+          "e": 135.751
+        },
+        {
+          "word": "coral",
+          "spoken": "coral",
+          "s": 135.751,
+          "e": 136.176
+        },
+        {
+          "word": "reef",
+          "spoken": "reef",
+          "s": 136.176,
+          "e": 136.515
+        },
+        {
+          "word": "garden",
+          "spoken": "garden",
+          "s": 136.515,
+          "e": 137.025
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 137.025,
+          "e": 137.279
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 137.279,
+          "e": 137.704
+        },
+        {
+          "word": "superpower",
+          "spoken": "superpower",
+          "s": 137.704,
+          "e": 138.553
+        },
+        {
+          "word": "number",
+          "spoken": "number",
+          "s": 138.553,
+          "e": 139.062
+        },
+        {
+          "word": "two—if",
+          "spoken": "two—if",
+          "s": 139.062,
+          "e": 139.487
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 139.487,
+          "e": 139.656
+        },
+        {
+          "word": "can",
+          "spoken": "can",
+          "s": 139.656,
+          "e": 139.911
+        },
+        {
+          "word": "even",
+          "spoken": "even",
+          "s": 139.911,
+          "e": 140.251
+        },
+        {
+          "word": "spot",
+          "spoken": "spot",
+          "s": 140.251,
+          "e": 140.59
+        },
+        {
+          "word": "it!",
+          "spoken": "it!",
+          "s": 140.59,
+          "e": 140.76
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "Hmm, I see bumpy rocks and bright orange coral, wait—why did that rock just blink two big curious eyes at us? POP! It is a clever octopus!",
+      "spoken": "Hmm, I see bumpy rocks and bright orange coral, wait—why did that rock just blink two big curious eyes at us? POP! It is a clever octopus!",
+      "s": 140.94,
+      "e": 151.49,
+      "words": [
+        {
+          "word": "Hmm,",
+          "spoken": "Hmm,",
+          "s": 140.94,
+          "e": 141.233
+        },
+        {
+          "word": "I",
+          "spoken": "I",
+          "s": 141.233,
+          "e": 141.428
+        },
+        {
+          "word": "see",
+          "spoken": "see",
+          "s": 141.428,
+          "e": 141.721
+        },
+        {
+          "word": "bumpy",
+          "spoken": "bumpy",
+          "s": 141.721,
+          "e": 142.21
+        },
+        {
+          "word": "rocks",
+          "spoken": "rocks",
+          "s": 142.21,
+          "e": 142.698
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 142.698,
+          "e": 142.991
+        },
+        {
+          "word": "bright",
+          "spoken": "bright",
+          "s": 142.991,
+          "e": 143.577
+        },
+        {
+          "word": "orange",
+          "spoken": "orange",
+          "s": 143.577,
+          "e": 144.164
+        },
+        {
+          "word": "coral,",
+          "spoken": "coral,",
+          "s": 144.164,
+          "e": 144.652
+        },
+        {
+          "word": "wait—why",
+          "spoken": "wait—why",
+          "s": 144.652,
+          "e": 145.336
+        },
+        {
+          "word": "did",
+          "spoken": "did",
+          "s": 145.336,
+          "e": 145.629
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 145.629,
+          "e": 146.02
+        },
+        {
+          "word": "rock",
+          "spoken": "rock",
+          "s": 146.02,
+          "e": 146.41
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 146.41,
+          "e": 146.801
+        },
+        {
+          "word": "blink",
+          "spoken": "blink",
+          "s": 146.801,
+          "e": 147.29
+        },
+        {
+          "word": "two",
+          "spoken": "two",
+          "s": 147.29,
+          "e": 147.583
+        },
+        {
+          "word": "big",
+          "spoken": "big",
+          "s": 147.583,
+          "e": 147.876
+        },
+        {
+          "word": "curious",
+          "spoken": "curious",
+          "s": 147.876,
+          "e": 148.559
+        },
+        {
+          "word": "eyes",
+          "spoken": "eyes",
+          "s": 148.559,
+          "e": 148.95
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 148.95,
+          "e": 149.146
+        },
+        {
+          "word": "us?",
+          "spoken": "us?",
+          "s": 149.146,
+          "e": 149.341
+        },
+        {
+          "word": "POP!",
+          "spoken": "POP!",
+          "s": 149.341,
+          "e": 149.634
+        },
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 149.634,
+          "e": 149.829
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 149.829,
+          "e": 150.025
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 150.025,
+          "e": 150.22
+        },
+        {
+          "word": "clever",
+          "spoken": "clever",
+          "s": 150.22,
+          "e": 150.806
+        },
+        {
+          "word": "octopus!",
+          "spoken": "octopus!",
+          "s": 150.806,
+          "e": 151.49
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "Octopuses are the ultimate hide-and-seek champions of the sea! Special color cells in their skin let them change color and bumpy texture in less than one second!",
+      "spoken": "Octopuses are the ultimate hide-and-seek champions of the sea! Special color cells in their skin let them change color and bumpy texture in less than one second!",
+      "s": 151.67,
+      "e": 163.07,
+      "words": [
+        {
+          "word": "Octopuses",
+          "spoken": "Octopuses",
+          "s": 151.67,
+          "e": 152.453
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 152.453,
+          "e": 152.714
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 152.714,
+          "e": 152.975
+        },
+        {
+          "word": "ultimate",
+          "spoken": "ultimate",
+          "s": 152.975,
+          "e": 153.672
+        },
+        {
+          "word": "hide-and-seek",
+          "spoken": "hide-and-seek",
+          "s": 153.672,
+          "e": 154.629
+        },
+        {
+          "word": "champions",
+          "spoken": "champions",
+          "s": 154.629,
+          "e": 155.412
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 155.412,
+          "e": 155.586
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 155.586,
+          "e": 155.847
+        },
+        {
+          "word": "sea!",
+          "spoken": "sea!",
+          "s": 155.847,
+          "e": 156.108
+        },
+        {
+          "word": "Special",
+          "spoken": "Special",
+          "s": 156.108,
+          "e": 156.717
+        },
+        {
+          "word": "color",
+          "spoken": "color",
+          "s": 156.717,
+          "e": 157.152
+        },
+        {
+          "word": "cells",
+          "spoken": "cells",
+          "s": 157.152,
+          "e": 157.588
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 157.588,
+          "e": 157.762
+        },
+        {
+          "word": "their",
+          "spoken": "their",
+          "s": 157.762,
+          "e": 158.197
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 158.197,
+          "e": 158.545
+        },
+        {
+          "word": "let",
+          "spoken": "let",
+          "s": 158.545,
+          "e": 158.806
+        },
+        {
+          "word": "them",
+          "spoken": "them",
+          "s": 158.806,
+          "e": 159.154
+        },
+        {
+          "word": "change",
+          "spoken": "change",
+          "s": 159.154,
+          "e": 159.676
+        },
+        {
+          "word": "color",
+          "spoken": "color",
+          "s": 159.676,
+          "e": 160.111
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 160.111,
+          "e": 160.372
+        },
+        {
+          "word": "bumpy",
+          "spoken": "bumpy",
+          "s": 160.372,
+          "e": 160.807
+        },
+        {
+          "word": "texture",
+          "spoken": "texture",
+          "s": 160.807,
+          "e": 161.417
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 161.417,
+          "e": 161.591
+        },
+        {
+          "word": "less",
+          "spoken": "less",
+          "s": 161.591,
+          "e": 161.939
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 161.939,
+          "e": 162.287
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 162.287,
+          "e": 162.548
+        },
+        {
+          "word": "second!",
+          "spoken": "second!",
+          "s": 162.548,
+          "e": 163.07
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "ZAP! One moment our octopus friend looks like sandy ocean floor, and the very next moment it matches purple coral so well that even Sprouty almost missed it!",
+      "spoken": "ZAP! One moment our octopus friend looks like sandy ocean floor, and the very next moment it matches purple coral so well that even Sprouty almost missed it!",
+      "s": 163.25,
+      "e": 174.125,
+      "words": [
+        {
+          "word": "ZAP!",
+          "spoken": "ZAP!",
+          "s": 163.25,
+          "e": 163.507
+        },
+        {
+          "word": "One",
+          "spoken": "One",
+          "s": 163.507,
+          "e": 163.764
+        },
+        {
+          "word": "moment",
+          "spoken": "moment",
+          "s": 163.764,
+          "e": 164.278
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 164.278,
+          "e": 164.534
+        },
+        {
+          "word": "octopus",
+          "spoken": "octopus",
+          "s": 164.534,
+          "e": 165.134
+        },
+        {
+          "word": "friend",
+          "spoken": "friend",
+          "s": 165.134,
+          "e": 165.648
+        },
+        {
+          "word": "looks",
+          "spoken": "looks",
+          "s": 165.648,
+          "e": 166.076
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 166.076,
+          "e": 166.418
+        },
+        {
+          "word": "sandy",
+          "spoken": "sandy",
+          "s": 166.418,
+          "e": 166.846
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 166.846,
+          "e": 167.275
+        },
+        {
+          "word": "floor,",
+          "spoken": "floor,",
+          "s": 167.275,
+          "e": 167.703
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 167.703,
+          "e": 167.96
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 167.96,
+          "e": 168.217
+        },
+        {
+          "word": "very",
+          "spoken": "very",
+          "s": 168.217,
+          "e": 168.559
+        },
+        {
+          "word": "next",
+          "spoken": "next",
+          "s": 168.559,
+          "e": 168.902
+        },
+        {
+          "word": "moment",
+          "spoken": "moment",
+          "s": 168.902,
+          "e": 169.415
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 169.415,
+          "e": 169.587
+        },
+        {
+          "word": "matches",
+          "spoken": "matches",
+          "s": 169.587,
+          "e": 170.186
+        },
+        {
+          "word": "purple",
+          "spoken": "purple",
+          "s": 170.186,
+          "e": 170.7
+        },
+        {
+          "word": "coral",
+          "spoken": "coral",
+          "s": 170.7,
+          "e": 171.128
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 171.128,
+          "e": 171.299
+        },
+        {
+          "word": "well",
+          "spoken": "well",
+          "s": 171.299,
+          "e": 171.642
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 171.642,
+          "e": 171.984
+        },
+        {
+          "word": "even",
+          "spoken": "even",
+          "s": 171.984,
+          "e": 172.327
+        },
+        {
+          "word": "Sprouty",
+          "spoken": "Sprouty",
+          "s": 172.327,
+          "e": 172.926
+        },
+        {
+          "word": "almost",
+          "spoken": "almost",
+          "s": 172.926,
+          "e": 173.44
+        },
+        {
+          "word": "missed",
+          "spoken": "missed",
+          "s": 173.44,
+          "e": 173.954
+        },
+        {
+          "word": "it!",
+          "spoken": "it!",
+          "s": 173.954,
+          "e": 174.125
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "Can you wiggle your arms like an octopus? An octopus has [eight|8] super-squishy arms covered in little suction cups that can actually taste whatever they touch!",
+      "spoken": "Can you wiggle your arms like an octopus? An octopus has eight super-squishy arms covered in little suction cups that can actually taste whatever they touch!",
+      "s": 174.305,
+      "e": 184.88,
+      "words": [
+        {
+          "word": "Can",
+          "spoken": "Can",
+          "s": 174.305,
+          "e": 174.551
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 174.551,
+          "e": 174.797
+        },
+        {
+          "word": "wiggle",
+          "spoken": "wiggle",
+          "s": 174.797,
+          "e": 175.289
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 175.289,
+          "e": 175.617
+        },
+        {
+          "word": "arms",
+          "spoken": "arms",
+          "s": 175.617,
+          "e": 175.945
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 175.945,
+          "e": 176.272
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 176.272,
+          "e": 176.436
+        },
+        {
+          "word": "octopus?",
+          "spoken": "octopus?",
+          "s": 176.436,
+          "e": 177.01
+        },
+        {
+          "word": "An",
+          "spoken": "An",
+          "s": 177.01,
+          "e": 177.174
+        },
+        {
+          "word": "octopus",
+          "spoken": "octopus",
+          "s": 177.174,
+          "e": 177.748
+        },
+        {
+          "word": "has",
+          "spoken": "has",
+          "s": 177.748,
+          "e": 177.994
+        },
+        {
+          "word": "8",
+          "spoken": "eight",
+          "s": 177.994,
+          "e": 178.404
+        },
+        {
+          "word": "super-squishy",
+          "spoken": "super-squishy",
+          "s": 178.404,
+          "e": 179.388
+        },
+        {
+          "word": "arms",
+          "spoken": "arms",
+          "s": 179.388,
+          "e": 179.715
+        },
+        {
+          "word": "covered",
+          "spoken": "covered",
+          "s": 179.715,
+          "e": 180.289
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 180.289,
+          "e": 180.453
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 180.453,
+          "e": 180.945
+        },
+        {
+          "word": "suction",
+          "spoken": "suction",
+          "s": 180.945,
+          "e": 181.519
+        },
+        {
+          "word": "cups",
+          "spoken": "cups",
+          "s": 181.519,
+          "e": 181.847
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 181.847,
+          "e": 182.175
+        },
+        {
+          "word": "can",
+          "spoken": "can",
+          "s": 182.175,
+          "e": 182.421
+        },
+        {
+          "word": "actually",
+          "spoken": "actually",
+          "s": 182.421,
+          "e": 183.077
+        },
+        {
+          "word": "taste",
+          "spoken": "taste",
+          "s": 183.077,
+          "e": 183.486
+        },
+        {
+          "word": "whatever",
+          "spoken": "whatever",
+          "s": 183.486,
+          "e": 184.142
+        },
+        {
+          "word": "they",
+          "spoken": "they",
+          "s": 184.142,
+          "e": 184.47
+        },
+        {
+          "word": "touch!",
+          "spoken": "touch!",
+          "s": 184.47,
+          "e": 184.88
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "And guess how many hearts an octopus keeps inside its squishy body? Not one, not two, but [three|3] whole hearts pumping bright blue blood all day long!",
+      "spoken": "And guess how many hearts an octopus keeps inside its squishy body? Not one, not two, but three whole hearts pumping bright blue blood all day long!",
+      "s": 185.06,
+      "e": 195.085,
+      "words": [
+        {
+          "word": "And",
+          "spoken": "And",
+          "s": 185.06,
+          "e": 185.315
+        },
+        {
+          "word": "guess",
+          "spoken": "guess",
+          "s": 185.315,
+          "e": 185.74
+        },
+        {
+          "word": "how",
+          "spoken": "how",
+          "s": 185.74,
+          "e": 185.995
+        },
+        {
+          "word": "many",
+          "spoken": "many",
+          "s": 185.995,
+          "e": 186.334
+        },
+        {
+          "word": "hearts",
+          "spoken": "hearts",
+          "s": 186.334,
+          "e": 186.844
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 186.844,
+          "e": 187.014
+        },
+        {
+          "word": "octopus",
+          "spoken": "octopus",
+          "s": 187.014,
+          "e": 187.609
+        },
+        {
+          "word": "keeps",
+          "spoken": "keeps",
+          "s": 187.609,
+          "e": 188.034
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 188.034,
+          "e": 188.543
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 188.543,
+          "e": 188.798
+        },
+        {
+          "word": "squishy",
+          "spoken": "squishy",
+          "s": 188.798,
+          "e": 189.393
+        },
+        {
+          "word": "body?",
+          "spoken": "body?",
+          "s": 189.393,
+          "e": 189.733
+        },
+        {
+          "word": "Not",
+          "spoken": "Not",
+          "s": 189.733,
+          "e": 189.988
+        },
+        {
+          "word": "one,",
+          "spoken": "one,",
+          "s": 189.988,
+          "e": 190.242
+        },
+        {
+          "word": "not",
+          "spoken": "not",
+          "s": 190.242,
+          "e": 190.497
+        },
+        {
+          "word": "two,",
+          "spoken": "two,",
+          "s": 190.497,
+          "e": 190.752
+        },
+        {
+          "word": "but",
+          "spoken": "but",
+          "s": 190.752,
+          "e": 191.007
+        },
+        {
+          "word": "3",
+          "spoken": "three",
+          "s": 191.007,
+          "e": 191.432
+        },
+        {
+          "word": "whole",
+          "spoken": "whole",
+          "s": 191.432,
+          "e": 191.857
+        },
+        {
+          "word": "hearts",
+          "spoken": "hearts",
+          "s": 191.857,
+          "e": 192.366
+        },
+        {
+          "word": "pumping",
+          "spoken": "pumping",
+          "s": 192.366,
+          "e": 192.961
+        },
+        {
+          "word": "bright",
+          "spoken": "bright",
+          "s": 192.961,
+          "e": 193.471
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 193.471,
+          "e": 193.811
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 193.811,
+          "e": 194.235
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 194.235,
+          "e": 194.49
+        },
+        {
+          "word": "day",
+          "spoken": "day",
+          "s": 194.49,
+          "e": 194.745
+        },
+        {
+          "word": "long!",
+          "spoken": "long!",
+          "s": 194.745,
+          "e": 195.085
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "Two hearts pump blood to its gills so it can breathe underwater, while the third heart sends blood zooming to the rest of its wiggly body.",
+      "spoken": "Two hearts pump blood to its gills so it can breathe underwater, while the third heart sends blood zooming to the rest of its wiggly body.",
+      "s": 195.265,
+      "e": 204.215,
+      "words": [
+        {
+          "word": "Two",
+          "spoken": "Two",
+          "s": 195.265,
+          "e": 195.507
+        },
+        {
+          "word": "hearts",
+          "spoken": "hearts",
+          "s": 195.507,
+          "e": 195.991
+        },
+        {
+          "word": "pump",
+          "spoken": "pump",
+          "s": 195.991,
+          "e": 196.313
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 196.313,
+          "e": 196.716
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 196.716,
+          "e": 196.878
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 196.878,
+          "e": 197.12
+        },
+        {
+          "word": "gills",
+          "spoken": "gills",
+          "s": 197.12,
+          "e": 197.523
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 197.523,
+          "e": 197.684
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 197.684,
+          "e": 197.845
+        },
+        {
+          "word": "can",
+          "spoken": "can",
+          "s": 197.845,
+          "e": 198.087
+        },
+        {
+          "word": "breathe",
+          "spoken": "breathe",
+          "s": 198.087,
+          "e": 198.651
+        },
+        {
+          "word": "underwater,",
+          "spoken": "underwater,",
+          "s": 198.651,
+          "e": 199.458
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 199.458,
+          "e": 199.861
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 199.861,
+          "e": 200.103
+        },
+        {
+          "word": "third",
+          "spoken": "third",
+          "s": 200.103,
+          "e": 200.506
+        },
+        {
+          "word": "heart",
+          "spoken": "heart",
+          "s": 200.506,
+          "e": 200.909
+        },
+        {
+          "word": "sends",
+          "spoken": "sends",
+          "s": 200.909,
+          "e": 201.312
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 201.312,
+          "e": 201.715
+        },
+        {
+          "word": "zooming",
+          "spoken": "zooming",
+          "s": 201.715,
+          "e": 202.28
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 202.28,
+          "e": 202.441
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 202.441,
+          "e": 202.683
+        },
+        {
+          "word": "rest",
+          "spoken": "rest",
+          "s": 202.683,
+          "e": 203.006
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 203.006,
+          "e": 203.167
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 203.167,
+          "e": 203.409
+        },
+        {
+          "word": "wiggly",
+          "spoken": "wiggly",
+          "s": 203.409,
+          "e": 203.892
+        },
+        {
+          "word": "body.",
+          "spoken": "body.",
+          "s": 203.892,
+          "e": 204.215
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "Wait—our submarine radar just picked up a happy splashing sound up near the sunny surface! Let us float back up and meet ocean superpower number three!",
+      "spoken": "Wait—our submarine radar just picked up a happy splashing sound up near the sunny surface! Let us float back up and meet ocean superpower number three!",
+      "s": 204.395,
+      "e": 214.72,
+      "words": [
+        {
+          "word": "Wait—our",
+          "spoken": "Wait—our",
+          "s": 204.395,
+          "e": 204.978
+        },
+        {
+          "word": "submarine",
+          "spoken": "submarine",
+          "s": 204.978,
+          "e": 205.727
+        },
+        {
+          "word": "radar",
+          "spoken": "radar",
+          "s": 205.727,
+          "e": 206.144
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 206.144,
+          "e": 206.477
+        },
+        {
+          "word": "picked",
+          "spoken": "picked",
+          "s": 206.477,
+          "e": 206.976
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 206.976,
+          "e": 207.143
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 207.143,
+          "e": 207.309
+        },
+        {
+          "word": "happy",
+          "spoken": "happy",
+          "s": 207.309,
+          "e": 207.726
+        },
+        {
+          "word": "splashing",
+          "spoken": "splashing",
+          "s": 207.726,
+          "e": 208.475
+        },
+        {
+          "word": "sound",
+          "spoken": "sound",
+          "s": 208.475,
+          "e": 208.891
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 208.891,
+          "e": 209.058
+        },
+        {
+          "word": "near",
+          "spoken": "near",
+          "s": 209.058,
+          "e": 209.391
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 209.391,
+          "e": 209.641
+        },
+        {
+          "word": "sunny",
+          "spoken": "sunny",
+          "s": 209.641,
+          "e": 210.057
+        },
+        {
+          "word": "surface!",
+          "spoken": "surface!",
+          "s": 210.057,
+          "e": 210.64
+        },
+        {
+          "word": "Let",
+          "spoken": "Let",
+          "s": 210.64,
+          "e": 210.89
+        },
+        {
+          "word": "us",
+          "spoken": "us",
+          "s": 210.89,
+          "e": 211.056
+        },
+        {
+          "word": "float",
+          "spoken": "float",
+          "s": 211.056,
+          "e": 211.473
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 211.473,
+          "e": 211.806
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 211.806,
+          "e": 211.972
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 211.972,
+          "e": 212.222
+        },
+        {
+          "word": "meet",
+          "spoken": "meet",
+          "s": 212.222,
+          "e": 212.555
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 212.555,
+          "e": 212.971
+        },
+        {
+          "word": "superpower",
+          "spoken": "superpower",
+          "s": 212.971,
+          "e": 213.804
+        },
+        {
+          "word": "number",
+          "spoken": "number",
+          "s": 213.804,
+          "e": 214.304
+        },
+        {
+          "word": "three!",
+          "spoken": "three!",
+          "s": 214.304,
+          "e": 214.72
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "SPLISH-SPLASH! Look who is floating right on its back in the gentle waves, kicking its webbed feet and munching a snack like a furry little ocean king!",
+      "spoken": "SPLISH-SPLASH! Look who is floating right on its back in the gentle waves, kicking its webbed feet and munching a snack like a furry little ocean king!",
+      "s": 214.9,
+      "e": 224.675,
+      "words": [
+        {
+          "word": "SPLISH-SPLASH!",
+          "spoken": "SPLISH-SPLASH!",
+          "s": 214.9,
+          "e": 215.854
+        },
+        {
+          "word": "Look",
+          "spoken": "Look",
+          "s": 215.854,
+          "e": 216.172
+        },
+        {
+          "word": "who",
+          "spoken": "who",
+          "s": 216.172,
+          "e": 216.41
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 216.41,
+          "e": 216.569
+        },
+        {
+          "word": "floating",
+          "spoken": "floating",
+          "s": 216.569,
+          "e": 217.205
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 217.205,
+          "e": 217.602
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 217.602,
+          "e": 217.761
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 217.761,
+          "e": 217.999
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 217.999,
+          "e": 218.317
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 218.317,
+          "e": 218.476
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 218.476,
+          "e": 218.715
+        },
+        {
+          "word": "gentle",
+          "spoken": "gentle",
+          "s": 218.715,
+          "e": 219.191
+        },
+        {
+          "word": "waves,",
+          "spoken": "waves,",
+          "s": 219.191,
+          "e": 219.589
+        },
+        {
+          "word": "kicking",
+          "spoken": "kicking",
+          "s": 219.589,
+          "e": 220.145
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 220.145,
+          "e": 220.384
+        },
+        {
+          "word": "webbed",
+          "spoken": "webbed",
+          "s": 220.384,
+          "e": 220.86
+        },
+        {
+          "word": "feet",
+          "spoken": "feet",
+          "s": 220.86,
+          "e": 221.178
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 221.178,
+          "e": 221.417
+        },
+        {
+          "word": "munching",
+          "spoken": "munching",
+          "s": 221.417,
+          "e": 222.052
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 222.052,
+          "e": 222.211
+        },
+        {
+          "word": "snack",
+          "spoken": "snack",
+          "s": 222.211,
+          "e": 222.609
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 222.609,
+          "e": 222.927
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 222.927,
+          "e": 223.086
+        },
+        {
+          "word": "furry",
+          "spoken": "furry",
+          "s": 223.086,
+          "e": 223.483
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 223.483,
+          "e": 223.96
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 223.96,
+          "e": 224.357
+        },
+        {
+          "word": "king!",
+          "spoken": "king!",
+          "s": 224.357,
+          "e": 224.675
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "It is a sea otter! Sea otters do not have thick blubber like whales, so they wear the coziest, thickest fur coat of any mammal on Earth.",
+      "spoken": "It is a sea otter! Sea otters do not have thick blubber like whales, so they wear the coziest, thickest fur coat of any mammal on Earth.",
+      "s": 224.855,
+      "e": 233.73,
+      "words": [
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 224.855,
+          "e": 225.021
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 225.021,
+          "e": 225.187
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 225.187,
+          "e": 225.353
+        },
+        {
+          "word": "sea",
+          "spoken": "sea",
+          "s": 225.353,
+          "e": 225.601
+        },
+        {
+          "word": "otter!",
+          "spoken": "otter!",
+          "s": 225.601,
+          "e": 226.016
+        },
+        {
+          "word": "Sea",
+          "spoken": "Sea",
+          "s": 226.016,
+          "e": 226.265
+        },
+        {
+          "word": "otters",
+          "spoken": "otters",
+          "s": 226.265,
+          "e": 226.763
+        },
+        {
+          "word": "do",
+          "spoken": "do",
+          "s": 226.763,
+          "e": 226.929
+        },
+        {
+          "word": "not",
+          "spoken": "not",
+          "s": 226.929,
+          "e": 227.177
+        },
+        {
+          "word": "have",
+          "spoken": "have",
+          "s": 227.177,
+          "e": 227.509
+        },
+        {
+          "word": "thick",
+          "spoken": "thick",
+          "s": 227.509,
+          "e": 227.924
+        },
+        {
+          "word": "blubber",
+          "spoken": "blubber",
+          "s": 227.924,
+          "e": 228.505
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 228.505,
+          "e": 228.836
+        },
+        {
+          "word": "whales,",
+          "spoken": "whales,",
+          "s": 228.836,
+          "e": 229.334
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 229.334,
+          "e": 229.5
+        },
+        {
+          "word": "they",
+          "spoken": "they",
+          "s": 229.5,
+          "e": 229.832
+        },
+        {
+          "word": "wear",
+          "spoken": "wear",
+          "s": 229.832,
+          "e": 230.163
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 230.163,
+          "e": 230.412
+        },
+        {
+          "word": "coziest,",
+          "spoken": "coziest,",
+          "s": 230.412,
+          "e": 230.993
+        },
+        {
+          "word": "thickest",
+          "spoken": "thickest",
+          "s": 230.993,
+          "e": 231.656
+        },
+        {
+          "word": "fur",
+          "spoken": "fur",
+          "s": 231.656,
+          "e": 231.905
+        },
+        {
+          "word": "coat",
+          "spoken": "coat",
+          "s": 231.905,
+          "e": 232.237
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 232.237,
+          "e": 232.403
+        },
+        {
+          "word": "any",
+          "spoken": "any",
+          "s": 232.403,
+          "e": 232.652
+        },
+        {
+          "word": "mammal",
+          "spoken": "mammal",
+          "s": 232.652,
+          "e": 233.149
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 233.149,
+          "e": 233.315
+        },
+        {
+          "word": "Earth.",
+          "spoken": "Earth.",
+          "s": 233.315,
+          "e": 233.73
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "Just one tiny square inch of sea otter fur packs up to [one million|1,000,000] soft hairs, trapping warm air bubbles so chilly ocean water never touches their skin!",
+      "spoken": "Just one tiny square inch of sea otter fur packs up to one million soft hairs, trapping warm air bubbles so chilly ocean water never touches their skin!",
+      "s": 233.81,
+      "e": 244.685,
+      "words": [
+        {
+          "word": "Just",
+          "spoken": "Just",
+          "s": 233.81,
+          "e": 234.164
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 234.164,
+          "e": 234.429
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 234.429,
+          "e": 234.783
+        },
+        {
+          "word": "square",
+          "spoken": "square",
+          "s": 234.783,
+          "e": 235.313
+        },
+        {
+          "word": "inch",
+          "spoken": "inch",
+          "s": 235.313,
+          "e": 235.667
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 235.667,
+          "e": 235.844
+        },
+        {
+          "word": "sea",
+          "spoken": "sea",
+          "s": 235.844,
+          "e": 236.109
+        },
+        {
+          "word": "otter",
+          "spoken": "otter",
+          "s": 236.109,
+          "e": 236.551
+        },
+        {
+          "word": "fur",
+          "spoken": "fur",
+          "s": 236.551,
+          "e": 236.816
+        },
+        {
+          "word": "packs",
+          "spoken": "packs",
+          "s": 236.816,
+          "e": 237.258
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 237.258,
+          "e": 237.435
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 237.435,
+          "e": 237.612
+        },
+        {
+          "word": "1,000,000",
+          "spoken": "one million",
+          "s": 237.612,
+          "e": 238.496
+        },
+        {
+          "word": "soft",
+          "spoken": "soft",
+          "s": 238.496,
+          "e": 238.85
+        },
+        {
+          "word": "hairs,",
+          "spoken": "hairs,",
+          "s": 238.85,
+          "e": 239.292
+        },
+        {
+          "word": "trapping",
+          "spoken": "trapping",
+          "s": 239.292,
+          "e": 239.999
+        },
+        {
+          "word": "warm",
+          "spoken": "warm",
+          "s": 239.999,
+          "e": 240.353
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 240.353,
+          "e": 240.618
+        },
+        {
+          "word": "bubbles",
+          "spoken": "bubbles",
+          "s": 240.618,
+          "e": 241.237
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 241.237,
+          "e": 241.414
+        },
+        {
+          "word": "chilly",
+          "spoken": "chilly",
+          "s": 241.414,
+          "e": 241.944
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 241.944,
+          "e": 242.386
+        },
+        {
+          "word": "water",
+          "spoken": "water",
+          "s": 242.386,
+          "e": 242.828
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 242.828,
+          "e": 243.27
+        },
+        {
+          "word": "touches",
+          "spoken": "touches",
+          "s": 243.27,
+          "e": 243.889
+        },
+        {
+          "word": "their",
+          "spoken": "their",
+          "s": 243.889,
+          "e": 244.331
+        },
+        {
+          "word": "skin!",
+          "spoken": "skin!",
+          "s": 244.331,
+          "e": 244.685
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "Now watch what happens when a sea otter gets sleepy! It rolls itself up in long ribbons of golden kelp seaweed just like a cozy ocean blanket.",
+      "spoken": "Now watch what happens when a sea otter gets sleepy! It rolls itself up in long ribbons of golden kelp seaweed just like a cozy ocean blanket.",
+      "s": 244.865,
+      "e": 254.99,
+      "words": [
+        {
+          "word": "Now",
+          "spoken": "Now",
+          "s": 244.865,
+          "e": 245.127
+        },
+        {
+          "word": "watch",
+          "spoken": "watch",
+          "s": 245.127,
+          "e": 245.563
+        },
+        {
+          "word": "what",
+          "spoken": "what",
+          "s": 245.563,
+          "e": 245.912
+        },
+        {
+          "word": "happens",
+          "spoken": "happens",
+          "s": 245.912,
+          "e": 246.523
+        },
+        {
+          "word": "when",
+          "spoken": "when",
+          "s": 246.523,
+          "e": 246.873
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 246.873,
+          "e": 247.047
+        },
+        {
+          "word": "sea",
+          "spoken": "sea",
+          "s": 247.047,
+          "e": 247.309
+        },
+        {
+          "word": "otter",
+          "spoken": "otter",
+          "s": 247.309,
+          "e": 247.745
+        },
+        {
+          "word": "gets",
+          "spoken": "gets",
+          "s": 247.745,
+          "e": 248.095
+        },
+        {
+          "word": "sleepy!",
+          "spoken": "sleepy!",
+          "s": 248.095,
+          "e": 248.618
+        },
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 248.618,
+          "e": 248.793
+        },
+        {
+          "word": "rolls",
+          "spoken": "rolls",
+          "s": 248.793,
+          "e": 249.229
+        },
+        {
+          "word": "itself",
+          "spoken": "itself",
+          "s": 249.229,
+          "e": 249.753
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 249.753,
+          "e": 249.928
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 249.928,
+          "e": 250.102
+        },
+        {
+          "word": "long",
+          "spoken": "long",
+          "s": 250.102,
+          "e": 250.451
+        },
+        {
+          "word": "ribbons",
+          "spoken": "ribbons",
+          "s": 250.451,
+          "e": 251.062
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 251.062,
+          "e": 251.237
+        },
+        {
+          "word": "golden",
+          "spoken": "golden",
+          "s": 251.237,
+          "e": 251.76
+        },
+        {
+          "word": "kelp",
+          "spoken": "kelp",
+          "s": 251.76,
+          "e": 252.11
+        },
+        {
+          "word": "seaweed",
+          "spoken": "seaweed",
+          "s": 252.11,
+          "e": 252.721
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 252.721,
+          "e": 253.07
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 253.07,
+          "e": 253.419
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 253.419,
+          "e": 253.593
+        },
+        {
+          "word": "cozy",
+          "spoken": "cozy",
+          "s": 253.593,
+          "e": 253.943
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 253.943,
+          "e": 254.379
+        },
+        {
+          "word": "blanket.",
+          "spoken": "blanket.",
+          "s": 254.379,
+          "e": 254.99
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "That kelp blanket anchors the otter in place so it will not drift away while napping, and sometimes sea otters even hold paws with their buddies!",
+      "spoken": "That kelp blanket anchors the otter in place so it will not drift away while napping, and sometimes sea otters even hold paws with their buddies!",
+      "s": 255.07,
+      "e": 264.57,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 255.07,
+          "e": 255.392
+        },
+        {
+          "word": "kelp",
+          "spoken": "kelp",
+          "s": 255.392,
+          "e": 255.714
+        },
+        {
+          "word": "blanket",
+          "spoken": "blanket",
+          "s": 255.714,
+          "e": 256.278
+        },
+        {
+          "word": "anchors",
+          "spoken": "anchors",
+          "s": 256.278,
+          "e": 256.841
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 256.841,
+          "e": 257.083
+        },
+        {
+          "word": "otter",
+          "spoken": "otter",
+          "s": 257.083,
+          "e": 257.485
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 257.485,
+          "e": 257.646
+        },
+        {
+          "word": "place",
+          "spoken": "place",
+          "s": 257.646,
+          "e": 258.049
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 258.049,
+          "e": 258.21
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 258.21,
+          "e": 258.371
+        },
+        {
+          "word": "will",
+          "spoken": "will",
+          "s": 258.371,
+          "e": 258.693
+        },
+        {
+          "word": "not",
+          "spoken": "not",
+          "s": 258.693,
+          "e": 258.934
+        },
+        {
+          "word": "drift",
+          "spoken": "drift",
+          "s": 258.934,
+          "e": 259.337
+        },
+        {
+          "word": "away",
+          "spoken": "away",
+          "s": 259.337,
+          "e": 259.659
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 259.659,
+          "e": 260.062
+        },
+        {
+          "word": "napping,",
+          "spoken": "napping,",
+          "s": 260.062,
+          "e": 260.625
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 260.625,
+          "e": 260.867
+        },
+        {
+          "word": "sometimes",
+          "spoken": "sometimes",
+          "s": 260.867,
+          "e": 261.591
+        },
+        {
+          "word": "sea",
+          "spoken": "sea",
+          "s": 261.591,
+          "e": 261.833
+        },
+        {
+          "word": "otters",
+          "spoken": "otters",
+          "s": 261.833,
+          "e": 262.316
+        },
+        {
+          "word": "even",
+          "spoken": "even",
+          "s": 262.316,
+          "e": 262.638
+        },
+        {
+          "word": "hold",
+          "spoken": "hold",
+          "s": 262.638,
+          "e": 262.96
+        },
+        {
+          "word": "paws",
+          "spoken": "paws",
+          "s": 262.96,
+          "e": 263.282
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 263.282,
+          "e": 263.604
+        },
+        {
+          "word": "their",
+          "spoken": "their",
+          "s": 263.604,
+          "e": 264.006
+        },
+        {
+          "word": "buddies!",
+          "spoken": "buddies!",
+          "s": 264.006,
+          "e": 264.57
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "And here is the cutest tool trick: a sea otter has a stretchy skin pocket under its arm where it hides its favorite flat rock to crack clams!",
+      "spoken": "And here is the cutest tool trick: a sea otter has a stretchy skin pocket under its arm where it hides its favorite flat rock to crack clams!",
+      "s": 264.75,
+      "e": 273.975,
+      "words": [
+        {
+          "word": "And",
+          "spoken": "And",
+          "s": 264.75,
+          "e": 264.993
+        },
+        {
+          "word": "here",
+          "spoken": "here",
+          "s": 264.993,
+          "e": 265.316
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 265.316,
+          "e": 265.478
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 265.478,
+          "e": 265.721
+        },
+        {
+          "word": "cutest",
+          "spoken": "cutest",
+          "s": 265.721,
+          "e": 266.207
+        },
+        {
+          "word": "tool",
+          "spoken": "tool",
+          "s": 266.207,
+          "e": 266.53
+        },
+        {
+          "word": "trick:",
+          "spoken": "trick:",
+          "s": 266.53,
+          "e": 266.935
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 266.935,
+          "e": 267.097
+        },
+        {
+          "word": "sea",
+          "spoken": "sea",
+          "s": 267.097,
+          "e": 267.339
+        },
+        {
+          "word": "otter",
+          "spoken": "otter",
+          "s": 267.339,
+          "e": 267.744
+        },
+        {
+          "word": "has",
+          "spoken": "has",
+          "s": 267.744,
+          "e": 267.987
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 267.987,
+          "e": 268.149
+        },
+        {
+          "word": "stretchy",
+          "spoken": "stretchy",
+          "s": 268.149,
+          "e": 268.796
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 268.796,
+          "e": 269.12
+        },
+        {
+          "word": "pocket",
+          "spoken": "pocket",
+          "s": 269.12,
+          "e": 269.605
+        },
+        {
+          "word": "under",
+          "spoken": "under",
+          "s": 269.605,
+          "e": 270.01
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 270.01,
+          "e": 270.253
+        },
+        {
+          "word": "arm",
+          "spoken": "arm",
+          "s": 270.253,
+          "e": 270.495
+        },
+        {
+          "word": "where",
+          "spoken": "where",
+          "s": 270.495,
+          "e": 270.9
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 270.9,
+          "e": 271.062
+        },
+        {
+          "word": "hides",
+          "spoken": "hides",
+          "s": 271.062,
+          "e": 271.466
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 271.466,
+          "e": 271.709
+        },
+        {
+          "word": "favorite",
+          "spoken": "favorite",
+          "s": 271.709,
+          "e": 272.357
+        },
+        {
+          "word": "flat",
+          "spoken": "flat",
+          "s": 272.357,
+          "e": 272.68
+        },
+        {
+          "word": "rock",
+          "spoken": "rock",
+          "s": 272.68,
+          "e": 273.004
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 273.004,
+          "e": 273.166
+        },
+        {
+          "word": "crack",
+          "spoken": "crack",
+          "s": 273.166,
+          "e": 273.57
+        },
+        {
+          "word": "clams!",
+          "spoken": "clams!",
+          "s": 273.57,
+          "e": 273.975
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": "TAP-TAP-CRACK! Using a favorite pocket rock as a tiny table and hammer makes the sea otter one of the smartest tool-using animals in the whole sea.",
+      "spoken": "TAP-TAP-CRACK! Using a favorite pocket rock as a tiny table and hammer makes the sea otter one of the smartest tool-using animals in the whole sea.",
+      "s": 274.155,
+      "e": 284.255,
+      "words": [
+        {
+          "word": "TAP-TAP-CRACK!",
+          "spoken": "TAP-TAP-CRACK!",
+          "s": 274.155,
+          "e": 275.089
+        },
+        {
+          "word": "Using",
+          "spoken": "Using",
+          "s": 275.089,
+          "e": 275.513
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 275.513,
+          "e": 275.683
+        },
+        {
+          "word": "favorite",
+          "spoken": "favorite",
+          "s": 275.683,
+          "e": 276.362
+        },
+        {
+          "word": "pocket",
+          "spoken": "pocket",
+          "s": 276.362,
+          "e": 276.871
+        },
+        {
+          "word": "rock",
+          "spoken": "rock",
+          "s": 276.871,
+          "e": 277.21
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 277.21,
+          "e": 277.38
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 277.38,
+          "e": 277.55
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 277.55,
+          "e": 277.889
+        },
+        {
+          "word": "table",
+          "spoken": "table",
+          "s": 277.889,
+          "e": 278.314
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 278.314,
+          "e": 278.568
+        },
+        {
+          "word": "hammer",
+          "spoken": "hammer",
+          "s": 278.568,
+          "e": 279.078
+        },
+        {
+          "word": "makes",
+          "spoken": "makes",
+          "s": 279.078,
+          "e": 279.502
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 279.502,
+          "e": 279.757
+        },
+        {
+          "word": "sea",
+          "spoken": "sea",
+          "s": 279.757,
+          "e": 280.011
+        },
+        {
+          "word": "otter",
+          "spoken": "otter",
+          "s": 280.011,
+          "e": 280.436
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 280.436,
+          "e": 280.69
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 280.69,
+          "e": 280.86
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 280.86,
+          "e": 281.115
+        },
+        {
+          "word": "smartest",
+          "spoken": "smartest",
+          "s": 281.115,
+          "e": 281.794
+        },
+        {
+          "word": "tool-using",
+          "spoken": "tool-using",
+          "s": 281.794,
+          "e": 282.558
+        },
+        {
+          "word": "animals",
+          "spoken": "animals",
+          "s": 282.558,
+          "e": 283.152
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 283.152,
+          "e": 283.321
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 283.321,
+          "e": 283.576
+        },
+        {
+          "word": "whole",
+          "spoken": "whole",
+          "s": 283.576,
+          "e": 284
+        },
+        {
+          "word": "sea.",
+          "spoken": "sea.",
+          "s": 284,
+          "e": 284.255
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "text": "Now hold tight, explorers, because we are turning on our submarine's bright headlights and diving deep down past [two hundred|200] meters into the mysterious Twilight Zone!",
+      "spoken": "Now hold tight, explorers, because we are turning on our submarine's bright headlights and diving deep down past two hundred meters into the mysterious Twilight Zone!",
+      "s": 284.335,
+      "e": 295.26,
+      "words": [
+        {
+          "word": "Now",
+          "spoken": "Now",
+          "s": 284.335,
+          "e": 284.574
+        },
+        {
+          "word": "hold",
+          "spoken": "hold",
+          "s": 284.574,
+          "e": 284.893
+        },
+        {
+          "word": "tight,",
+          "spoken": "tight,",
+          "s": 284.893,
+          "e": 285.292
+        },
+        {
+          "word": "explorers,",
+          "spoken": "explorers,",
+          "s": 285.292,
+          "e": 286.01
+        },
+        {
+          "word": "because",
+          "spoken": "because",
+          "s": 286.01,
+          "e": 286.568
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 286.568,
+          "e": 286.727
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 286.727,
+          "e": 286.967
+        },
+        {
+          "word": "turning",
+          "spoken": "turning",
+          "s": 286.967,
+          "e": 287.525
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 287.525,
+          "e": 287.684
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 287.684,
+          "e": 287.924
+        },
+        {
+          "word": "submarine's",
+          "spoken": "submarine's",
+          "s": 287.924,
+          "e": 288.721
+        },
+        {
+          "word": "bright",
+          "spoken": "bright",
+          "s": 288.721,
+          "e": 289.199
+        },
+        {
+          "word": "headlights",
+          "spoken": "headlights",
+          "s": 289.199,
+          "e": 289.997
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 289.997,
+          "e": 290.236
+        },
+        {
+          "word": "diving",
+          "spoken": "diving",
+          "s": 290.236,
+          "e": 290.715
+        },
+        {
+          "word": "deep",
+          "spoken": "deep",
+          "s": 290.715,
+          "e": 291.034
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 291.034,
+          "e": 291.353
+        },
+        {
+          "word": "past",
+          "spoken": "past",
+          "s": 291.353,
+          "e": 291.671
+        },
+        {
+          "word": "200",
+          "spoken": "two hundred",
+          "s": 291.671,
+          "e": 292.469
+        },
+        {
+          "word": "meters",
+          "spoken": "meters",
+          "s": 292.469,
+          "e": 292.947
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 292.947,
+          "e": 293.266
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 293.266,
+          "e": 293.506
+        },
+        {
+          "word": "mysterious",
+          "spoken": "mysterious",
+          "s": 293.506,
+          "e": 294.303
+        },
+        {
+          "word": "Twilight",
+          "spoken": "Twilight",
+          "s": 294.303,
+          "e": 294.941
+        },
+        {
+          "word": "Zone!",
+          "spoken": "Zone!",
+          "s": 294.941,
+          "e": 295.26
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "text": "Up here, the sunbeams fade into deep indigo blue, and the water feels quiet and cool. Suddenly, tiny twinkling blue-green lights flicker all around our window!",
+      "spoken": "Up here, the sunbeams fade into deep indigo blue, and the water feels quiet and cool. Suddenly, tiny twinkling blue-green lights flicker all around our window!",
+      "s": 295.44,
+      "e": 306.515,
+      "words": [
+        {
+          "word": "Up",
+          "spoken": "Up",
+          "s": 295.44,
+          "e": 295.613
+        },
+        {
+          "word": "here,",
+          "spoken": "here,",
+          "s": 295.613,
+          "e": 295.959
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 295.959,
+          "e": 296.219
+        },
+        {
+          "word": "sunbeams",
+          "spoken": "sunbeams",
+          "s": 296.219,
+          "e": 296.911
+        },
+        {
+          "word": "fade",
+          "spoken": "fade",
+          "s": 296.911,
+          "e": 297.257
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 297.257,
+          "e": 297.603
+        },
+        {
+          "word": "deep",
+          "spoken": "deep",
+          "s": 297.603,
+          "e": 297.949
+        },
+        {
+          "word": "indigo",
+          "spoken": "indigo",
+          "s": 297.949,
+          "e": 298.468
+        },
+        {
+          "word": "blue,",
+          "spoken": "blue,",
+          "s": 298.468,
+          "e": 298.814
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 298.814,
+          "e": 299.074
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 299.074,
+          "e": 299.334
+        },
+        {
+          "word": "water",
+          "spoken": "water",
+          "s": 299.334,
+          "e": 299.766
+        },
+        {
+          "word": "feels",
+          "spoken": "feels",
+          "s": 299.766,
+          "e": 300.199
+        },
+        {
+          "word": "quiet",
+          "spoken": "quiet",
+          "s": 300.199,
+          "e": 300.631
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 300.631,
+          "e": 300.891
+        },
+        {
+          "word": "cool.",
+          "spoken": "cool.",
+          "s": 300.891,
+          "e": 301.237
+        },
+        {
+          "word": "Suddenly,",
+          "spoken": "Suddenly,",
+          "s": 301.237,
+          "e": 301.929
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 301.929,
+          "e": 302.275
+        },
+        {
+          "word": "twinkling",
+          "spoken": "twinkling",
+          "s": 302.275,
+          "e": 303.054
+        },
+        {
+          "word": "blue-green",
+          "spoken": "blue-green",
+          "s": 303.054,
+          "e": 303.833
+        },
+        {
+          "word": "lights",
+          "spoken": "lights",
+          "s": 303.833,
+          "e": 304.352
+        },
+        {
+          "word": "flicker",
+          "spoken": "flicker",
+          "s": 304.352,
+          "e": 304.958
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 304.958,
+          "e": 305.217
+        },
+        {
+          "word": "around",
+          "spoken": "around",
+          "s": 305.217,
+          "e": 305.736
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 305.736,
+          "e": 305.996
+        },
+        {
+          "word": "window!",
+          "spoken": "window!",
+          "s": 305.996,
+          "e": 306.515
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "text": "TWINKLE, SPARKLE! Those are lanternfish—tiny silver fish wearing neat rows of glowing light spots along their bellies like miniature underwater flashlights lighting up the deep!",
+      "spoken": "TWINKLE, SPARKLE! Those are lanternfish—tiny silver fish wearing neat rows of glowing light spots along their bellies like miniature underwater flashlights lighting up the deep!",
+      "s": 306.695,
+      "e": 318.945,
+      "words": [
+        {
+          "word": "TWINKLE,",
+          "spoken": "TWINKLE,",
+          "s": 306.695,
+          "e": 307.271
+        },
+        {
+          "word": "SPARKLE!",
+          "spoken": "SPARKLE!",
+          "s": 307.271,
+          "e": 307.846
+        },
+        {
+          "word": "Those",
+          "spoken": "Those",
+          "s": 307.846,
+          "e": 308.257
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 308.257,
+          "e": 308.504
+        },
+        {
+          "word": "lanternfish—tiny",
+          "spoken": "lanternfish—tiny",
+          "s": 308.504,
+          "e": 309.737
+        },
+        {
+          "word": "silver",
+          "spoken": "silver",
+          "s": 309.737,
+          "e": 310.23
+        },
+        {
+          "word": "fish",
+          "spoken": "fish",
+          "s": 310.23,
+          "e": 310.559
+        },
+        {
+          "word": "wearing",
+          "spoken": "wearing",
+          "s": 310.559,
+          "e": 311.135
+        },
+        {
+          "word": "neat",
+          "spoken": "neat",
+          "s": 311.135,
+          "e": 311.463
+        },
+        {
+          "word": "rows",
+          "spoken": "rows",
+          "s": 311.463,
+          "e": 311.792
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 311.792,
+          "e": 311.957
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 311.957,
+          "e": 312.532
+        },
+        {
+          "word": "light",
+          "spoken": "light",
+          "s": 312.532,
+          "e": 312.943
+        },
+        {
+          "word": "spots",
+          "spoken": "spots",
+          "s": 312.943,
+          "e": 313.354
+        },
+        {
+          "word": "along",
+          "spoken": "along",
+          "s": 313.354,
+          "e": 313.765
+        },
+        {
+          "word": "their",
+          "spoken": "their",
+          "s": 313.765,
+          "e": 314.177
+        },
+        {
+          "word": "bellies",
+          "spoken": "bellies",
+          "s": 314.177,
+          "e": 314.752
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 314.752,
+          "e": 315.081
+        },
+        {
+          "word": "miniature",
+          "spoken": "miniature",
+          "s": 315.081,
+          "e": 315.821
+        },
+        {
+          "word": "underwater",
+          "spoken": "underwater",
+          "s": 315.821,
+          "e": 316.643
+        },
+        {
+          "word": "flashlights",
+          "spoken": "flashlights",
+          "s": 316.643,
+          "e": 317.547
+        },
+        {
+          "word": "lighting",
+          "spoken": "lighting",
+          "s": 317.547,
+          "e": 318.205
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 318.205,
+          "e": 318.369
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 318.369,
+          "e": 318.616
+        },
+        {
+          "word": "deep!",
+          "spoken": "deep!",
+          "s": 318.616,
+          "e": 318.945
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "text": "Scientists call this living glow bioluminescence! Lanternfish use their soft blue-green glow to blend in with faint light from above and to signal their fish friends.",
+      "spoken": "Scientists call this living glow bioluminescence! Lanternfish use their soft blue-green glow to blend in with faint light from above and to signal their fish friends.",
+      "s": 319.125,
+      "e": 330.775,
+      "words": [
+        {
+          "word": "Scientists",
+          "spoken": "Scientists",
+          "s": 319.125,
+          "e": 319.969
+        },
+        {
+          "word": "call",
+          "spoken": "call",
+          "s": 319.969,
+          "e": 320.307
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 320.307,
+          "e": 320.645
+        },
+        {
+          "word": "living",
+          "spoken": "living",
+          "s": 320.645,
+          "e": 321.151
+        },
+        {
+          "word": "glow",
+          "spoken": "glow",
+          "s": 321.151,
+          "e": 321.489
+        },
+        {
+          "word": "bioluminescence!",
+          "spoken": "bioluminescence!",
+          "s": 321.489,
+          "e": 322.755
+        },
+        {
+          "word": "Lanternfish",
+          "spoken": "Lanternfish",
+          "s": 322.755,
+          "e": 323.684
+        },
+        {
+          "word": "use",
+          "spoken": "use",
+          "s": 323.684,
+          "e": 323.937
+        },
+        {
+          "word": "their",
+          "spoken": "their",
+          "s": 323.937,
+          "e": 324.359
+        },
+        {
+          "word": "soft",
+          "spoken": "soft",
+          "s": 324.359,
+          "e": 324.697
+        },
+        {
+          "word": "blue-green",
+          "spoken": "blue-green",
+          "s": 324.697,
+          "e": 325.457
+        },
+        {
+          "word": "glow",
+          "spoken": "glow",
+          "s": 325.457,
+          "e": 325.794
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 325.794,
+          "e": 325.963
+        },
+        {
+          "word": "blend",
+          "spoken": "blend",
+          "s": 325.963,
+          "e": 326.385
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 326.385,
+          "e": 326.554
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 326.554,
+          "e": 326.892
+        },
+        {
+          "word": "faint",
+          "spoken": "faint",
+          "s": 326.892,
+          "e": 327.314
+        },
+        {
+          "word": "light",
+          "spoken": "light",
+          "s": 327.314,
+          "e": 327.736
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 327.736,
+          "e": 328.074
+        },
+        {
+          "word": "above",
+          "spoken": "above",
+          "s": 328.074,
+          "e": 328.496
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 328.496,
+          "e": 328.749
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 328.749,
+          "e": 328.918
+        },
+        {
+          "word": "signal",
+          "spoken": "signal",
+          "s": 328.918,
+          "e": 329.424
+        },
+        {
+          "word": "their",
+          "spoken": "their",
+          "s": 329.424,
+          "e": 329.846
+        },
+        {
+          "word": "fish",
+          "spoken": "fish",
+          "s": 329.846,
+          "e": 330.184
+        },
+        {
+          "word": "friends.",
+          "spoken": "friends.",
+          "s": 330.184,
+          "e": 330.775
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "text": "Wait a second—why are all these glowing lanternfish suddenly swimming upward together? Put on your detective hat, because we just found the biggest secret in the ocean!",
+      "spoken": "Wait a second—why are all these glowing lanternfish suddenly swimming upward together? Put on your detective hat, because we just found the biggest secret in the ocean!",
+      "s": 330.955,
+      "e": 341.78,
+      "words": [
+        {
+          "word": "Wait",
+          "spoken": "Wait",
+          "s": 330.955,
+          "e": 331.267
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 331.267,
+          "e": 331.422
+        },
+        {
+          "word": "second—why",
+          "spoken": "second—why",
+          "s": 331.422,
+          "e": 332.123
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 332.123,
+          "e": 332.357
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 332.357,
+          "e": 332.59
+        },
+        {
+          "word": "these",
+          "spoken": "these",
+          "s": 332.59,
+          "e": 332.98
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 332.98,
+          "e": 333.525
+        },
+        {
+          "word": "lanternfish",
+          "spoken": "lanternfish",
+          "s": 333.525,
+          "e": 334.382
+        },
+        {
+          "word": "suddenly",
+          "spoken": "suddenly",
+          "s": 334.382,
+          "e": 335.005
+        },
+        {
+          "word": "swimming",
+          "spoken": "swimming",
+          "s": 335.005,
+          "e": 335.628
+        },
+        {
+          "word": "upward",
+          "spoken": "upward",
+          "s": 335.628,
+          "e": 336.095
+        },
+        {
+          "word": "together?",
+          "spoken": "together?",
+          "s": 336.095,
+          "e": 336.718
+        },
+        {
+          "word": "Put",
+          "spoken": "Put",
+          "s": 336.718,
+          "e": 336.952
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 336.952,
+          "e": 337.107
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 337.107,
+          "e": 337.419
+        },
+        {
+          "word": "detective",
+          "spoken": "detective",
+          "s": 337.419,
+          "e": 338.12
+        },
+        {
+          "word": "hat,",
+          "spoken": "hat,",
+          "s": 338.12,
+          "e": 338.353
+        },
+        {
+          "word": "because",
+          "spoken": "because",
+          "s": 338.353,
+          "e": 338.899
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 338.899,
+          "e": 339.054
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 339.054,
+          "e": 339.366
+        },
+        {
+          "word": "found",
+          "spoken": "found",
+          "s": 339.366,
+          "e": 339.755
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 339.755,
+          "e": 339.989
+        },
+        {
+          "word": "biggest",
+          "spoken": "biggest",
+          "s": 339.989,
+          "e": 340.534
+        },
+        {
+          "word": "secret",
+          "spoken": "secret",
+          "s": 340.534,
+          "e": 341.001
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 341.001,
+          "e": 341.157
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 341.157,
+          "e": 341.391
+        },
+        {
+          "word": "ocean!",
+          "spoken": "ocean!",
+          "s": 341.391,
+          "e": 341.78
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "text": "You might think the biggest animal migration on Earth happens with herds on land, like zebras or birds, but the real champion happens underwater every single night!",
+      "spoken": "You might think the biggest animal migration on Earth happens with herds on land, like zebras or birds, but the real champion happens underwater every single night!",
+      "s": 341.96,
+      "e": 353.385,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 341.96,
+          "e": 342.214
+        },
+        {
+          "word": "might",
+          "spoken": "might",
+          "s": 342.214,
+          "e": 342.637
+        },
+        {
+          "word": "think",
+          "spoken": "think",
+          "s": 342.637,
+          "e": 343.06
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 343.06,
+          "e": 343.314
+        },
+        {
+          "word": "biggest",
+          "spoken": "biggest",
+          "s": 343.314,
+          "e": 343.906
+        },
+        {
+          "word": "animal",
+          "spoken": "animal",
+          "s": 343.906,
+          "e": 344.414
+        },
+        {
+          "word": "migration",
+          "spoken": "migration",
+          "s": 344.414,
+          "e": 345.176
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 345.176,
+          "e": 345.345
+        },
+        {
+          "word": "Earth",
+          "spoken": "Earth",
+          "s": 345.345,
+          "e": 345.768
+        },
+        {
+          "word": "happens",
+          "spoken": "happens",
+          "s": 345.768,
+          "e": 346.361
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 346.361,
+          "e": 346.699
+        },
+        {
+          "word": "herds",
+          "spoken": "herds",
+          "s": 346.699,
+          "e": 347.122
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 347.122,
+          "e": 347.292
+        },
+        {
+          "word": "land,",
+          "spoken": "land,",
+          "s": 347.292,
+          "e": 347.63
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 347.63,
+          "e": 347.969
+        },
+        {
+          "word": "zebras",
+          "spoken": "zebras",
+          "s": 347.969,
+          "e": 348.476
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 348.476,
+          "e": 348.646
+        },
+        {
+          "word": "birds,",
+          "spoken": "birds,",
+          "s": 348.646,
+          "e": 349.069
+        },
+        {
+          "word": "but",
+          "spoken": "but",
+          "s": 349.069,
+          "e": 349.323
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 349.323,
+          "e": 349.577
+        },
+        {
+          "word": "real",
+          "spoken": "real",
+          "s": 349.577,
+          "e": 349.915
+        },
+        {
+          "word": "champion",
+          "spoken": "champion",
+          "s": 349.915,
+          "e": 350.592
+        },
+        {
+          "word": "happens",
+          "spoken": "happens",
+          "s": 350.592,
+          "e": 351.185
+        },
+        {
+          "word": "underwater",
+          "spoken": "underwater",
+          "s": 351.185,
+          "e": 352.031
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 352.031,
+          "e": 352.454
+        },
+        {
+          "word": "single",
+          "spoken": "single",
+          "s": 352.454,
+          "e": 352.962
+        },
+        {
+          "word": "night!",
+          "spoken": "night!",
+          "s": 352.962,
+          "e": 353.385
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "text": "WHOOSH! As the sun sets above, millions and millions of tiny glowing lanternfish, jellies, and shrimp swim up from the dark Twilight Zone together toward the surface!",
+      "spoken": "WHOOSH! As the sun sets above, millions and millions of tiny glowing lanternfish, jellies, and shrimp swim up from the dark Twilight Zone together toward the surface!",
+      "s": 353.565,
+      "e": 365.09,
+      "words": [
+        {
+          "word": "WHOOSH!",
+          "spoken": "WHOOSH!",
+          "s": 353.565,
+          "e": 354.077
+        },
+        {
+          "word": "As",
+          "spoken": "As",
+          "s": 354.077,
+          "e": 354.248
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 354.248,
+          "e": 354.504
+        },
+        {
+          "word": "sun",
+          "spoken": "sun",
+          "s": 354.504,
+          "e": 354.76
+        },
+        {
+          "word": "sets",
+          "spoken": "sets",
+          "s": 354.76,
+          "e": 355.102
+        },
+        {
+          "word": "above,",
+          "spoken": "above,",
+          "s": 355.102,
+          "e": 355.529
+        },
+        {
+          "word": "millions",
+          "spoken": "millions",
+          "s": 355.529,
+          "e": 356.211
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 356.211,
+          "e": 356.468
+        },
+        {
+          "word": "millions",
+          "spoken": "millions",
+          "s": 356.468,
+          "e": 357.151
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 357.151,
+          "e": 357.321
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 357.321,
+          "e": 357.663
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 357.663,
+          "e": 358.26
+        },
+        {
+          "word": "lanternfish,",
+          "spoken": "lanternfish,",
+          "s": 358.26,
+          "e": 359.199
+        },
+        {
+          "word": "jellies,",
+          "spoken": "jellies,",
+          "s": 359.199,
+          "e": 359.797
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 359.797,
+          "e": 360.053
+        },
+        {
+          "word": "shrimp",
+          "spoken": "shrimp",
+          "s": 360.053,
+          "e": 360.565
+        },
+        {
+          "word": "swim",
+          "spoken": "swim",
+          "s": 360.565,
+          "e": 360.907
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 360.907,
+          "e": 361.078
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 361.078,
+          "e": 361.419
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 361.419,
+          "e": 361.675
+        },
+        {
+          "word": "dark",
+          "spoken": "dark",
+          "s": 361.675,
+          "e": 362.017
+        },
+        {
+          "word": "Twilight",
+          "spoken": "Twilight",
+          "s": 362.017,
+          "e": 362.7
+        },
+        {
+          "word": "Zone",
+          "spoken": "Zone",
+          "s": 362.7,
+          "e": 363.041
+        },
+        {
+          "word": "together",
+          "spoken": "together",
+          "s": 363.041,
+          "e": 363.724
+        },
+        {
+          "word": "toward",
+          "spoken": "toward",
+          "s": 363.724,
+          "e": 364.236
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 364.236,
+          "e": 364.492
+        },
+        {
+          "word": "surface!",
+          "spoken": "surface!",
+          "s": 364.492,
+          "e": 365.09
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "text": "They rise up together like a giant underwater firework parade to munch on tasty plankton snacks under the stars, then swim back down before sunrise!",
+      "spoken": "They rise up together like a giant underwater firework parade to munch on tasty plankton snacks under the stars, then swim back down before sunrise!",
+      "s": 365.27,
+      "e": 375.92,
+      "words": [
+        {
+          "word": "They",
+          "spoken": "They",
+          "s": 365.27,
+          "e": 365.616
+        },
+        {
+          "word": "rise",
+          "spoken": "rise",
+          "s": 365.616,
+          "e": 365.963
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 365.963,
+          "e": 366.136
+        },
+        {
+          "word": "together",
+          "spoken": "together",
+          "s": 366.136,
+          "e": 366.829
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 366.829,
+          "e": 367.175
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 367.175,
+          "e": 367.348
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 367.348,
+          "e": 367.781
+        },
+        {
+          "word": "underwater",
+          "spoken": "underwater",
+          "s": 367.781,
+          "e": 368.647
+        },
+        {
+          "word": "firework",
+          "spoken": "firework",
+          "s": 368.647,
+          "e": 369.34
+        },
+        {
+          "word": "parade",
+          "spoken": "parade",
+          "s": 369.34,
+          "e": 369.859
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 369.859,
+          "e": 370.032
+        },
+        {
+          "word": "munch",
+          "spoken": "munch",
+          "s": 370.032,
+          "e": 370.465
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 370.465,
+          "e": 370.638
+        },
+        {
+          "word": "tasty",
+          "spoken": "tasty",
+          "s": 370.638,
+          "e": 371.071
+        },
+        {
+          "word": "plankton",
+          "spoken": "plankton",
+          "s": 371.071,
+          "e": 371.764
+        },
+        {
+          "word": "snacks",
+          "spoken": "snacks",
+          "s": 371.764,
+          "e": 372.283
+        },
+        {
+          "word": "under",
+          "spoken": "under",
+          "s": 372.283,
+          "e": 372.716
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 372.716,
+          "e": 372.976
+        },
+        {
+          "word": "stars,",
+          "spoken": "stars,",
+          "s": 372.976,
+          "e": 373.409
+        },
+        {
+          "word": "then",
+          "spoken": "then",
+          "s": 373.409,
+          "e": 373.755
+        },
+        {
+          "word": "swim",
+          "spoken": "swim",
+          "s": 373.755,
+          "e": 374.102
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 374.102,
+          "e": 374.448
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 374.448,
+          "e": 374.794
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 374.794,
+          "e": 375.314
+        },
+        {
+          "word": "sunrise!",
+          "spoken": "sunrise!",
+          "s": 375.314,
+          "e": 375.92
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "text": "Every single night, our planet puts on this sparkling ocean parade, and our yellow submarine just got front-row seats to watch the glowing creatures dance!",
+      "spoken": "Every single night, our planet puts on this sparkling ocean parade, and our yellow submarine just got front-row seats to watch the glowing creatures dance!",
+      "s": 376.1,
+      "e": 385.975,
+      "words": [
+        {
+          "word": "Every",
+          "spoken": "Every",
+          "s": 376.1,
+          "e": 376.489
+        },
+        {
+          "word": "single",
+          "spoken": "single",
+          "s": 376.489,
+          "e": 376.955
+        },
+        {
+          "word": "night,",
+          "spoken": "night,",
+          "s": 376.955,
+          "e": 377.344
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 377.344,
+          "e": 377.577
+        },
+        {
+          "word": "planet",
+          "spoken": "planet",
+          "s": 377.577,
+          "e": 378.044
+        },
+        {
+          "word": "puts",
+          "spoken": "puts",
+          "s": 378.044,
+          "e": 378.355
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 378.355,
+          "e": 378.51
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 378.51,
+          "e": 378.821
+        },
+        {
+          "word": "sparkling",
+          "spoken": "sparkling",
+          "s": 378.821,
+          "e": 379.521
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 379.521,
+          "e": 379.91
+        },
+        {
+          "word": "parade,",
+          "spoken": "parade,",
+          "s": 379.91,
+          "e": 380.377
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 380.377,
+          "e": 380.61
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 380.61,
+          "e": 380.843
+        },
+        {
+          "word": "yellow",
+          "spoken": "yellow",
+          "s": 380.843,
+          "e": 381.31
+        },
+        {
+          "word": "submarine",
+          "spoken": "submarine",
+          "s": 381.31,
+          "e": 382.009
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 382.009,
+          "e": 382.32
+        },
+        {
+          "word": "got",
+          "spoken": "got",
+          "s": 382.32,
+          "e": 382.554
+        },
+        {
+          "word": "front-row",
+          "spoken": "front-row",
+          "s": 382.554,
+          "e": 383.176
+        },
+        {
+          "word": "seats",
+          "spoken": "seats",
+          "s": 383.176,
+          "e": 383.565
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 383.565,
+          "e": 383.72
+        },
+        {
+          "word": "watch",
+          "spoken": "watch",
+          "s": 383.72,
+          "e": 384.109
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 384.109,
+          "e": 384.342
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 384.342,
+          "e": 384.886
+        },
+        {
+          "word": "creatures",
+          "spoken": "creatures",
+          "s": 384.886,
+          "e": 385.586
+        },
+        {
+          "word": "dance!",
+          "spoken": "dance!",
+          "s": 385.586,
+          "e": 385.975
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "text": "Ding-ding-ding! It is time for superpower number five—YOUR super brain! Let us play Sprouty's [Three|3]-Question Ocean Superpower Quiz right here inside our cozy submarine!",
+      "spoken": "Ding-ding-ding! It is time for superpower number five—YOUR super brain! Let us play Sprouty's Three-Question Ocean Superpower Quiz right here inside our cozy submarine!",
+      "s": 386.155,
+      "e": 398.28,
+      "words": [
+        {
+          "word": "Ding-ding-ding!",
+          "spoken": "Ding-ding-ding!",
+          "s": 386.155,
+          "e": 387.217
+        },
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 387.217,
+          "e": 387.394
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 387.394,
+          "e": 387.571
+        },
+        {
+          "word": "time",
+          "spoken": "time",
+          "s": 387.571,
+          "e": 387.925
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 387.925,
+          "e": 388.191
+        },
+        {
+          "word": "superpower",
+          "spoken": "superpower",
+          "s": 388.191,
+          "e": 389.076
+        },
+        {
+          "word": "number",
+          "spoken": "number",
+          "s": 389.076,
+          "e": 389.607
+        },
+        {
+          "word": "five—YOUR",
+          "spoken": "five—YOUR",
+          "s": 389.607,
+          "e": 390.315
+        },
+        {
+          "word": "super",
+          "spoken": "super",
+          "s": 390.315,
+          "e": 390.757
+        },
+        {
+          "word": "brain!",
+          "spoken": "brain!",
+          "s": 390.757,
+          "e": 391.2
+        },
+        {
+          "word": "Let",
+          "spoken": "Let",
+          "s": 391.2,
+          "e": 391.465
+        },
+        {
+          "word": "us",
+          "spoken": "us",
+          "s": 391.465,
+          "e": 391.642
+        },
+        {
+          "word": "play",
+          "spoken": "play",
+          "s": 391.642,
+          "e": 391.996
+        },
+        {
+          "word": "Sprouty's",
+          "spoken": "Sprouty's",
+          "s": 391.996,
+          "e": 392.704
+        },
+        {
+          "word": "3",
+          "spoken": "Three",
+          "s": 392.704,
+          "e": 393.147
+        },
+        {
+          "word": "-Question",
+          "spoken": "-Question",
+          "s": 393.147,
+          "e": 393.855
+        },
+        {
+          "word": "Ocean",
+          "spoken": "Ocean",
+          "s": 393.855,
+          "e": 394.297
+        },
+        {
+          "word": "Superpower",
+          "spoken": "Superpower",
+          "s": 394.297,
+          "e": 395.182
+        },
+        {
+          "word": "Quiz",
+          "spoken": "Quiz",
+          "s": 395.182,
+          "e": 395.536
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 395.536,
+          "e": 395.979
+        },
+        {
+          "word": "here",
+          "spoken": "here",
+          "s": 395.979,
+          "e": 396.333
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 396.333,
+          "e": 396.864
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 396.864,
+          "e": 397.129
+        },
+        {
+          "word": "cozy",
+          "spoken": "cozy",
+          "s": 397.129,
+          "e": 397.483
+        },
+        {
+          "word": "submarine!",
+          "spoken": "submarine!",
+          "s": 397.483,
+          "e": 398.28
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "text": "Question number one! Which giant ocean animal has a tongue all by itself that weighs as much as a whole elephant? Count to three with me!",
+      "spoken": "Question number one! Which giant ocean animal has a tongue all by itself that weighs as much as a whole elephant? Count to three with me!",
+      "s": 398.46,
+      "e": 407.785,
+      "words": [
+        {
+          "word": "Question",
+          "spoken": "Question",
+          "s": 398.46,
+          "e": 399.132
+        },
+        {
+          "word": "number",
+          "spoken": "number",
+          "s": 399.132,
+          "e": 399.636
+        },
+        {
+          "word": "one!",
+          "spoken": "one!",
+          "s": 399.636,
+          "e": 399.888
+        },
+        {
+          "word": "Which",
+          "spoken": "Which",
+          "s": 399.888,
+          "e": 400.308
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 400.308,
+          "e": 400.728
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 400.728,
+          "e": 401.148
+        },
+        {
+          "word": "animal",
+          "spoken": "animal",
+          "s": 401.148,
+          "e": 401.652
+        },
+        {
+          "word": "has",
+          "spoken": "has",
+          "s": 401.652,
+          "e": 401.904
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 401.904,
+          "e": 402.072
+        },
+        {
+          "word": "tongue",
+          "spoken": "tongue",
+          "s": 402.072,
+          "e": 402.576
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 402.576,
+          "e": 402.828
+        },
+        {
+          "word": "by",
+          "spoken": "by",
+          "s": 402.828,
+          "e": 402.996
+        },
+        {
+          "word": "itself",
+          "spoken": "itself",
+          "s": 402.996,
+          "e": 403.501
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 403.501,
+          "e": 403.837
+        },
+        {
+          "word": "weighs",
+          "spoken": "weighs",
+          "s": 403.837,
+          "e": 404.341
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 404.341,
+          "e": 404.509
+        },
+        {
+          "word": "much",
+          "spoken": "much",
+          "s": 404.509,
+          "e": 404.845
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 404.845,
+          "e": 405.013
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 405.013,
+          "e": 405.181
+        },
+        {
+          "word": "whole",
+          "spoken": "whole",
+          "s": 405.181,
+          "e": 405.601
+        },
+        {
+          "word": "elephant?",
+          "spoken": "elephant?",
+          "s": 405.601,
+          "e": 406.273
+        },
+        {
+          "word": "Count",
+          "spoken": "Count",
+          "s": 406.273,
+          "e": 406.693
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 406.693,
+          "e": 406.861
+        },
+        {
+          "word": "three",
+          "spoken": "three",
+          "s": 406.861,
+          "e": 407.281
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 407.281,
+          "e": 407.617
+        },
+        {
+          "word": "me!",
+          "spoken": "me!",
+          "s": 407.617,
+          "e": 407.785
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "text": "Ready? One... two... three! Shout your answer out loud! YES, the blue whale! Give yourself a big whale-tail high-five for remembering that gigantic ocean fact!",
+      "spoken": "Ready? One... two... three! Shout your answer out loud! YES, the blue whale! Give yourself a big whale-tail high-five for remembering that gigantic ocean fact!",
+      "s": 407.965,
+      "e": 419.415,
+      "words": [
+        {
+          "word": "Ready?",
+          "spoken": "Ready?",
+          "s": 407.965,
+          "e": 408.434
+        },
+        {
+          "word": "One...",
+          "spoken": "One...",
+          "s": 408.434,
+          "e": 408.716
+        },
+        {
+          "word": "two...",
+          "spoken": "two...",
+          "s": 408.716,
+          "e": 408.997
+        },
+        {
+          "word": "three!",
+          "spoken": "three!",
+          "s": 408.997,
+          "e": 409.467
+        },
+        {
+          "word": "Shout",
+          "spoken": "Shout",
+          "s": 409.467,
+          "e": 409.936
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 409.936,
+          "e": 410.311
+        },
+        {
+          "word": "answer",
+          "spoken": "answer",
+          "s": 410.311,
+          "e": 410.874
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 410.874,
+          "e": 411.156
+        },
+        {
+          "word": "loud!",
+          "spoken": "loud!",
+          "s": 411.156,
+          "e": 411.531
+        },
+        {
+          "word": "YES,",
+          "spoken": "YES,",
+          "s": 411.531,
+          "e": 411.813
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 411.813,
+          "e": 412.095
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 412.095,
+          "e": 412.47
+        },
+        {
+          "word": "whale!",
+          "spoken": "whale!",
+          "s": 412.47,
+          "e": 412.939
+        },
+        {
+          "word": "Give",
+          "spoken": "Give",
+          "s": 412.939,
+          "e": 413.315
+        },
+        {
+          "word": "yourself",
+          "spoken": "yourself",
+          "s": 413.315,
+          "e": 414.065
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 414.065,
+          "e": 414.253
+        },
+        {
+          "word": "big",
+          "spoken": "big",
+          "s": 414.253,
+          "e": 414.535
+        },
+        {
+          "word": "whale-tail",
+          "spoken": "whale-tail",
+          "s": 414.535,
+          "e": 415.379
+        },
+        {
+          "word": "high-five",
+          "spoken": "high-five",
+          "s": 415.379,
+          "e": 416.13
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 416.13,
+          "e": 416.412
+        },
+        {
+          "word": "remembering",
+          "spoken": "remembering",
+          "s": 416.412,
+          "e": 417.444
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 417.444,
+          "e": 417.82
+        },
+        {
+          "word": "gigantic",
+          "spoken": "gigantic",
+          "s": 417.82,
+          "e": 418.57
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 418.57,
+          "e": 419.04
+        },
+        {
+          "word": "fact!",
+          "spoken": "fact!",
+          "s": 419.04,
+          "e": 419.415
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "text": "Now for question number two! Our sneaky coral-reef friend can change its skin color in less than one second, and it has how many hearts inside?",
+      "spoken": "Now for question number two! Our sneaky coral-reef friend can change its skin color in less than one second, and it has how many hearts inside?",
+      "s": 419.595,
+      "e": 428.97,
+      "words": [
+        {
+          "word": "Now",
+          "spoken": "Now",
+          "s": 419.595,
+          "e": 419.842
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 419.842,
+          "e": 420.088
+        },
+        {
+          "word": "question",
+          "spoken": "question",
+          "s": 420.088,
+          "e": 420.746
+        },
+        {
+          "word": "number",
+          "spoken": "number",
+          "s": 420.746,
+          "e": 421.24
+        },
+        {
+          "word": "two!",
+          "spoken": "two!",
+          "s": 421.24,
+          "e": 421.486
+        },
+        {
+          "word": "Our",
+          "spoken": "Our",
+          "s": 421.486,
+          "e": 421.733
+        },
+        {
+          "word": "sneaky",
+          "spoken": "sneaky",
+          "s": 421.733,
+          "e": 422.227
+        },
+        {
+          "word": "coral-reef",
+          "spoken": "coral-reef",
+          "s": 422.227,
+          "e": 422.967
+        },
+        {
+          "word": "friend",
+          "spoken": "friend",
+          "s": 422.967,
+          "e": 423.46
+        },
+        {
+          "word": "can",
+          "spoken": "can",
+          "s": 423.46,
+          "e": 423.707
+        },
+        {
+          "word": "change",
+          "spoken": "change",
+          "s": 423.707,
+          "e": 424.2
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 424.2,
+          "e": 424.447
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 424.447,
+          "e": 424.776
+        },
+        {
+          "word": "color",
+          "spoken": "color",
+          "s": 424.776,
+          "e": 425.187
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 425.187,
+          "e": 425.352
+        },
+        {
+          "word": "less",
+          "spoken": "less",
+          "s": 425.352,
+          "e": 425.681
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 425.681,
+          "e": 426.009
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 426.009,
+          "e": 426.256
+        },
+        {
+          "word": "second,",
+          "spoken": "second,",
+          "s": 426.256,
+          "e": 426.75
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 426.75,
+          "e": 426.996
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 426.996,
+          "e": 427.161
+        },
+        {
+          "word": "has",
+          "spoken": "has",
+          "s": 427.161,
+          "e": 427.407
+        },
+        {
+          "word": "how",
+          "spoken": "how",
+          "s": 427.407,
+          "e": 427.654
+        },
+        {
+          "word": "many",
+          "spoken": "many",
+          "s": 427.654,
+          "e": 427.983
+        },
+        {
+          "word": "hearts",
+          "spoken": "hearts",
+          "s": 427.983,
+          "e": 428.477
+        },
+        {
+          "word": "inside?",
+          "spoken": "inside?",
+          "s": 428.477,
+          "e": 428.97
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "text": "Wait—can YOU guess? Hold up your fingers and count to three with me... one, two, three! Is it one heart, two hearts, or [three|3] hearts?",
+      "spoken": "Wait—can YOU guess? Hold up your fingers and count to three with me... one, two, three! Is it one heart, two hearts, or three hearts?",
+      "s": 429.15,
+      "e": 437.5,
+      "words": [
+        {
+          "word": "Wait—can",
+          "spoken": "Wait—can",
+          "s": 429.15,
+          "e": 429.746
+        },
+        {
+          "word": "YOU",
+          "spoken": "YOU",
+          "s": 429.746,
+          "e": 430.002
+        },
+        {
+          "word": "guess?",
+          "spoken": "guess?",
+          "s": 430.002,
+          "e": 430.428
+        },
+        {
+          "word": "Hold",
+          "spoken": "Hold",
+          "s": 430.428,
+          "e": 430.769
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 430.769,
+          "e": 430.939
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 430.939,
+          "e": 431.28
+        },
+        {
+          "word": "fingers",
+          "spoken": "fingers",
+          "s": 431.28,
+          "e": 431.877
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 431.877,
+          "e": 432.132
+        },
+        {
+          "word": "count",
+          "spoken": "count",
+          "s": 432.132,
+          "e": 432.558
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 432.558,
+          "e": 432.729
+        },
+        {
+          "word": "three",
+          "spoken": "three",
+          "s": 432.729,
+          "e": 433.155
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 433.155,
+          "e": 433.495
+        },
+        {
+          "word": "me...",
+          "spoken": "me...",
+          "s": 433.495,
+          "e": 433.666
+        },
+        {
+          "word": "one,",
+          "spoken": "one,",
+          "s": 433.666,
+          "e": 433.921
+        },
+        {
+          "word": "two,",
+          "spoken": "two,",
+          "s": 433.921,
+          "e": 434.177
+        },
+        {
+          "word": "three!",
+          "spoken": "three!",
+          "s": 434.177,
+          "e": 434.603
+        },
+        {
+          "word": "Is",
+          "spoken": "Is",
+          "s": 434.603,
+          "e": 434.773
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 434.773,
+          "e": 434.944
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 434.944,
+          "e": 435.199
+        },
+        {
+          "word": "heart,",
+          "spoken": "heart,",
+          "s": 435.199,
+          "e": 435.626
+        },
+        {
+          "word": "two",
+          "spoken": "two",
+          "s": 435.626,
+          "e": 435.881
+        },
+        {
+          "word": "hearts,",
+          "spoken": "hearts,",
+          "s": 435.881,
+          "e": 436.392
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 436.392,
+          "e": 436.563
+        },
+        {
+          "word": "3",
+          "spoken": "three",
+          "s": 436.563,
+          "e": 436.989
+        },
+        {
+          "word": "hearts?",
+          "spoken": "hearts?",
+          "s": 436.989,
+          "e": 437.5
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "text": "DING-DING! You got it—an octopus has [three|3] whole hearts and [eight|8] wiggly arms! Wiggle all your fingers high in the air like a happy dancing octopus!",
+      "spoken": "DING-DING! You got it—an octopus has three whole hearts and eight wiggly arms! Wiggle all your fingers high in the air like a happy dancing octopus!",
+      "s": 437.68,
+      "e": 447.955,
+      "words": [
+        {
+          "word": "DING-DING!",
+          "spoken": "DING-DING!",
+          "s": 437.68,
+          "e": 438.371
+        },
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 438.371,
+          "e": 438.63
+        },
+        {
+          "word": "got",
+          "spoken": "got",
+          "s": 438.63,
+          "e": 438.889
+        },
+        {
+          "word": "it—an",
+          "spoken": "it—an",
+          "s": 438.889,
+          "e": 439.234
+        },
+        {
+          "word": "octopus",
+          "spoken": "octopus",
+          "s": 439.234,
+          "e": 439.839
+        },
+        {
+          "word": "has",
+          "spoken": "has",
+          "s": 439.839,
+          "e": 440.098
+        },
+        {
+          "word": "3",
+          "spoken": "three",
+          "s": 440.098,
+          "e": 440.529
+        },
+        {
+          "word": "whole",
+          "spoken": "whole",
+          "s": 440.529,
+          "e": 440.961
+        },
+        {
+          "word": "hearts",
+          "spoken": "hearts",
+          "s": 440.961,
+          "e": 441.479
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 441.479,
+          "e": 441.738
+        },
+        {
+          "word": "8",
+          "spoken": "eight",
+          "s": 441.738,
+          "e": 442.17
+        },
+        {
+          "word": "wiggly",
+          "spoken": "wiggly",
+          "s": 442.17,
+          "e": 442.688
+        },
+        {
+          "word": "arms!",
+          "spoken": "arms!",
+          "s": 442.688,
+          "e": 443.033
+        },
+        {
+          "word": "Wiggle",
+          "spoken": "Wiggle",
+          "s": 443.033,
+          "e": 443.551
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 443.551,
+          "e": 443.81
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 443.81,
+          "e": 444.156
+        },
+        {
+          "word": "fingers",
+          "spoken": "fingers",
+          "s": 444.156,
+          "e": 444.76
+        },
+        {
+          "word": "high",
+          "spoken": "high",
+          "s": 444.76,
+          "e": 445.106
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 445.106,
+          "e": 445.278
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 445.278,
+          "e": 445.537
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 445.537,
+          "e": 445.796
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 445.796,
+          "e": 446.142
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 446.142,
+          "e": 446.314
+        },
+        {
+          "word": "happy",
+          "spoken": "happy",
+          "s": 446.314,
+          "e": 446.746
+        },
+        {
+          "word": "dancing",
+          "spoken": "dancing",
+          "s": 446.746,
+          "e": 447.351
+        },
+        {
+          "word": "octopus!",
+          "spoken": "octopus!",
+          "s": 447.351,
+          "e": 447.955
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "text": "Here comes our final mystery question! Which cozy furry ocean swimmer wraps up in a golden kelp blanket and hides a flat rock in its pocket?",
+      "spoken": "Here comes our final mystery question! Which cozy furry ocean swimmer wraps up in a golden kelp blanket and hides a flat rock in its pocket?",
+      "s": 448.135,
+      "e": 457.96,
+      "words": [
+        {
+          "word": "Here",
+          "spoken": "Here",
+          "s": 448.135,
+          "e": 448.477
+        },
+        {
+          "word": "comes",
+          "spoken": "comes",
+          "s": 448.477,
+          "e": 448.904
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 448.904,
+          "e": 449.16
+        },
+        {
+          "word": "final",
+          "spoken": "final",
+          "s": 449.16,
+          "e": 449.587
+        },
+        {
+          "word": "mystery",
+          "spoken": "mystery",
+          "s": 449.587,
+          "e": 450.185
+        },
+        {
+          "word": "question!",
+          "spoken": "question!",
+          "s": 450.185,
+          "e": 450.869
+        },
+        {
+          "word": "Which",
+          "spoken": "Which",
+          "s": 450.869,
+          "e": 451.296
+        },
+        {
+          "word": "cozy",
+          "spoken": "cozy",
+          "s": 451.296,
+          "e": 451.638
+        },
+        {
+          "word": "furry",
+          "spoken": "furry",
+          "s": 451.638,
+          "e": 452.065
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 452.065,
+          "e": 452.492
+        },
+        {
+          "word": "swimmer",
+          "spoken": "swimmer",
+          "s": 452.492,
+          "e": 453.09
+        },
+        {
+          "word": "wraps",
+          "spoken": "wraps",
+          "s": 453.09,
+          "e": 453.517
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 453.517,
+          "e": 453.688
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 453.688,
+          "e": 453.859
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 453.859,
+          "e": 454.03
+        },
+        {
+          "word": "golden",
+          "spoken": "golden",
+          "s": 454.03,
+          "e": 454.543
+        },
+        {
+          "word": "kelp",
+          "spoken": "kelp",
+          "s": 454.543,
+          "e": 454.884
+        },
+        {
+          "word": "blanket",
+          "spoken": "blanket",
+          "s": 454.884,
+          "e": 455.482
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 455.482,
+          "e": 455.739
+        },
+        {
+          "word": "hides",
+          "spoken": "hides",
+          "s": 455.739,
+          "e": 456.166
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 456.166,
+          "e": 456.337
+        },
+        {
+          "word": "flat",
+          "spoken": "flat",
+          "s": 456.337,
+          "e": 456.678
+        },
+        {
+          "word": "rock",
+          "spoken": "rock",
+          "s": 456.678,
+          "e": 457.02
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 457.02,
+          "e": 457.191
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 457.191,
+          "e": 457.447
+        },
+        {
+          "word": "pocket?",
+          "spoken": "pocket?",
+          "s": 457.447,
+          "e": 457.96
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "text": "Think fast and count to three with Sprouty... one, two, three! It is the sea otter! Tap your hands gently together like TAP-TAP-CRACK on a shell!",
+      "spoken": "Think fast and count to three with Sprouty... one, two, three! It is the sea otter! Tap your hands gently together like TAP-TAP-CRACK on a shell!",
+      "s": 458.14,
+      "e": 468.515,
+      "words": [
+        {
+          "word": "Think",
+          "spoken": "Think",
+          "s": 458.14,
+          "e": 458.607
+        },
+        {
+          "word": "fast",
+          "spoken": "fast",
+          "s": 458.607,
+          "e": 458.981
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 458.981,
+          "e": 459.262
+        },
+        {
+          "word": "count",
+          "spoken": "count",
+          "s": 459.262,
+          "e": 459.729
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 459.729,
+          "e": 459.916
+        },
+        {
+          "word": "three",
+          "spoken": "three",
+          "s": 459.916,
+          "e": 460.383
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 460.383,
+          "e": 460.757
+        },
+        {
+          "word": "Sprouty...",
+          "spoken": "Sprouty...",
+          "s": 460.757,
+          "e": 461.411
+        },
+        {
+          "word": "one,",
+          "spoken": "one,",
+          "s": 461.411,
+          "e": 461.692
+        },
+        {
+          "word": "two,",
+          "spoken": "two,",
+          "s": 461.692,
+          "e": 461.972
+        },
+        {
+          "word": "three!",
+          "spoken": "three!",
+          "s": 461.972,
+          "e": 462.44
+        },
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 462.44,
+          "e": 462.626
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 462.626,
+          "e": 462.813
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 462.813,
+          "e": 463.094
+        },
+        {
+          "word": "sea",
+          "spoken": "sea",
+          "s": 463.094,
+          "e": 463.374
+        },
+        {
+          "word": "otter!",
+          "spoken": "otter!",
+          "s": 463.374,
+          "e": 463.842
+        },
+        {
+          "word": "Tap",
+          "spoken": "Tap",
+          "s": 463.842,
+          "e": 464.122
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 464.122,
+          "e": 464.496
+        },
+        {
+          "word": "hands",
+          "spoken": "hands",
+          "s": 464.496,
+          "e": 464.963
+        },
+        {
+          "word": "gently",
+          "spoken": "gently",
+          "s": 464.963,
+          "e": 465.524
+        },
+        {
+          "word": "together",
+          "spoken": "together",
+          "s": 465.524,
+          "e": 466.272
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 466.272,
+          "e": 466.646
+        },
+        {
+          "word": "TAP-TAP-CRACK",
+          "spoken": "TAP-TAP-CRACK",
+          "s": 466.646,
+          "e": 467.674
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 467.674,
+          "e": 467.861
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 467.861,
+          "e": 468.048
+        },
+        {
+          "word": "shell!",
+          "spoken": "shell!",
+          "s": 468.048,
+          "e": 468.515
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "text": "And bonus cheer if you remembered our glowing Twilight Zone twist: every night, millions of tiny glowing sea creatures swim upward in the biggest migration on Earth!",
+      "spoken": "And bonus cheer if you remembered our glowing Twilight Zone twist: every night, millions of tiny glowing sea creatures swim upward in the biggest migration on Earth!",
+      "s": 468.695,
+      "e": 480.145,
+      "words": [
+        {
+          "word": "And",
+          "spoken": "And",
+          "s": 468.695,
+          "e": 468.948
+        },
+        {
+          "word": "bonus",
+          "spoken": "bonus",
+          "s": 468.948,
+          "e": 469.369
+        },
+        {
+          "word": "cheer",
+          "spoken": "cheer",
+          "s": 469.369,
+          "e": 469.789
+        },
+        {
+          "word": "if",
+          "spoken": "if",
+          "s": 469.789,
+          "e": 469.958
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 469.958,
+          "e": 470.21
+        },
+        {
+          "word": "remembered",
+          "spoken": "remembered",
+          "s": 470.21,
+          "e": 471.052
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 471.052,
+          "e": 471.305
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 471.305,
+          "e": 471.894
+        },
+        {
+          "word": "Twilight",
+          "spoken": "Twilight",
+          "s": 471.894,
+          "e": 472.568
+        },
+        {
+          "word": "Zone",
+          "spoken": "Zone",
+          "s": 472.568,
+          "e": 472.905
+        },
+        {
+          "word": "twist:",
+          "spoken": "twist:",
+          "s": 472.905,
+          "e": 473.326
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 473.326,
+          "e": 473.746
+        },
+        {
+          "word": "night,",
+          "spoken": "night,",
+          "s": 473.746,
+          "e": 474.167
+        },
+        {
+          "word": "millions",
+          "spoken": "millions",
+          "s": 474.167,
+          "e": 474.841
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 474.841,
+          "e": 475.009
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 475.009,
+          "e": 475.346
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 475.346,
+          "e": 475.935
+        },
+        {
+          "word": "sea",
+          "spoken": "sea",
+          "s": 475.935,
+          "e": 476.188
+        },
+        {
+          "word": "creatures",
+          "spoken": "creatures",
+          "s": 476.188,
+          "e": 476.946
+        },
+        {
+          "word": "swim",
+          "spoken": "swim",
+          "s": 476.946,
+          "e": 477.283
+        },
+        {
+          "word": "upward",
+          "spoken": "upward",
+          "s": 477.283,
+          "e": 477.788
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 477.788,
+          "e": 477.956
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 477.956,
+          "e": 478.209
+        },
+        {
+          "word": "biggest",
+          "spoken": "biggest",
+          "s": 478.209,
+          "e": 478.798
+        },
+        {
+          "word": "migration",
+          "spoken": "migration",
+          "s": 478.798,
+          "e": 479.556
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 479.556,
+          "e": 479.724
+        },
+        {
+          "word": "Earth!",
+          "spoken": "Earth!",
+          "s": 479.724,
+          "e": 480.145
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "text": "Bloop-bloop, hooray! Our submarine's golden sparkle meter just hit [one hundred|100] percent! You solved every single ocean mystery today like a true deep-sea scientist!",
+      "spoken": "Bloop-bloop, hooray! Our submarine's golden sparkle meter just hit one hundred percent! You solved every single ocean mystery today like a true deep-sea scientist!",
+      "s": 480.325,
+      "e": 491.9,
+      "words": [
+        {
+          "word": "Bloop-bloop,",
+          "spoken": "Bloop-bloop,",
+          "s": 480.325,
+          "e": 481.189
+        },
+        {
+          "word": "hooray!",
+          "spoken": "hooray!",
+          "s": 481.189,
+          "e": 481.707
+        },
+        {
+          "word": "Our",
+          "spoken": "Our",
+          "s": 481.707,
+          "e": 481.966
+        },
+        {
+          "word": "submarine's",
+          "spoken": "submarine's",
+          "s": 481.966,
+          "e": 482.83
+        },
+        {
+          "word": "golden",
+          "spoken": "golden",
+          "s": 482.83,
+          "e": 483.348
+        },
+        {
+          "word": "sparkle",
+          "spoken": "sparkle",
+          "s": 483.348,
+          "e": 483.953
+        },
+        {
+          "word": "meter",
+          "spoken": "meter",
+          "s": 483.953,
+          "e": 484.385
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 484.385,
+          "e": 484.73
+        },
+        {
+          "word": "hit",
+          "spoken": "hit",
+          "s": 484.73,
+          "e": 484.99
+        },
+        {
+          "word": "100",
+          "spoken": "one hundred",
+          "s": 484.99,
+          "e": 485.853
+        },
+        {
+          "word": "percent!",
+          "spoken": "percent!",
+          "s": 485.853,
+          "e": 486.458
+        },
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 486.458,
+          "e": 486.717
+        },
+        {
+          "word": "solved",
+          "spoken": "solved",
+          "s": 486.717,
+          "e": 487.235
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 487.235,
+          "e": 487.667
+        },
+        {
+          "word": "single",
+          "spoken": "single",
+          "s": 487.667,
+          "e": 488.186
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 488.186,
+          "e": 488.618
+        },
+        {
+          "word": "mystery",
+          "spoken": "mystery",
+          "s": 488.618,
+          "e": 489.222
+        },
+        {
+          "word": "today",
+          "spoken": "today",
+          "s": 489.222,
+          "e": 489.654
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 489.654,
+          "e": 490
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 490,
+          "e": 490.172
+        },
+        {
+          "word": "true",
+          "spoken": "true",
+          "s": 490.172,
+          "e": 490.518
+        },
+        {
+          "word": "deep-sea",
+          "spoken": "deep-sea",
+          "s": 490.518,
+          "e": 491.123
+        },
+        {
+          "word": "scientist!",
+          "spoken": "scientist!",
+          "s": 491.123,
+          "e": 491.9
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "text": "Now let us steer our bubble submarine gently back up through the warm sunlit waves and pop right out onto the sparkling blue ocean surface—POP-WHOOSH!",
+      "spoken": "Now let us steer our bubble submarine gently back up through the warm sunlit waves and pop right out onto the sparkling blue ocean surface—POP-WHOOSH!",
+      "s": 492.08,
+      "e": 502.105,
+      "words": [
+        {
+          "word": "Now",
+          "spoken": "Now",
+          "s": 492.08,
+          "e": 492.325
+        },
+        {
+          "word": "let",
+          "spoken": "let",
+          "s": 492.325,
+          "e": 492.569
+        },
+        {
+          "word": "us",
+          "spoken": "us",
+          "s": 492.569,
+          "e": 492.732
+        },
+        {
+          "word": "steer",
+          "spoken": "steer",
+          "s": 492.732,
+          "e": 493.14
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 493.14,
+          "e": 493.384
+        },
+        {
+          "word": "bubble",
+          "spoken": "bubble",
+          "s": 493.384,
+          "e": 493.873
+        },
+        {
+          "word": "submarine",
+          "spoken": "submarine",
+          "s": 493.873,
+          "e": 494.607
+        },
+        {
+          "word": "gently",
+          "spoken": "gently",
+          "s": 494.607,
+          "e": 495.096
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 495.096,
+          "e": 495.422
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 495.422,
+          "e": 495.585
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 495.585,
+          "e": 496.155
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 496.155,
+          "e": 496.4
+        },
+        {
+          "word": "warm",
+          "spoken": "warm",
+          "s": 496.4,
+          "e": 496.726
+        },
+        {
+          "word": "sunlit",
+          "spoken": "sunlit",
+          "s": 496.726,
+          "e": 497.215
+        },
+        {
+          "word": "waves",
+          "spoken": "waves",
+          "s": 497.215,
+          "e": 497.622
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 497.622,
+          "e": 497.867
+        },
+        {
+          "word": "pop",
+          "spoken": "pop",
+          "s": 497.867,
+          "e": 498.111
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 498.111,
+          "e": 498.519
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 498.519,
+          "e": 498.763
+        },
+        {
+          "word": "onto",
+          "spoken": "onto",
+          "s": 498.763,
+          "e": 499.089
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 499.089,
+          "e": 499.334
+        },
+        {
+          "word": "sparkling",
+          "spoken": "sparkling",
+          "s": 499.334,
+          "e": 500.067
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 500.067,
+          "e": 500.393
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 500.393,
+          "e": 500.801
+        },
+        {
+          "word": "surface—POP-WHOOSH!",
+          "spoken": "surface—POP-WHOOSH!",
+          "s": 500.801,
+          "e": 502.105
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "text": "Whether an animal is as huge as a blue whale or as tiny as a glowing lanternfish, every single creature helps keep our big blue ocean healthy and bright.",
+      "spoken": "Whether an animal is as huge as a blue whale or as tiny as a glowing lanternfish, every single creature helps keep our big blue ocean healthy and bright.",
+      "s": 502.285,
+      "e": 512.885,
+      "words": [
+        {
+          "word": "Whether",
+          "spoken": "Whether",
+          "s": 502.285,
+          "e": 502.879
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 502.879,
+          "e": 503.048
+        },
+        {
+          "word": "animal",
+          "spoken": "animal",
+          "s": 503.048,
+          "e": 503.557
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 503.557,
+          "e": 503.727
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 503.727,
+          "e": 503.896
+        },
+        {
+          "word": "huge",
+          "spoken": "huge",
+          "s": 503.896,
+          "e": 504.235
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 504.235,
+          "e": 504.405
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 504.405,
+          "e": 504.575
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 504.575,
+          "e": 504.914
+        },
+        {
+          "word": "whale",
+          "spoken": "whale",
+          "s": 504.914,
+          "e": 505.338
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 505.338,
+          "e": 505.507
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 505.507,
+          "e": 505.677
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 505.677,
+          "e": 506.016
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 506.016,
+          "e": 506.186
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 506.186,
+          "e": 506.355
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 506.355,
+          "e": 506.949
+        },
+        {
+          "word": "lanternfish,",
+          "spoken": "lanternfish,",
+          "s": 506.949,
+          "e": 507.882
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 507.882,
+          "e": 508.306
+        },
+        {
+          "word": "single",
+          "spoken": "single",
+          "s": 508.306,
+          "e": 508.815
+        },
+        {
+          "word": "creature",
+          "spoken": "creature",
+          "s": 508.815,
+          "e": 509.493
+        },
+        {
+          "word": "helps",
+          "spoken": "helps",
+          "s": 509.493,
+          "e": 509.917
+        },
+        {
+          "word": "keep",
+          "spoken": "keep",
+          "s": 509.917,
+          "e": 510.256
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 510.256,
+          "e": 510.511
+        },
+        {
+          "word": "big",
+          "spoken": "big",
+          "s": 510.511,
+          "e": 510.765
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 510.765,
+          "e": 511.104
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 511.104,
+          "e": 511.528
+        },
+        {
+          "word": "healthy",
+          "spoken": "healthy",
+          "s": 511.528,
+          "e": 512.122
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 512.122,
+          "e": 512.376
+        },
+        {
+          "word": "bright.",
+          "spoken": "bright.",
+          "s": 512.376,
+          "e": 512.885
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "text": "Great exploring today, little scientist! When we keep beaches clean and care for our planet, we help whales, octopuses, otters, and glowing fish stay safe and happy.",
+      "spoken": "Great exploring today, little scientist! When we keep beaches clean and care for our planet, we help whales, octopuses, otters, and glowing fish stay safe and happy.",
+      "s": 512.965,
+      "e": 524.44,
+      "words": [
+        {
+          "word": "Great",
+          "spoken": "Great",
+          "s": 512.965,
+          "e": 513.4
+        },
+        {
+          "word": "exploring",
+          "spoken": "exploring",
+          "s": 513.4,
+          "e": 514.182
+        },
+        {
+          "word": "today,",
+          "spoken": "today,",
+          "s": 514.182,
+          "e": 514.617
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 514.617,
+          "e": 515.138
+        },
+        {
+          "word": "scientist!",
+          "spoken": "scientist!",
+          "s": 515.138,
+          "e": 515.921
+        },
+        {
+          "word": "When",
+          "spoken": "When",
+          "s": 515.921,
+          "e": 516.268
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 516.268,
+          "e": 516.442
+        },
+        {
+          "word": "keep",
+          "spoken": "keep",
+          "s": 516.442,
+          "e": 516.79
+        },
+        {
+          "word": "beaches",
+          "spoken": "beaches",
+          "s": 516.79,
+          "e": 517.399
+        },
+        {
+          "word": "clean",
+          "spoken": "clean",
+          "s": 517.399,
+          "e": 517.833
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 517.833,
+          "e": 518.094
+        },
+        {
+          "word": "care",
+          "spoken": "care",
+          "s": 518.094,
+          "e": 518.442
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 518.442,
+          "e": 518.703
+        },
+        {
+          "word": "our",
+          "spoken": "our",
+          "s": 518.703,
+          "e": 518.963
+        },
+        {
+          "word": "planet,",
+          "spoken": "planet,",
+          "s": 518.963,
+          "e": 519.485
+        },
+        {
+          "word": "we",
+          "spoken": "we",
+          "s": 519.485,
+          "e": 519.659
+        },
+        {
+          "word": "help",
+          "spoken": "help",
+          "s": 519.659,
+          "e": 520.006
+        },
+        {
+          "word": "whales,",
+          "spoken": "whales,",
+          "s": 520.006,
+          "e": 520.528
+        },
+        {
+          "word": "octopuses,",
+          "spoken": "octopuses,",
+          "s": 520.528,
+          "e": 521.31
+        },
+        {
+          "word": "otters,",
+          "spoken": "otters,",
+          "s": 521.31,
+          "e": 521.832
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 521.832,
+          "e": 522.093
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 522.093,
+          "e": 522.701
+        },
+        {
+          "word": "fish",
+          "spoken": "fish",
+          "s": 522.701,
+          "e": 523.049
+        },
+        {
+          "word": "stay",
+          "spoken": "stay",
+          "s": 523.049,
+          "e": 523.397
+        },
+        {
+          "word": "safe",
+          "spoken": "safe",
+          "s": 523.397,
+          "e": 523.745
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 523.745,
+          "e": 524.005
+        },
+        {
+          "word": "happy.",
+          "spoken": "happy.",
+          "s": 524.005,
+          "e": 524.44
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "text": "Up next, Sprouty is trading diving goggles for a tall chef hat in Sprouty's Kitchen Science Lab—click or stay tuned to see what fizzy rainbow erupts next!",
+      "spoken": "Up next, Sprouty is trading diving goggles for a tall chef hat in Sprouty's Kitchen Science Lab—click or stay tuned to see what fizzy rainbow erupts next!",
+      "s": 524.52,
+      "e": 535.12,
+      "words": [
+        {
+          "word": "Up",
+          "spoken": "Up",
+          "s": 524.52,
+          "e": 524.69
+        },
+        {
+          "word": "next,",
+          "spoken": "next,",
+          "s": 524.69,
+          "e": 525.029
+        },
+        {
+          "word": "Sprouty",
+          "spoken": "Sprouty",
+          "s": 525.029,
+          "e": 525.622
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 525.622,
+          "e": 525.792
+        },
+        {
+          "word": "trading",
+          "spoken": "trading",
+          "s": 525.792,
+          "e": 526.386
+        },
+        {
+          "word": "diving",
+          "spoken": "diving",
+          "s": 526.386,
+          "e": 526.894
+        },
+        {
+          "word": "goggles",
+          "spoken": "goggles",
+          "s": 526.894,
+          "e": 527.488
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 527.488,
+          "e": 527.742
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 527.742,
+          "e": 527.912
+        },
+        {
+          "word": "tall",
+          "spoken": "tall",
+          "s": 527.912,
+          "e": 528.251
+        },
+        {
+          "word": "chef",
+          "spoken": "chef",
+          "s": 528.251,
+          "e": 528.59
+        },
+        {
+          "word": "hat",
+          "spoken": "hat",
+          "s": 528.59,
+          "e": 528.845
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 528.845,
+          "e": 529.014
+        },
+        {
+          "word": "Sprouty's",
+          "spoken": "Sprouty's",
+          "s": 529.014,
+          "e": 529.693
+        },
+        {
+          "word": "Kitchen",
+          "spoken": "Kitchen",
+          "s": 529.693,
+          "e": 530.286
+        },
+        {
+          "word": "Science",
+          "spoken": "Science",
+          "s": 530.286,
+          "e": 530.88
+        },
+        {
+          "word": "Lab—click",
+          "spoken": "Lab—click",
+          "s": 530.88,
+          "e": 531.558
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 531.558,
+          "e": 531.728
+        },
+        {
+          "word": "stay",
+          "spoken": "stay",
+          "s": 531.728,
+          "e": 532.067
+        },
+        {
+          "word": "tuned",
+          "spoken": "tuned",
+          "s": 532.067,
+          "e": 532.491
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 532.491,
+          "e": 532.661
+        },
+        {
+          "word": "see",
+          "spoken": "see",
+          "s": 532.661,
+          "e": 532.915
+        },
+        {
+          "word": "what",
+          "spoken": "what",
+          "s": 532.915,
+          "e": 533.254
+        },
+        {
+          "word": "fizzy",
+          "spoken": "fizzy",
+          "s": 533.254,
+          "e": 533.678
+        },
+        {
+          "word": "rainbow",
+          "spoken": "rainbow",
+          "s": 533.678,
+          "e": 534.272
+        },
+        {
+          "word": "erupts",
+          "spoken": "erupts",
+          "s": 534.272,
+          "e": 534.781
+        },
+        {
+          "word": "next!",
+          "spoken": "next!",
+          "s": 534.781,
+          "e": 535.12
+        }
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
-import { tmpdir } from "node:os";
+import { homedir, tmpdir } from "node:os";
 import { join } from "node:path";
 import {
   ROOT, resolveInsideRoot, assertSafeWritePath, assertSafeDeletePath, isApprovedExternalExecutable,
@@ -64,4 +64,13 @@ test("paths: detects and blocks Windows directory junction escapes", () => {
 test("paths: recognizes approved external executables only", () => {
   assert.equal(isApprovedExternalExecutable(process.execPath), true);
   assert.equal(isApprovedExternalExecutable("C:\\Windows\\System32\\cmd.exe"), false);
+  if (process.platform !== "win32") {
+    const home = process.env.HOME || homedir();
+    assert.equal(isApprovedExternalExecutable(join(home, ".local", "bin", "agy")), true);
+    assert.equal(isApprovedExternalExecutable(join(home, ".gemini", "bin", "agy")), true);
+    assert.equal(isApprovedExternalExecutable("/usr/bin/google-chrome"), true);
+    assert.equal(isApprovedExternalExecutable("/bin/sh"), false);
+    assert.equal(isApprovedExternalExecutable("/usr/bin/env"), false);
+    assert.equal(isApprovedExternalExecutable(join(home, ".local", "bin", "other")), false);
+  }
 });

@@ -48,5 +48,117 @@
   "handle": "@dinoislandpark",
   "why": "Active kids educational channel (17,000 median) focused on dinosaurs, birds, insects, and animal facts for ages 4-10.",
   "found": "2026-12-14"
+ },
+ {
+  "handle": "@tudortotz",
+  "why": "Massive 7.4M median views; specializes in 8-10 minute educational dinosaur, jungle, and safari animal diorama crafts with fun facts.",
+  "found": "2026-12-16"
+ },
+ {
+  "handle": "@UltraKidsZone",
+  "why": "Active animated kids movie/story channel (5K median, 26M+ search hits) featuring wholesome moral adventures like Boonie Bears.",
+  "found": "2026-12-16"
+ },
+ {
+  "handle": "@VaniMani_Kids",
+  "why": "1.1M median views; strong engagement on bug/insect facts and animal rescue pretend-play for young kids.",
+  "found": "2026-12-16"
+ },
+ {
+  "handle": "@TerraGreen1",
+  "why": "Active, massive-viewership (12M median) nature and insect science experiment channel with strong curiosity hooks.",
+  "found": "2026-12-16-2"
+ },
+ {
+  "handle": "@LearnBright",
+  "why": "17M-view gold standard for structured, wholesome 7+ min animated kids educational explainers with clear chapter transitions and high searchability.",
+  "keep": true,
+  "found": "train-2026-12-16"
+ },
+ {
+  "handle": "@SciShowKids",
+  "why": "2.9M-view model for packaging multiple hands-on science experiments into cohesive, upbeat 7+ min compilations with strong host energy.",
+  "keep": true,
+  "found": "train-2026-12-16"
+ },
+ {
+  "handle": "@GUSADVENTURES-j2y",
+  "why": "1.3M-view template for mascot-led animated storytelling (\"10 mins of Gus Goes to Dinosaur Land! | Learn 10 Dinosaurs\") combining quest pacing with educational facts.",
+  "keep": true,
+  "found": "train-2026-12-16"
+ },
+ {
+  "handle": "@PinkfongDinosaurs",
+  "why": "7.9M-view benchmark for encyclopedia-style dinosaur storytelling with bright character animation and high-retention song/fact pacing.",
+  "keep": true,
+  "found": "train-2026-12-16"
+ },
+ {
+  "handle": "@LittleFoxKids",
+  "why": "8.2M-view leader in long-form animated kids compilations blending catchy rhythmic hooks with simple vocabulary for ages 3–8.",
+  "keep": true,
+  "found": "train-2026-12-16"
+ },
+ {
+  "handle": "@BlippiWonders",
+  "why": "3.5M-view example of animated/character-driven toddler science curiosity (\"Cool Science Experiments!\") with bright thumbnails and direct-to-kid phrasing.",
+  "keep": true,
+  "found": "train-2026-12-16"
+ },
+ {
+  "handle": "@FreeSchool",
+  "why": "Dominates evergreen kids search (\"All About Bees for Kids\" 1.5M, \"All About Lizards\" 858K) with clear, wholesome 7+ min compilation-style educational pacing.",
+  "keep": true,
+  "found": "train-2026-12-16"
+ },
+ {
+  "handle": "@Peekaboo_Kidz",
+  "why": "Excels at vivid animated \"What If\" and multi-creature listicles (\"What if these Deadliest Insect Bites You?\", 1.5M views) with expressive mascot energy.",
+  "keep": true,
+  "found": "train-2026-12-16"
+ },
+ {
+  "handle": "@MysterySci",
+  "why": "Proves kid-friendly mystery questions (\"Are vampires real?\", 2M views, 12.6x) sustain 7+ min watch time through curiosity-driven reveals.",
+  "keep": true,
+  "found": "train-2026-12-16"
+ },
+ {
+  "handle": "@NatGeoKids",
+  "why": "Shows how \"Full Episode\" multi-animal packaging (\"Baby Animals Down Under Full Episode\", 157K views, 7.1x) captures long-session kids viewing.",
+  "keep": true,
+  "found": "train-2026-12-16"
+ },
+ {
+  "handle": "@StorylineOnline",
+  "why": "Demonstrates wholesome, expressive character-led storytelling pacing (\"Too Much Glue\" 5.9M, \"So Much Slime\" 4.6M) that holds young viewers across 7+ minutes.",
+  "keep": true,
+  "found": "train-2026-12-16"
+ },
+ {
+  "handle": "@KLT",
+  "why": "Turns broad curriculum topics (\"Countries of the World Song!\", 1.8M views) into high-retention, character-driven sing-along compilations.",
+  "keep": true,
+  "found": "train-2026-12-16"
+ },
+ {
+  "handle": "@Howdytoons",
+  "why": "Strong 1M median viewership with 20+ min animated dinosaur educational song compilations.",
+  "found": "2026-12-16-3"
+ },
+ {
+  "handle": "@kiddopedia",
+  "why": "Active educational kids channel (287k median) with 7-10+ min animal, insect, and instrument quiz/learning videos.",
+  "found": "2026-12-17"
+ },
+ {
+  "handle": "@kiddosworldtv",
+  "why": "Active kids educational channel (57k median) with long-form sea animal and nature collections.",
+  "found": "2026-12-17"
+ },
+ {
+  "handle": "@DINO-MITE",
+  "why": "Active dinosaur-focused channel (3.6k median) with long-form dinosaur showcases, though lower median than top channels.",
+  "found": "2026-12-17"
  }
 ]

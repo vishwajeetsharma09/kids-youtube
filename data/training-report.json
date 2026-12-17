@@ -1,0 +1,16 @@
+{
+ "updatedAt": "2026-12-16T12:04:49.077Z",
+ "scannedShortsCount": 612,
+ "channelsCount": 146,
+ "diagnosis": "e02 (\"Inside a Polar Bear's Snow Cave! ❄️ Science for Kids\", 6 views) lagged because it paired a narrow single-habitat premise with a passive \"Imagine shrinking...\" opening, whereas top 7+ min kids hits anchor on broad evergreen searches (\"All About Bees for Kids\", \"The Yuckiest Animals | SciShow Kids Compilation\", \"Baby Animals Down Under Full Episode\") or high-curiosity \"What if / Versus\" stakes. Without a 5-chapter compilation structure, recurring mascot reactions every 3–5 seconds, or a 2-element high-contrast thumbnail (mascot + giant creature/prop), the episode lacked both click-through pull and 90–120s retention resets. Furthermore, standalone micro-topics miss the numbered-series and \"Full Episode\" framing that powers YouTube Kids autoplay binges.",
+ "addedLessonsCount": 2,
+ "addedHooksCount": 5,
+ "addedChannels": 6,
+ "viralUpgrades": {
+  "hookRule": "Never open with \"Imagine...\"; launch in 0–15s with a vivid visual action, an interactive \"Can you guess...\" mystery, or a 5-item countdown promise featuring a recurring mascot.",
+  "scriptPacingRule": "Structure every 7+ min script as a 5-chapter quest or 5–10 item compilation (\"5 Dinosaurs\", \"5 Experiments\"), delivering a mini-payoff, SFX sting, and next-chapter curiosity bridge every 90–120 seconds.",
+  "titlePackagingRule": "Lead with a high-volume search anchor (\"Dinosaurs for Kids\", \"Science Experiments for Kids\", \"All About...\"), add a scale or binge tag (\"5 Amazing...\", \"Full Episode\", \"Compilation\"), and cap with 1–2 punchy emojis.",
+  "topicRule": "Target high-demand evergreen kids pillars (Dinosaurs, Volcanoes/Earth, Gross/Mega Animals, Hands-On Science Showdowns, What-If Mysteries) packaged as multi-item compilations or numbered series rather than single-habitat micro-topics.",
+  "visualRule": "Design bright, high-contrast thumbnails with exactly 2 focal elements (1 expressive host mascot + 1 giant creature/experiment), and maintain kinetic motion, prop reveals, or expression changes every 3–5 seconds."
+ }
+}
